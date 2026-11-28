@@ -1,19 +1,19 @@
 {
   "source": "Search Console URL Inspection API",
-  "generatedAt": "2026-11-27T17:51:46.543Z",
+  "generatedAt": "2026-11-28T16:37:11.706Z",
   "sitemapUrls": 63,
   "indexed": 54,
   "notIndexed": 9,
   "byCoverageState": {
     "Submitted and indexed": 54,
-    "Discovered - currently not indexed": 7,
-    "URL is unknown to Google": 2
+    "URL is unknown to Google": 2,
+    "Discovered - currently not indexed": 7
   },
   "issues": [
     {
       "path": "/account-delete",
       "kind": "not-indexed",
-      "detail": "Discovered - currently not indexed"
+      "detail": "URL is unknown to Google"
     },
     {
       "path": "/ai-agents/claude",
@@ -53,7 +53,7 @@
     {
       "path": "/blog/travel-booking-organizer-app-2026",
       "kind": "not-indexed",
-      "detail": "URL is unknown to Google"
+      "detail": "Discovered - currently not indexed"
     },
     {
       "path": "/blog/ai-trip-planner-2026",
@@ -63,7 +63,7 @@
     {
       "path": "/blog/business-travel-management-guide-2026",
       "kind": "not-indexed",
-      "detail": "URL is unknown to Google"
+      "detail": "Discovered - currently not indexed"
     },
     {
       "path": "/blog/travel-itinerary-template-2026",
@@ -73,7 +73,7 @@
     {
       "path": "/blog/flighty-vs-tripcache-2026",
       "kind": "not-indexed",
-      "detail": "Discovered - currently not indexed"
+      "detail": "URL is unknown to Google"
     }
   ],
   "sitemaps": [
@@ -102,7 +102,7 @@
     {
       "path": "/account-delete",
       "verdict": "NEUTRAL",
-      "coverageState": "Discovered - currently not indexed",
+      "coverageState": "URL is unknown to Google",
       "indexed": false,
       "lastCrawlTime": null,
       "googleCanonical": null,
@@ -110,7 +110,7 @@
       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+      "crawledAs": null,
       "referringUrls": [],
       "richResults": null,
       "firstSeenAt": "2026-10-04T17:04:21.208Z",
@@ -177,6 +177,26 @@
     {
       "path": "/blog/business-travel-management-guide-2026",
       "verdict": "NEUTRAL",
+      "coverageState": "Discovered - currently not indexed",
+      "indexed": false,
+      "lastCrawlTime": null,
+      "googleCanonical": null,
+      "userCanonical": null,
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+      "referringUrls": [
+        "/blog",
+        "/sitemap.xml"
+      ],
+      "richResults": null,
+      "firstSeenAt": "2026-10-04T17:06:38.035Z",
+      "indexedSince": null
+    },
+    {
+      "path": "/blog/flighty-vs-tripcache-2026",
+      "verdict": "NEUTRAL",
       "coverageState": "URL is unknown to Google",
       "indexed": false,
       "lastCrawlTime": null,
@@ -188,11 +208,11 @@
       "crawledAs": null,
       "referringUrls": [],
       "richResults": null,
-      "firstSeenAt": "2026-10-04T17:06:38.035Z",
+      "firstSeenAt": "2026-11-12T16:34:24.991Z",
       "indexedSince": null
     },
     {
-      "path": "/blog/flighty-vs-tripcache-2026",
+      "path": "/blog/travel-booking-organizer-app-2026",
       "verdict": "NEUTRAL",
       "coverageState": "Discovered - currently not indexed",
       "indexed": false,
@@ -206,23 +226,6 @@
       "referringUrls": [
         "/sitemap.xml"
       ],
-      "richResults": null,
-      "firstSeenAt": "2026-11-12T16:34:24.991Z",
-      "indexedSince": null
-    },
-    {
-      "path": "/blog/travel-booking-organizer-app-2026",
-      "verdict": "NEUTRAL",
-      "coverageState": "URL is unknown to Google",
-      "indexed": false,
-      "lastCrawlTime": null,
-      "googleCanonical": null,
-      "userCanonical": null,
-      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "crawledAs": null,
-      "referringUrls": [],
       "richResults": null,
       "firstSeenAt": "2026-10-04T17:05:50.124Z",
       "indexedSince": null
@@ -510,7 +513,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-03T08:51:09Z",
+      "lastCrawlTime": "2026-11-28T15:38:47Z",
       "googleCanonical": "https://trip-cache.com/ai-agents/muse",
       "userCanonical": "https://trip-cache.com/ai-agents/muse",
       "robotsTxtState": "ALLOWED",
@@ -789,7 +792,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-16T04:42:29Z",
+      "lastCrawlTime": "2026-11-25T12:44:47Z",
       "googleCanonical": "https://trip-cache.com/blog/best-travel-document-organizer-app-2026",
       "userCanonical": "https://trip-cache.com/blog/best-travel-document-organizer-app-2026",
       "robotsTxtState": "ALLOWED",
@@ -816,7 +819,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-16T04:17:29Z",
+      "lastCrawlTime": "2026-11-25T06:30:55Z",
       "googleCanonical": "https://trip-cache.com/blog/best-tripit-alternatives-2026",
       "userCanonical": "https://trip-cache.com/blog/best-tripit-alternatives-2026",
       "robotsTxtState": "ALLOWED",
@@ -1643,7 +1646,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-26T11:39:14Z",
+      "lastCrawlTime": "2026-11-26T20:09:16Z",
       "googleCanonical": "https://trip-cache.com/tools/layover-calculator",
       "userCanonical": "https://trip-cache.com/tools/layover-calculator",
       "robotsTxtState": "ALLOWED",

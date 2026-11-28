@@ -1,6 +1,6 @@
 {
   "source": "GA4 Data API",
-  "generatedAt": "2026-11-27T17:52:43.037Z",
+  "generatedAt": "2026-11-28T16:38:07.618Z",
   "reportingWindow": "28daysAgo through 3daysAgo",
   "steps": [
     {
@@ -9,8 +9,8 @@
         "first_open"
       ],
       "measured": true,
-      "eventCount": 108,
-      "activeUsers": 108,
+      "eventCount": 105,
+      "activeUsers": 105,
       "byPlatform": [
         {
           "dimensions": {
@@ -18,8 +18,8 @@
             "platform": "Android"
           },
           "metrics": {
-            "eventCount": 70,
-            "activeUsers": 70
+            "eventCount": 67,
+            "activeUsers": 67
           }
         },
         {
@@ -51,8 +51,8 @@
         "onboarding_completed"
       ],
       "measured": true,
-      "eventCount": 33,
-      "activeUsers": 33,
+      "eventCount": 34,
+      "activeUsers": 34,
       "byPlatform": [
         {
           "dimensions": {
@@ -60,8 +60,8 @@
             "platform": "iOS"
           },
           "metrics": {
-            "eventCount": 19,
-            "activeUsers": 19
+            "eventCount": 20,
+            "activeUsers": 20
           }
         },
         {
@@ -84,8 +84,8 @@
         "draft_approved"
       ],
       "measured": true,
-      "eventCount": 25,
-      "activeUsers": 16,
+      "eventCount": 26,
+      "activeUsers": 17,
       "byPlatform": [
         {
           "dimensions": {
@@ -93,8 +93,8 @@
             "platform": "iOS"
           },
           "metrics": {
-            "eventCount": 22,
-            "activeUsers": 13
+            "eventCount": 23,
+            "activeUsers": 14
           }
         },
         {
@@ -116,8 +116,8 @@
         "paywall_opened"
       ],
       "measured": true,
-      "eventCount": 77,
-      "activeUsers": 20,
+      "eventCount": 78,
+      "activeUsers": 21,
       "byPlatform": [
         {
           "dimensions": {
@@ -135,8 +135,8 @@
             "platform": "iOS"
           },
           "metrics": {
-            "eventCount": 35,
-            "activeUsers": 13
+            "eventCount": 36,
+            "activeUsers": 14
           }
         }
       ]

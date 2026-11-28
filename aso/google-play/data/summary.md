@@ -1,12 +1,12 @@
-# Google Play summary — 2026-11-28
+# Google Play summary — 2026-11-29
 
-Generated 2026-11-27T17:52:43.907Z by `npm run aso:feed`.
+Generated 2026-11-28T16:38:08.950Z by `npm run aso:feed`.
 
 ## Installs, last 28 reported days (Play Console)
 
-- User installs: 27 · uninstalls 18 · installed audience 32
-- Latest report: 2026-11-18 (Play reports lag 3–7 days)
-- Top countries: US 10, GB 5, AU 4, IN 4, SE 4, ID 3, IT 3, DE 3
+- User installs: 28 · uninstalls 18 · installed audience 36
+- Latest report: 2026-11-24 (Play reports lag 3–7 days)
+- Top countries: US 10, AU 6, GB 5, IN 5, SE 4, ID 3, IT 3, PH 3
 
 ## Quality (store ranking factor)
 
@@ -15,7 +15,7 @@ Generated 2026-11-27T17:52:43.907Z by `npm run aso:feed`.
 
 ## In-app funnel (GA4)
 
-- installProxy: 70 users
+- installProxy: 67 users
 - signUp: not instrumented
 - onboardingComplete: 14 users
 - activation: 3 users
@@ -25,18 +25,18 @@ Generated 2026-11-27T17:52:43.907Z by `npm run aso:feed`.
 
 ## Where new users come from (GA4 first-user source)
 
-- (direct) / (none): 48 new users
+- (direct) / (none): 47 new users
 - google-play / organic: 18 new users
-- google / organic: 4 new users
+- google / organic: 2 new users
 
 ## Revenue (RevenueCat, AUD, both platforms combined)
 
-- MRR A$48.72 · active subscriptions 6 · active trials 0 · new customers (28d) 68
+- MRR A$48.72 · active subscriptions 6 · active trials 0 · new customers (28d) 65
 
 ## Data sources
 
-- app-store-connect: **SUCCESS** (fresh) — 33 official App Store first-time downloads in the latest 28 reported days; latest report 2026-11-26.
-- google-play: **SUCCESS** (stale) — Play export fetched successfully, but the latest reported date (2026-11-18) is 9 days old; treat install totals as stale.
+- app-store-connect: **SUCCESS** (fresh) — 32 official App Store first-time downloads in the latest 28 reported days; latest report 2026-11-27.
+- google-play: **SUCCESS** (fresh) — 28 official Play user installs in the latest 28 reported days.
 - revenuecat: **SUCCESS** (fresh) — Automated through RevenueCat API v2 with charts/metrics read-only access.
 - firebase-crashlytics: **SUCCESS** (fresh) — Automated raw fatal/ANR event collection from the Firebase Crashlytics BigQuery export; official dashboard baseline retained for crash-free percentages.
 - ga4-app: **SUCCESS** (fresh) — GA4 in-app events, screens, acquisition and funnel.

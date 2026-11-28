@@ -1,6 +1,6 @@
 {
   "source": "Google Play Console Cloud Storage statistics export",
-  "generatedAt": "2026-11-27T17:52:22.439Z",
+  "generatedAt": "2026-11-28T16:37:47.009Z",
   "packageName": "app.tripcache",
   "reportingLagDays": "3-7",
   "filesProcessed": [
@@ -10,62 +10,14 @@
     "installs_app.tripcache_202608_country.csv"
   ],
   "totals28Days": {
-    "userInstalls": 27,
+    "userInstalls": 28,
     "userUninstalls": 18,
     "deviceInstalls": 28,
     "deviceUninstalls": 0
   },
-  "latestReportedDate": "2026-11-18",
-  "latestInstalledAudience": 32,
+  "latestReportedDate": "2026-11-24",
+  "latestInstalledAudience": 36,
   "daily": [
-    {
-      "date": "2026-08-19",
-      "dailyUserInstalls": 0,
-      "dailyUserUninstalls": 0,
-      "dailyDeviceInstalls": 0,
-      "dailyDeviceUninstalls": 0,
-      "activeDeviceInstalls": 14
-    },
-    {
-      "date": "2026-08-20",
-      "dailyUserInstalls": 0,
-      "dailyUserUninstalls": 2,
-      "dailyDeviceInstalls": 0,
-      "dailyDeviceUninstalls": 0,
-      "activeDeviceInstalls": 14
-    },
-    {
-      "date": "2026-08-21",
-      "dailyUserInstalls": 1,
-      "dailyUserUninstalls": 1,
-      "dailyDeviceInstalls": 1,
-      "dailyDeviceUninstalls": 0,
-      "activeDeviceInstalls": 13
-    },
-    {
-      "date": "2026-08-22",
-      "dailyUserInstalls": 2,
-      "dailyUserUninstalls": 1,
-      "dailyDeviceInstalls": 2,
-      "dailyDeviceUninstalls": 0,
-      "activeDeviceInstalls": 15
-    },
-    {
-      "date": "2026-08-23",
-      "dailyUserInstalls": 1,
-      "dailyUserUninstalls": 1,
-      "dailyDeviceInstalls": 1,
-      "dailyDeviceUninstalls": 0,
-      "activeDeviceInstalls": 14
-    },
-    {
-      "date": "2026-08-24",
-      "dailyUserInstalls": 0,
-      "dailyUserUninstalls": 0,
-      "dailyDeviceInstalls": 0,
-      "dailyDeviceUninstalls": 0,
-      "activeDeviceInstalls": 16
-    },
     {
       "date": "2026-08-25",
       "dailyUserInstalls": 1,
@@ -648,7 +600,7 @@
       "dailyUserUninstalls": 1,
       "dailyDeviceInstalls": 2,
       "dailyDeviceUninstalls": 0,
-      "activeDeviceInstalls": 32
+      "activeDeviceInstalls": 33
     },
     {
       "date": "2026-11-06",
@@ -753,6 +705,54 @@
       "dailyDeviceInstalls": 1,
       "dailyDeviceUninstalls": 0,
       "activeDeviceInstalls": 32
+    },
+    {
+      "date": "2026-11-19",
+      "dailyUserInstalls": 0,
+      "dailyUserUninstalls": 1,
+      "dailyDeviceInstalls": 0,
+      "dailyDeviceUninstalls": 0,
+      "activeDeviceInstalls": 31
+    },
+    {
+      "date": "2026-11-20",
+      "dailyUserInstalls": 1,
+      "dailyUserUninstalls": 2,
+      "dailyDeviceInstalls": 1,
+      "dailyDeviceUninstalls": 0,
+      "activeDeviceInstalls": 31
+    },
+    {
+      "date": "2026-11-21",
+      "dailyUserInstalls": 0,
+      "dailyUserUninstalls": 0,
+      "dailyDeviceInstalls": 0,
+      "dailyDeviceUninstalls": 0,
+      "activeDeviceInstalls": 32
+    },
+    {
+      "date": "2026-11-22",
+      "dailyUserInstalls": 3,
+      "dailyUserUninstalls": 0,
+      "dailyDeviceInstalls": 2,
+      "dailyDeviceUninstalls": 0,
+      "activeDeviceInstalls": 33
+    },
+    {
+      "date": "2026-11-23",
+      "dailyUserInstalls": 2,
+      "dailyUserUninstalls": 1,
+      "dailyDeviceInstalls": 2,
+      "dailyDeviceUninstalls": 0,
+      "activeDeviceInstalls": 34
+    },
+    {
+      "date": "2026-11-24",
+      "dailyUserInstalls": 1,
+      "dailyUserUninstalls": 1,
+      "dailyDeviceInstalls": 1,
+      "dailyDeviceUninstalls": 0,
+      "activeDeviceInstalls": 36
     }
   ],
   "countries": [
@@ -762,18 +762,18 @@
       "dailyUserUninstalls": 7
     },
     {
+      "country": "AU",
+      "dailyUserInstalls": 6,
+      "dailyUserUninstalls": 7
+    },
+    {
       "country": "GB",
       "dailyUserInstalls": 5,
       "dailyUserUninstalls": 3
     },
     {
-      "country": "AU",
-      "dailyUserInstalls": 4,
-      "dailyUserUninstalls": 6
-    },
-    {
       "country": "IN",
-      "dailyUserInstalls": 4,
+      "dailyUserInstalls": 5,
       "dailyUserUninstalls": 4
     },
     {
@@ -792,6 +792,11 @@
       "dailyUserUninstalls": 2
     },
     {
+      "country": "PH",
+      "dailyUserInstalls": 3,
+      "dailyUserUninstalls": 2
+    },
+    {
       "country": "DE",
       "dailyUserInstalls": 3,
       "dailyUserUninstalls": 1
@@ -802,14 +807,14 @@
       "dailyUserUninstalls": 1
     },
     {
-      "country": "PH",
-      "dailyUserInstalls": 2,
-      "dailyUserUninstalls": 1
-    },
-    {
       "country": "ES",
       "dailyUserInstalls": 2,
       "dailyUserUninstalls": 3
+    },
+    {
+      "country": "BR",
+      "dailyUserInstalls": 2,
+      "dailyUserUninstalls": 0
     },
     {
       "country": "CA",
@@ -824,7 +829,7 @@
     {
       "country": "AE",
       "dailyUserInstalls": 1,
-      "dailyUserUninstalls": 0
+      "dailyUserUninstalls": 1
     },
     {
       "country": "BM",
@@ -854,7 +859,7 @@
     {
       "country": "NG",
       "dailyUserInstalls": 1,
-      "dailyUserUninstalls": 0
+      "dailyUserUninstalls": 2
     },
     {
       "country": "NZ",
@@ -868,6 +873,11 @@
     },
     {
       "country": "PK",
+      "dailyUserInstalls": 1,
+      "dailyUserUninstalls": 0
+    },
+    {
+      "country": "MW",
       "dailyUserInstalls": 1,
       "dailyUserUninstalls": 0
     },

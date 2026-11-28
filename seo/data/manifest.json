@@ -1,54 +1,54 @@
 {
-  "generatedAt": "2026-11-27T17:52:00.461Z",
+  "generatedAt": "2026-11-28T16:37:26.013Z",
   "sources": [
     {
       "id": "search-console",
       "status": "SUCCESS",
       "freshness": "fresh",
       "reportingLagDays": 3,
-      "latestSyncTime": "2026-11-27T17:45:00.030Z",
+      "latestSyncTime": "2026-11-28T16:30:29.660Z",
       "coveredDateRange": {
-        "startDate": "2026-10-29",
-        "endDate": "2026-11-25"
+        "startDate": "2026-10-30",
+        "endDate": "2026-11-26"
       },
       "history": {
         "site": {
-          "rows": 374,
+          "rows": 375,
           "from": "2025-11-17",
-          "to": "2026-11-25"
+          "to": "2026-11-26"
         },
         "pages": {
-          "rows": 5587,
+          "rows": 5648,
           "from": "2025-11-19",
-          "to": "2026-11-25"
+          "to": "2026-11-26"
         }
       },
       "note": "Search Console API via the repository-scoped short-lived Google token.",
-      "checkedAt": "2026-11-27T17:45:00.829Z"
+      "checkedAt": "2026-11-28T16:30:30.380Z"
     },
     {
       "id": "index-status",
       "status": "SUCCESS",
       "freshness": "fresh",
-      "latestSyncTime": "2026-11-27T17:51:46.543Z",
+      "latestSyncTime": "2026-11-28T16:37:11.706Z",
       "note": "54/63 sitemap URLs indexed.",
-      "checkedAt": "2026-11-27T17:51:46.560Z"
+      "checkedAt": "2026-11-28T16:37:11.714Z"
     },
     {
       "id": "ga4-web",
       "status": "SUCCESS",
       "freshness": "fresh",
-      "latestSyncTime": "2026-11-27T17:51:46.608Z",
-      "note": "Store intent 6.6% (53/809 users, 28 days).",
-      "checkedAt": "2026-11-27T17:51:48.331Z"
+      "latestSyncTime": "2026-11-28T16:37:11.745Z",
+      "note": "Store intent 6.0% (50/838 users, 28 days).",
+      "checkedAt": "2026-11-28T16:37:12.904Z"
     },
     {
       "id": "site-health",
       "status": "SUCCESS",
       "freshness": "fresh",
-      "latestSyncTime": "2026-11-27T17:52:00.457Z",
+      "latestSyncTime": "2026-11-28T16:37:26.010Z",
       "note": "63 sitemap URLs verified; 0 warnings.",
-      "checkedAt": "2026-11-27T17:52:00.461Z"
+      "checkedAt": "2026-11-28T16:37:26.013Z"
     }
   ]
 }
