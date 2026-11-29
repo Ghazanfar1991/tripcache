@@ -1,6 +1,6 @@
 {
   "source": "Search Console URL Inspection API",
-  "generatedAt": "2026-11-28T16:37:11.706Z",
+  "generatedAt": "2026-11-29T16:46:05.317Z",
   "sitemapUrls": 63,
   "indexed": 54,
   "notIndexed": 9,
@@ -48,7 +48,7 @@
     {
       "path": "/blog/ask-siri-about-your-flight",
       "kind": "not-indexed",
-      "detail": "Discovered - currently not indexed"
+      "detail": "URL is unknown to Google"
     },
     {
       "path": "/blog/travel-booking-organizer-app-2026",
@@ -73,7 +73,7 @@
     {
       "path": "/blog/flighty-vs-tripcache-2026",
       "kind": "not-indexed",
-      "detail": "URL is unknown to Google"
+      "detail": "Discovered - currently not indexed"
     }
   ],
   "sitemaps": [
@@ -158,7 +158,7 @@
     {
       "path": "/blog/ask-siri-about-your-flight",
       "verdict": "NEUTRAL",
-      "coverageState": "Discovered - currently not indexed",
+      "coverageState": "URL is unknown to Google",
       "indexed": false,
       "lastCrawlTime": null,
       "googleCanonical": null,
@@ -166,10 +166,8 @@
       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
-      "referringUrls": [
-        "/blog/connect-chatgpt-claude-to-travel-app"
-      ],
+      "crawledAs": null,
+      "referringUrls": [],
       "richResults": null,
       "firstSeenAt": "2026-11-02T17:39:51.342Z",
       "indexedSince": null
@@ -197,7 +195,7 @@
     {
       "path": "/blog/flighty-vs-tripcache-2026",
       "verdict": "NEUTRAL",
-      "coverageState": "URL is unknown to Google",
+      "coverageState": "Discovered - currently not indexed",
       "indexed": false,
       "lastCrawlTime": null,
       "googleCanonical": null,
@@ -205,8 +203,10 @@
       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "crawledAs": null,
-      "referringUrls": [],
+      "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+      "referringUrls": [
+        "/sitemap.xml"
+      ],
       "richResults": null,
       "firstSeenAt": "2026-11-12T16:34:24.991Z",
       "indexedSince": null
@@ -985,7 +985,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-10T20:12:13Z",
+      "lastCrawlTime": "2026-11-21T18:30:32Z",
       "googleCanonical": "https://trip-cache.com/blog/hotel-cancellation-policies",
       "userCanonical": "https://trip-cache.com/blog/hotel-cancellation-policies",
       "robotsTxtState": "ALLOWED",
@@ -1416,7 +1416,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-22T01:48:02Z",
+      "lastCrawlTime": "2026-11-28T21:07:56Z",
       "googleCanonical": "https://trip-cache.com/features/cancellation-reminders",
       "userCanonical": "https://trip-cache.com/features/cancellation-reminders",
       "robotsTxtState": "ALLOWED",
@@ -1562,7 +1562,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-23T04:46:52Z",
+      "lastCrawlTime": "2026-11-26T23:15:20Z",
       "googleCanonical": "https://trip-cache.com/tools/flight-arrival-time-calculator",
       "userCanonical": "https://trip-cache.com/tools/flight-arrival-time-calculator",
       "robotsTxtState": "ALLOWED",
