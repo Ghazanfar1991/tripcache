@@ -1,6 +1,6 @@
 {
   "source": "Google Play Console Cloud Storage statistics export",
-  "generatedAt": "2026-11-29T16:46:37.532Z",
+  "generatedAt": "2026-11-30T20:47:41.669Z",
   "packageName": "app.tripcache",
   "reportingLagDays": "3-7",
   "filesProcessed": [
@@ -10,22 +10,14 @@
     "installs_app.tripcache_202608_country.csv"
   ],
   "totals28Days": {
-    "userInstalls": 25,
+    "userInstalls": 27,
     "userUninstalls": 16,
-    "deviceInstalls": 25,
+    "deviceInstalls": 26,
     "deviceUninstalls": 0
   },
-  "latestReportedDate": "2026-11-25",
-  "latestInstalledAudience": 37,
+  "latestReportedDate": "2026-11-26",
+  "latestInstalledAudience": 38,
   "daily": [
-    {
-      "date": "2026-08-26",
-      "dailyUserInstalls": 1,
-      "dailyUserUninstalls": 0,
-      "dailyDeviceInstalls": 1,
-      "dailyDeviceUninstalls": 0,
-      "activeDeviceInstalls": 15
-    },
     {
       "date": "2026-08-27",
       "dailyUserInstalls": 1,
@@ -753,6 +745,14 @@
       "dailyDeviceInstalls": 0,
       "dailyDeviceUninstalls": 0,
       "activeDeviceInstalls": 37
+    },
+    {
+      "date": "2026-11-26",
+      "dailyUserInstalls": 3,
+      "dailyUserUninstalls": 0,
+      "dailyDeviceInstalls": 2,
+      "dailyDeviceUninstalls": 0,
+      "activeDeviceInstalls": 38
     }
   ],
   "countries": [
@@ -813,6 +813,11 @@
     },
     {
       "country": "BR",
+      "dailyUserInstalls": 2,
+      "dailyUserUninstalls": 0
+    },
+    {
+      "country": "SG",
       "dailyUserInstalls": 2,
       "dailyUserUninstalls": 0
     },
@@ -882,6 +887,11 @@
       "dailyUserUninstalls": 0
     },
     {
+      "country": "MU",
+      "dailyUserInstalls": 1,
+      "dailyUserUninstalls": 0
+    },
+    {
       "country": "CO",
       "dailyUserInstalls": 1,
       "dailyUserUninstalls": 1
@@ -918,11 +928,6 @@
     },
     {
       "country": "FR",
-      "dailyUserInstalls": 0,
-      "dailyUserUninstalls": 0
-    },
-    {
-      "country": "SG",
       "dailyUserInstalls": 0,
       "dailyUserUninstalls": 0
     }

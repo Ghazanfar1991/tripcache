@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-11-29T16:47:10.043Z",
+  "generatedAt": "2026-11-30T20:48:02.185Z",
   "sources": [
     {
       "id": "app-store-connect",
       "status": "SUCCESS",
       "freshness": "fresh",
-      "latestSyncTime": "2026-11-29T16:46:36.535Z",
+      "latestSyncTime": "2026-11-30T20:47:40.658Z",
       "generatedLocalSnapshot": "aso/app-store/data/downloads.json",
-      "note": "31 official App Store first-time downloads in the latest 28 reported days; latest report 2026-11-28.",
-      "checkedAt": "2026-11-29T16:46:36.538Z"
+      "note": "31 official App Store first-time downloads in the latest 28 reported days; latest report 2026-11-29.",
+      "checkedAt": "2026-11-30T20:47:40.661Z"
     },
     {
       "id": "google-play",
       "status": "SUCCESS",
       "freshness": "fresh",
-      "latestSyncTime": "2026-11-29T16:46:37.532Z",
+      "latestSyncTime": "2026-11-30T20:47:41.669Z",
       "generatedLocalSnapshot": "aso/google-play/data/installs.json",
-      "note": "25 official Play user installs in the latest 28 reported days.",
-      "checkedAt": "2026-11-29T16:46:37.542Z"
+      "note": "27 official Play user installs in the latest 28 reported days.",
+      "checkedAt": "2026-11-30T20:47:41.678Z"
     },
     {
       "id": "revenuecat",
       "status": "SUCCESS",
       "freshness": "fresh",
-      "latestSyncTime": "2026-11-29T16:46:37.580Z",
+      "latestSyncTime": "2026-11-30T20:47:41.714Z",
       "generatedLocalSnapshot": "aso/shared/data/revenue/latest.json",
       "note": "Automated through RevenueCat API v2 with charts/metrics read-only access.",
-      "checkedAt": "2026-11-29T16:46:52.774Z"
+      "checkedAt": "2026-11-30T20:47:56.428Z"
     },
     {
       "id": "firebase-crashlytics",
       "status": "SUCCESS",
       "freshness": "fresh",
-      "latestSyncTime": "2026-11-29T16:46:53.168Z",
+      "latestSyncTime": "2026-11-30T20:47:56.922Z",
       "note": "Automated raw fatal/ANR event collection from the Firebase Crashlytics BigQuery export; official dashboard baseline retained for crash-free percentages.",
       "generatedLocalSnapshot": "aso/shared/data/app/quality.json",
-      "checkedAt": "2026-11-29T16:47:00.084Z"
+      "checkedAt": "2026-11-30T20:48:01.509Z"
     },
     {
       "id": "ga4-app",
       "status": "SUCCESS",
       "freshness": "fresh",
-      "latestSyncTime": "2026-11-29T16:47:00.120Z",
+      "latestSyncTime": "2026-11-30T20:48:01.547Z",
       "note": "GA4 in-app events, screens, acquisition and funnel.",
-      "checkedAt": "2026-11-29T16:47:10.043Z"
+      "checkedAt": "2026-11-30T20:48:02.185Z"
     }
   ]
 }
