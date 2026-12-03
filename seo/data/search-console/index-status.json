@@ -1,12 +1,12 @@
 {
   "source": "Search Console URL Inspection API",
-  "generatedAt": "2026-12-02T05:21:12.819Z",
+  "generatedAt": "2026-12-03T09:44:39.078Z",
   "sitemapUrls": 63,
-  "indexed": 58,
-  "notIndexed": 5,
+  "indexed": 59,
+  "notIndexed": 4,
   "byCoverageState": {
-    "Submitted and indexed": 58,
-    "URL is unknown to Google": 3,
+    "Submitted and indexed": 59,
+    "URL is unknown to Google": 2,
     "Discovered - currently not indexed": 2
   },
   "issues": [
@@ -36,19 +36,14 @@
       "detail": "WARNING: Datetime property \"uploadDate\" is missing a timezone"
     },
     {
-      "path": "/support",
-      "kind": "not-indexed",
-      "detail": "URL is unknown to Google"
-    },
-    {
       "path": "/blog/travel-booking-organizer-app-2026",
       "kind": "not-indexed",
-      "detail": "Discovered - currently not indexed"
+      "detail": "URL is unknown to Google"
     },
     {
       "path": "/blog/ai-trip-planner-2026",
       "kind": "not-indexed",
-      "detail": "URL is unknown to Google"
+      "detail": "Discovered - currently not indexed"
     },
     {
       "path": "/blog/travel-itinerary-template-2026",
@@ -60,7 +55,7 @@
     {
       "path": "https://trip-cache.com/sitemap.xml",
       "lastSubmitted": "2026-10-05T04:55:42.801Z",
-      "lastDownloaded": "2026-11-24T01:53:42.296Z",
+      "lastDownloaded": "2026-12-03T08:42:44.541Z",
       "isPending": false,
       "errors": 0,
       "warnings": 0,
@@ -99,23 +94,6 @@
     {
       "path": "/blog/ai-trip-planner-2026",
       "verdict": "NEUTRAL",
-      "coverageState": "URL is unknown to Google",
-      "indexed": false,
-      "lastCrawlTime": null,
-      "googleCanonical": null,
-      "userCanonical": null,
-      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "crawledAs": null,
-      "referringUrls": [],
-      "richResults": null,
-      "firstSeenAt": "2026-10-04T17:06:31.055Z",
-      "indexedSince": null
-    },
-    {
-      "path": "/blog/travel-booking-organizer-app-2026",
-      "verdict": "NEUTRAL",
       "coverageState": "Discovered - currently not indexed",
       "indexed": false,
       "lastCrawlTime": null,
@@ -126,8 +104,25 @@
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
       "referringUrls": [
-        "/sitemap.xml"
+        "/blog"
       ],
+      "richResults": null,
+      "firstSeenAt": "2026-10-04T17:06:31.055Z",
+      "indexedSince": null
+    },
+    {
+      "path": "/blog/travel-booking-organizer-app-2026",
+      "verdict": "NEUTRAL",
+      "coverageState": "URL is unknown to Google",
+      "indexed": false,
+      "lastCrawlTime": null,
+      "googleCanonical": null,
+      "userCanonical": null,
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "crawledAs": null,
+      "referringUrls": [],
       "richResults": null,
       "firstSeenAt": "2026-10-04T17:05:50.124Z",
       "indexedSince": null
@@ -150,23 +145,6 @@
       ],
       "richResults": null,
       "firstSeenAt": "2026-11-12T16:34:18.636Z",
-      "indexedSince": null
-    },
-    {
-      "path": "/support",
-      "verdict": "NEUTRAL",
-      "coverageState": "URL is unknown to Google",
-      "indexed": false,
-      "lastCrawlTime": null,
-      "googleCanonical": null,
-      "userCanonical": null,
-      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "crawledAs": null,
-      "referringUrls": [],
-      "richResults": null,
-      "firstSeenAt": "2026-11-04T15:56:10.879Z",
       "indexedSince": null
     },
     {
@@ -441,7 +419,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-20T11:38:51Z",
+      "lastCrawlTime": "2026-11-21T00:07:02Z",
       "googleCanonical": "https://trip-cache.com/ai-agents/openclaw",
       "userCanonical": "https://trip-cache.com/ai-agents/openclaw",
       "robotsTxtState": "ALLOWED",
@@ -1400,7 +1378,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-20T11:43:51Z",
+      "lastCrawlTime": "2026-12-03T02:09:06Z",
       "googleCanonical": "https://trip-cache.com/features/business-travel-expenses",
       "userCanonical": "https://trip-cache.com/features/business-travel-expenses",
       "robotsTxtState": "ALLOWED",
@@ -1527,6 +1505,26 @@
       "richResults": null,
       "firstSeenAt": "2026-10-04T17:04:08.424Z",
       "indexedSince": "2026-10-04T17:04:08.424Z"
+    },
+    {
+      "path": "/support",
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "indexed": true,
+      "lastCrawlTime": "2026-12-03T02:44:55Z",
+      "googleCanonical": "https://trip-cache.com/support",
+      "userCanonical": "https://trip-cache.com/support",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "referringUrls": [
+        "/features/business-travel-expenses",
+        "/vn/app/trip-cache-flight-tracker/id6758403056"
+      ],
+      "richResults": null,
+      "firstSeenAt": "2026-11-04T15:56:10.879Z",
+      "indexedSince": "2026-12-03T09:41:27.765Z"
     },
     {
       "path": "/terms",

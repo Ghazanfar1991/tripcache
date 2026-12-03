@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-02T05:21:47.303Z",
+  "generatedAt": "2026-12-03T09:45:12.800Z",
   "currency": "AUD",
   "reportingWindow": {
-    "startDate": "2026-09-03",
-    "endDate": "2026-12-02"
+    "startDate": "2026-09-04",
+    "endDate": "2026-12-03"
   },
   "charts": {
     "mrr": {
@@ -1779,11 +1779,11 @@
       },
       "data": {
         "category": "revenue",
-        "description": "Monthly Recurring Revenue, or MRR, is a way of normalizing the scale of your business to better understand your velocity or size. It doesn't map directly to revenue, but it is a useful standardization.\n\nMRR is computed by \"normalizing\" subscriptions to a 1-month period. For example, a subscription that is $8 per month, will contribute $8 to MRR while it is active. An annual subscription that costs $120 per year will contribute $10 dollars per month to MRR for 12 months. This normalizing of all durations to a 1 month period makes it easier to compare different subscriptions of different durations together.\n\nFamily Sharing access and promotional store subscriptions are excluded. Auto-renew status does not affect MRR while paid access remains active.\n\nWhen filtering or segmenting by Renewal Cycle, MRR uses the cycle each subscription was in on that date. For example, when a subscription renews from Cycle 1 into Cycle 2, its MRR moves to Cycle 2 on the renewal date; its earlier MRR remains in Cycle 1.\n\nMRR is an important measure because it not only captures the size of your subscriber base, but translates that into a real velocity metric for your business. MRR and ARR are considered the standard velocity metrics for subscription software companies.",
+        "description": "Monthly Recurring Revenue, or MRR, is a way of normalizing the scale of your business to better understand your velocity or size. It doesn't map directly to revenue, but it is a useful standardization.\n\nMRR is computed by \"normalizing\" subscriptions to a 1-month period. For example, a subscription that is $8 per month, will contribute $8 to MRR while it is active. An annual subscription that costs $120 per year will contribute $10 dollars per month to MRR for 12 months. This normalizing of all durations to a 1 month period makes it easier to compare different subscriptions of different durations together.\n\nEach value is a snapshot at the end of the period. For example, a daily value shows MRR at the end of that calendar day, and a monthly value shows MRR at the end of that calendar month.\n\nFamily Sharing access and Granted Entitlements are excluded. Auto-renew status does not affect MRR while paid access remains active.\n\nWhen filtering or segmenting by Renewal Cycle, MRR uses the cycle each subscription was in on that date. For example, when a subscription renews from Cycle 1 into Cycle 2, its MRR moves to Cycle 2 on the renewal date; its earlier MRR remains in Cycle 1.\n\nMRR is an important measure because it not only captures the size of your subscriber base, but translates that into a real velocity metric for your business. MRR and ARR are considered the standard velocity metrics for subscription software companies.",
         "display_name": "MRR",
         "display_type": "default",
         "documentation_link": "dashboard-and-metrics/charts/monthly-recurring-revenue-mrr-chart",
-        "end_date": 1796169600,
+        "end_date": 1796256000,
         "filtering_allowed": true,
         "last_computed_at": null,
         "measures": [
@@ -1802,10 +1802,10 @@
         "segmenting_allowed": true,
         "segments": null,
         "segments_limit": null,
-        "start_date": 1788393600,
+        "start_date": 1788480000,
         "summary": {
           "average": {
-            "MRR": 34.35
+            "MRR": 34.87
           }
         },
         "unsupported_params": null,
@@ -1813,12 +1813,6 @@
           "revenue_type": "revenue"
         },
         "values": [
-          {
-            "cohort": 1788393600,
-            "incomplete": false,
-            "measure": 0,
-            "value": 11.49
-          },
           {
             "cohort": 1788480000,
             "incomplete": false,
@@ -2355,6 +2349,12 @@
           },
           {
             "cohort": 1796169600,
+            "incomplete": false,
+            "measure": 0,
+            "value": 58.29
+          },
+          {
+            "cohort": 1796256000,
             "incomplete": true,
             "measure": 0,
             "value": 58.29
@@ -4209,7 +4209,7 @@
         "display_name": "Revenue",
         "display_type": "default",
         "documentation_link": "dashboard-and-metrics/charts/revenue-chart",
-        "end_date": 1796169600,
+        "end_date": 1796256000,
         "filtering_allowed": true,
         "last_computed_at": null,
         "measures": [
@@ -4236,7 +4236,7 @@
         "segmenting_allowed": true,
         "segments": null,
         "segments_limit": null,
-        "start_date": 1788393600,
+        "start_date": 1788480000,
         "summary": {
           "average": {
             "Revenue": 2.35,
@@ -4252,18 +4252,6 @@
           "revenue_type": "revenue"
         },
         "values": [
-          {
-            "cohort": 1788393600,
-            "incomplete": false,
-            "measure": 0,
-            "value": 0
-          },
-          {
-            "cohort": 1788393600,
-            "incomplete": false,
-            "measure": 1,
-            "value": 0
-          },
           {
             "cohort": 1788480000,
             "incomplete": false,
@@ -5334,12 +5322,24 @@
           },
           {
             "cohort": 1796169600,
-            "incomplete": true,
+            "incomplete": false,
             "measure": 0,
             "value": 0
           },
           {
             "cohort": 1796169600,
+            "incomplete": false,
+            "measure": 1,
+            "value": 0
+          },
+          {
+            "cohort": 1796256000,
+            "incomplete": true,
+            "measure": 0,
+            "value": 0
+          },
+          {
+            "cohort": 1796256000,
             "incomplete": true,
             "measure": 1,
             "value": 0
@@ -7101,11 +7101,11 @@
       },
       "data": {
         "category": "actives",
-        "description": "Active Subscriptions shows the number of paid subscriptions granting access at the end of each period charted. Billing-retry periods remain active while access continues.\n\nFamily Sharing access and promotional store subscriptions are excluded because the customer did not make a payment.\n\nSubscriptions that have auto-renew disabled are still counted in Active Subscriptions. Refunded subscriptions remain active until paid access ends, which is usually when the refund is processed but can differ if access continues for the rest of the billing period.\n\nWhen filtering or segmenting by Renewal Cycle, Active Subscriptions uses the cycle each subscription was in on that date. For example, when a subscription renews from Cycle 1 into Cycle 2, it moves to Cycle 2 on the renewal date; before that it counts in Cycle 1.\n\nActive subscriptions is important as a measure of the number of individual, recurring relationships you are currently serving and is a proxy for the size of the business.",
+        "description": "Active Subscriptions shows the number of paid subscriptions granting access at the end of each period charted. Billing-retry periods remain active while access continues.\n\nFamily Sharing access and Granted Entitlements are excluded because the customer did not make a payment.\n\nSubscriptions that have auto-renew disabled are still counted in Active Subscriptions. Refunded subscriptions remain active until paid access ends, which is usually when the refund is processed but can differ if access continues for the rest of the billing period.\n\nWhen filtering or segmenting by Renewal Cycle, Active Subscriptions uses the cycle each subscription was in on that date. For example, when a subscription renews from Cycle 1 into Cycle 2, it moves to Cycle 2 on the renewal date; before that it counts in Cycle 1.\n\nActive subscriptions is important as a measure of the number of individual, recurring relationships you are currently serving and is a proxy for the size of the business.",
         "display_name": "Active Subscriptions",
         "display_type": "default",
         "documentation_link": "dashboard-and-metrics/charts/active-subscriptions-chart",
-        "end_date": 1796169600,
+        "end_date": 1796256000,
         "filtering_allowed": true,
         "last_computed_at": null,
         "measures": [
@@ -7124,21 +7124,15 @@
         "segmenting_allowed": true,
         "segments": null,
         "segments_limit": null,
-        "start_date": 1788393600,
+        "start_date": 1788480000,
         "summary": {
           "average": {
-            "Actives": 4.1
+            "Actives": 4.16
           }
         },
         "unsupported_params": null,
         "user_selectors": {},
         "values": [
-          {
-            "cohort": 1788393600,
-            "incomplete": false,
-            "measure": 0,
-            "value": 1
-          },
           {
             "cohort": 1788480000,
             "incomplete": false,
@@ -7675,6 +7669,12 @@
           },
           {
             "cohort": 1796169600,
+            "incomplete": false,
+            "measure": 0,
+            "value": 7
+          },
+          {
+            "cohort": 1796256000,
             "incomplete": true,
             "measure": 0,
             "value": 7
@@ -9398,11 +9398,11 @@
       },
       "data": {
         "category": "trials",
-        "description": "Active Trials shows the number of active trials at the end of the period. This includes all trials, regardless of whether they are set to auto-convert on completion.\n\nThe volume of Active Trials is a good leading indicator to growth of Active Subscriptions and therefore MRR. If the volume of active trials is increasing or decreasing it indicates that your business may be accelerating or decelerating respectively. The Active Trials Movement chart can help you understand these movements.",
+        "description": "Active Trials shows the number of free trials granting access at the end of the period. Auto-renew status does not affect whether a trial is active while it still grants access. A trial whose access is revoked before its scheduled end is not counted.\n\nThe volume of Active Trials is a good leading indicator to growth of Active Subscriptions and therefore MRR. If the volume of active trials is increasing or decreasing it indicates that your business may be accelerating or decelerating respectively. The Active Trials Movement chart can help you understand these movements.",
         "display_name": "Active Trials",
         "display_type": "default",
         "documentation_link": "dashboard-and-metrics/charts/active-trials-chart",
-        "end_date": 1796169600,
+        "end_date": 1796256000,
         "filtering_allowed": true,
         "last_computed_at": null,
         "measures": [
@@ -9421,7 +9421,7 @@
         "segmenting_allowed": true,
         "segments": null,
         "segments_limit": null,
-        "start_date": 1788393600,
+        "start_date": 1788480000,
         "summary": {
           "average": {
             "Active Trials": 0.22
@@ -9430,12 +9430,6 @@
         "unsupported_params": null,
         "user_selectors": {},
         "values": [
-          {
-            "cohort": 1788393600,
-            "incomplete": false,
-            "measure": 0,
-            "value": 0
-          },
           {
             "cohort": 1788480000,
             "incomplete": false,
@@ -9972,6 +9966,12 @@
           },
           {
             "cohort": 1796169600,
+            "incomplete": false,
+            "measure": 0,
+            "value": 0
+          },
+          {
+            "cohort": 1796256000,
             "incomplete": true,
             "measure": 0,
             "value": 0
@@ -11843,7 +11843,7 @@
       },
       "data": {
         "category": "actives",
-        "description": "The Subscription Status chart breaks down Active Subscriptions, Active Trials, MRR, ARR, or Subscription Revenue by the current status of the underlying subscription that currently grants access and contributes to that measure.\n\nA subscription will have a status of Billing Issue if it's currently in a grace period or a billing retry where access remains active. Billing retries where access has ended are not included in the chart. Set to Cancel includes subscriptions that will not renew, will pause, or require price-increase consent. Set to Renew includes subscriptions that will renew, change products, or have already renewed. Other states are shown as Unknown.\n\nActive Trials counts trials. Trials do not contribute to Active Subscriptions, MRR, or ARR.\n\nEach measure can then be filtered or segmented by values like Product Duration, Expiration Month, and more to understand how the portion Set to Cancel or in a Billing Issue state is affected by these dimensions.\n\nWhen filtering or segmenting by Renewal Cycle, the chart uses the cycle from each subscription's latest current event.",
+        "description": "The Subscription Status chart breaks down Active Subscriptions, Active Trials, MRR, ARR, or Subscription Revenue by the current status of the underlying subscription that currently grants access and contributes to that measure.\n\nA subscription will have a status of Billing Issue if it's currently in a grace period or a billing retry where access remains active. Billing retries where access has ended are not included in the chart. Set to Cancel includes subscriptions that will not renew, will pause, or require price-increase consent. Set to Renew includes subscriptions that will renew, change products, or have already renewed. Other states are shown as Unknown.\n\nActive Trials counts trials. Trials do not contribute to Active Subscriptions, MRR, or ARR.\n\nFamily Sharing access and Granted Entitlements are excluded from every measure. Only regular paid subscriptions and trials are included.\n\nEach measure can then be filtered or segmented by values like Product Duration, Expiration Month, and more to understand how the portion Set to Cancel or in a Billing Issue state is affected by these dimensions.\n\nWhen filtering or segmenting by Renewal Cycle, the chart uses the cycle from each subscription's latest current event.",
         "display_name": "Subscription Status",
         "display_type": "conversion",
         "documentation_link": "dashboard-and-metrics/charts/subscription-status-chart",
@@ -11871,7 +11871,7 @@
           {
             "chartable": true,
             "decimal_precision": 0,
-            "description": "The number of currently active subscriptions that are set to cancel at the end of their current period.",
+            "description": "The number of currently active subscriptions that will not renew, will pause, or require price-increase consent.",
             "display_name": "Active Subscriptions Set to Cancel",
             "scale": "absolute",
             "tabulable": true,
@@ -11898,7 +11898,7 @@
           {
             "chartable": true,
             "decimal_precision": 1,
-            "description": "The portion of currently active subscriptions that are set to cancel at the end of their current period.",
+            "description": "The portion of currently active subscriptions that will not renew, will pause, or require price-increase consent.",
             "display_name": "Active Subscriptions Set to Cancel Percentage",
             "scale": "relative",
             "tabulable": true,
