@@ -26,8 +26,8 @@ const basicFeatures = [
 const lifetimeFeatures = [
   "Everything in Basic, with unlimited trips",
   "5 booking imports a month: forward a confirmation email, or add a PDF or screenshot",
-  "Live flight tracking and alerts for 2 flight legs a month",
-  "Every other flight follows its schedule: flight card, map and Live Activity from the planned times",
+  "Departure, arrival and flight-progress updates on every flight, worked out from its booked times",
+  "Live tracking for 2 flight legs a month, adding delay, gate, terminal and baggage-belt alerts",
   "Live Activity and Dynamic Island on iPhone; flight progress in notifications and widgets on Android",
   "Connect Claude, ChatGPT or another AI assistant to your trips",
 ]
@@ -161,7 +161,8 @@ const comparisonRows: PlanRow[] = [
   { label: "Siri, Shortcuts and Spotlight (iPhone)", basic: true, lifetime: true, pro: true },
   { label: "AI assistant connection (Claude, ChatGPT and others)", basic: false, lifetime: true, pro: true },
   { label: "Booking import from forwarded emails, PDFs and screenshots", basic: false, lifetime: "5 a month", pro: "30 a month" },
-  { label: "Live flight tracking and alerts on supported flights", basic: false, lifetime: "2 flight legs a month", pro: "12 flight legs a month" },
+  { label: "Departure, arrival and flight-progress updates from booked times", basic: false, lifetime: "Every flight", pro: "Every flight" },
+  { label: "Live tracking with delay, gate, terminal and baggage-belt alerts (supported flights)", basic: false, lifetime: "2 flight legs a month", pro: "12 flight legs a month" },
   { label: "Free-cancellation deadlines read from imported confirmations", basic: false, lifetime: true, pro: true },
   { label: "Flight-number autofill", basic: false, lifetime: false, pro: true },
   { label: "Live Activity, Dynamic Island, Android flight-progress notifications and widgets", basic: false, lifetime: true, pro: true },
@@ -181,7 +182,7 @@ const pricingFaqs = [
   {
     question: "What is TripCache Lifetime?",
     answer:
-      "Lifetime is a one-time $99.99 purchase (US price) with no subscription. It gives you unlimited trips, 5 booking imports a month from forwarded emails, PDFs or screenshots, live flight tracking and alerts for 2 flight legs a month, a schedule-based flight card, map and Live Activity for every other flight, and AI assistant connections for Claude, ChatGPT and others. Allowances reset on the 1st of each month (UTC). Live Activity and Dynamic Island on iPhone, and flight-progress notifications and widgets on Android, are included. It is not Pro forever: Pro has larger monthly allowances and flight-number autofill.",
+      "Lifetime is a one-time $99.99 purchase (US price) with no subscription. It gives you unlimited trips, 5 booking imports a month from forwarded emails, PDFs or screenshots, departure, arrival and flight-progress updates on every flight from its booked times, live tracking with delay, gate, terminal and baggage-belt alerts for 2 flight legs a month, and AI assistant connections for Claude, ChatGPT and others. Allowances reset on the 1st of each month (UTC). Live Activity and Dynamic Island on iPhone, and flight-progress notifications and widgets on Android, are included. It is not Pro forever: Pro has larger monthly allowances and flight-number autofill.",
   },
   {
     question: "Lifetime or Pro: which should I choose?",
