@@ -121,7 +121,7 @@ export function Included({ value, onViolet = false }: { value: boolean | string;
   )
 }
 
-export type PlanRow = { label: string; basic: boolean | string; pro: boolean | string }
+export type PlanRow = { label: string; basic: boolean | string; pro: boolean | string; lifetime?: boolean | string }
 
 /** Hairline Basic / Pro table: tabular figures, violet checks, muted dashes, Pro column lightly tinted. */
 export function PlanTable({
@@ -130,13 +130,16 @@ export function PlanTable({
   className,
   basicLabel = "Basic",
   proLabel = "Pro",
+  lifetimeLabel = "Lifetime",
 }: {
   rows: PlanRow[]
   caption: string
   className?: string
   basicLabel?: string
   proLabel?: string
+  lifetimeLabel?: string
 }) {
+  const showLifetime = rows.some((row) => row.lifetime !== undefined)
   return (
     <div className={cx("overflow-hidden rounded-[26px] border border-tc-line bg-white shadow-[0_1px_2px_rgba(14,14,14,0.04),0_30px_60px_-44px_rgba(45,27,87,0.45)]", className)}>
       <table className="w-full border-collapse text-left">
@@ -149,6 +152,11 @@ export function PlanTable({
             <th scope="col" className="w-[72px] px-1.5 py-4 text-center font-tc-display text-[17px] font-semibold text-tc-ink sm:w-[22%] sm:px-2 sm:text-[19px]">
               {basicLabel}
             </th>
+            {showLifetime ? (
+              <th scope="col" className="w-[84px] px-1.5 py-4 text-center font-tc-display text-[17px] font-semibold text-tc-ink sm:w-[20%] sm:px-2 sm:text-[19px]">
+                {lifetimeLabel}
+              </th>
+            ) : null}
             <th scope="col" className="w-[96px] bg-tc-violet-soft/45 px-1.5 py-4 text-center font-tc-display text-[17px] font-semibold text-tc-violet sm:w-[26%] sm:px-2 sm:text-[19px]">
               {proLabel}
             </th>
@@ -163,6 +171,11 @@ export function PlanTable({
               <td className="px-1.5 py-4 text-center sm:px-2">
                 <Included value={row.basic} />
               </td>
+              {showLifetime ? (
+                <td className="px-1.5 py-4 text-center sm:px-2">
+                  <Included value={row.lifetime ?? false} />
+                </td>
+              ) : null}
               <td className="bg-tc-violet-soft/45 px-1.5 py-4 text-center sm:px-2">
                 <Included value={row.pro} onViolet />
               </td>

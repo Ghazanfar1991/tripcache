@@ -139,17 +139,17 @@ export const FAQS = [
   {
     question: "What is TripCache?",
     answer:
-      "TripCache is a post-booking travel organizer app for iPhone and Android. It keeps flights, stays, cancellation deadlines, travel documents and expenses in one itinerary. Basic is free; Pro adds booking-email import, live flight-status alerts on supported flights, and Live Activity and widgets. TripCache is an independent app and has no connection to Sabre's TripCase.",
+      "TripCache is a post-booking travel organizer app for iPhone and Android. It keeps flights, stays, cancellation deadlines, travel documents and expenses in one itinerary. Basic is free; Pro adds booking-email import, live flight-status alerts on supported flights, and Live Activity and widgets; Lifetime offers them for a single payment, with monthly allowances. TripCache is an independent app and has no connection to Sabre's TripCase.",
   },
   {
     question: "Is TripCache free?",
     answer:
-      "Yes. Basic is free and includes manual trips, cancellation-deadline and check-in reminders, boarding-pass scanning, the document vault, expenses and budgets, CSV and PDF export, the trip map, and travel history. Pro adds booking-email import, live flight-status alerts, and Live Activity and widgets. Storage limits are the same on both plans. You upgrade to Pro inside the mobile app.",
+      "Yes. Basic is free and includes up to 3 active trips (past trips don't count), cancellation-deadline and check-in reminders, boarding-pass scanning, the document vault, expenses and budgets, CSV and PDF export, the trip map, and travel history. Pro adds unlimited trips, booking-email import, live flight-status alerts, and Live Activity and widgets. Or pay once for Lifetime ($99.99 in the US): unlimited trips, 5 imports and 2 live-tracked flight legs a month, Live Activity and widgets, and AI assistant connections. Storage limits are the same on every plan. You upgrade inside the mobile app.",
   },
   {
     question: "How does booking-email import work?",
     answer:
-      "Pro gives you a TripCache forwarding address. Send a supported booking confirmation to that address and TripCache extracts the details, including from attached PDFs and screenshots, into a draft. You review and correct the draft before adding it to your itinerary. Imports count toward a monthly allowance.",
+      "Pro gives you a TripCache forwarding address. Send a supported booking confirmation to that address and TripCache extracts the details, including from attached PDFs and screenshots, into a draft. You review and correct the draft before adding it to your itinerary. Imports count toward a monthly allowance: 30 a month on Pro and 5 a month on Lifetime.",
   },
   {
     question: "How do free-cancellation reminders work?",

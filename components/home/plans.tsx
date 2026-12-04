@@ -9,17 +9,24 @@ const EASE = [0.16, 1, 0.3, 1] as const
 
 /** Plan facts follow seo/research/app-feature-inventory.md and the app paywall (components/paywall/paywallHero.ts). */
 const BASIC = [
-  "Unlimited trips, boarding-pass scanning and the document vault",
+  "Up to 3 active trips, boarding-pass scanning and the document vault",
   "Cancellation-deadline and check-in reminders",
   "Expenses in 153 currencies, with budgets",
   "CSV and PDF export, live calendar feed, trip map and offline access",
 ]
-const PRO = [
-  "Everything in Basic",
+const LIFETIME = [
+  "Unlimited trips",
+  "5 booking imports a month",
+  "Live flight alerts for 2 flight legs a month",
+  "Live Activity, Dynamic Island and widgets",
   "Connect Claude, ChatGPT or another AI assistant",
-  "Booking import from emails, PDFs and screenshots (monthly allowance)",
+]
+const PRO = [
+  "Everything in Basic, with unlimited trips",
+  "Connect Claude, ChatGPT or another AI assistant",
+  "30 booking imports a month from emails, PDFs and screenshots",
   "Flight-number autofill",
-  "Live flight alerts on supported flights",
+  "Live flight alerts for 12 flight legs a month",
   "Live Activity, Dynamic Island and widgets",
 ]
 
@@ -33,10 +40,10 @@ export function Plans() {
       <div className="mx-auto max-w-[1080px] px-5 sm:px-8">
         <div className="text-center">
           <h2 className="text-balance font-tc-display text-[clamp(36px,4.8vw,60px)] font-semibold leading-[1.04] tracking-[-0.02em] text-tc-ink">
-            Free to start. Pro when it helps.
+            Free to start. Pro or Lifetime when it helps.
           </h2>
           <p className="mx-auto mt-5 max-w-[52ch] text-pretty text-[18px] leading-8 text-tc-ink-2 sm:text-[19px]">
-            TripCache is free to download. Upgrade when you want your inbox to do the typing.
+            TripCache is free to download. Subscribe to Pro, or pay once for Lifetime, when you want your inbox to do the typing.
           </p>
 
           <div
@@ -165,9 +172,55 @@ export function Plans() {
           </div>
         </div>
 
+        <article className="relative mt-6 overflow-hidden rounded-[30px] bg-[linear-gradient(160deg,#1d1a24_0%,#121212_70%)] p-8 text-white ring-1 ring-[#fec84b]/35 shadow-[0_40px_80px_-44px_rgba(18,18,18,0.9)] sm:p-10">
+          <span aria-hidden="true" className="tc-bloom pointer-events-none absolute -right-28 -top-32 size-80 rounded-full bg-[#fec84b] opacity-20" />
+          <div className="relative grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
+            <div>
+              <div className="flex flex-wrap items-center gap-2.5">
+                <h3 className="font-tc-display text-[24px] font-semibold">Lifetime</h3>
+                <span className="rounded-full bg-[#fec84b] px-2.5 py-1 text-[12px] font-bold text-tc-ink">Pay once · no subscription</span>
+              </div>
+              <p className="mt-1 text-[15px] text-white/70">For a few trips a year, without another subscription.</p>
+              <p className="mt-6 flex items-baseline gap-2">
+                <span className="font-tc-display text-[60px] font-semibold leading-none tracking-[-0.02em] tabular-nums">$99.99</span>
+                <span className="text-[16px] text-white/70">once</span>
+              </p>
+              <p className="mt-2 text-[14px] text-white/70">
+                One payment for the life of TripCache. Allowances reset on the 1st of each month.
+              </p>
+            </div>
+            <div>
+              <ul className="grid gap-3.5 sm:grid-cols-2">
+                {LIFETIME.map((feature) => (
+                  <li key={feature} className="flex items-start gap-3 text-[15.5px] text-white/90">
+                    <Check className="mt-0.5 size-[18px] shrink-0 text-[#fec84b]" strokeWidth={2.4} aria-hidden="true" />
+                    {feature}
+                  </li>
+                ))}
+              </ul>
+              <div className="mt-8 flex flex-wrap items-center gap-4">
+                <a
+                  href="#download"
+                  className="tc-press inline-flex h-12 items-center justify-center rounded-[12px] bg-white px-6 text-[15px] font-semibold text-tc-ink transition-colors hover:bg-[#fff4d6]"
+                >
+                  Get Lifetime in the app
+                </a>
+                <Link
+                  href="/pricing#compare"
+                  prefetch={false}
+                  className="inline-flex items-center gap-1 text-[15px] font-medium text-white/80 underline-offset-4 transition-colors hover:text-white hover:underline"
+                >
+                  Lifetime vs Pro
+                  <ArrowUpRight className="size-4" aria-hidden="true" />
+                </Link>
+              </div>
+            </div>
+          </div>
+        </article>
+
         <p className="mx-auto mt-8 max-w-[70ch] text-center text-[13.5px] leading-6 text-tc-mute">
-          US prices as of November 2026; your store may show local pricing. You upgrade to Pro inside the mobile app.
-          Storage limits are the same on both plans.
+          US prices as of December 2026; your store may show local pricing. You upgrade inside the mobile app.
+          Storage limits are the same on every plan.
         </p>
       </div>
     </section>
