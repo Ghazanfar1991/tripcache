@@ -85,11 +85,11 @@ const mobileApplicationSchema = {
   url: SITE_URL,
   image: `${SITE_URL}/app-icon-violet-indigo.webp`,
   description:
-    "TripCache is a post-booking travel organizer for iPhone and Android. The free Basic plan includes cancellation-deadline and check-in reminders, boarding-pass scanning, a document vault, expenses and CSV or PDF export. TripCache Pro adds AI assistant access for Claude and ChatGPT, booking-email and screenshot import, flight-number autofill and live flight-status alerts on supported flights; Pro Yearly starts with a 14-day free trial.",
+    "TripCache is a post-booking travel organizer for iPhone and Android. The free Basic plan includes cancellation-deadline and check-in reminders, boarding-pass scanning, a document vault, expenses and CSV or PDF export. TripCache Pro adds AI assistant access for Claude and ChatGPT, booking-email and screenshot import, flight-number autofill and live flight-status alerts on supported flights; Pro Yearly starts with a 14-day free trial. TripCache Lifetime is a one-time purchase with unlimited trips, AI assistant access, and a monthly allowance of booking imports and live-tracked flights.",
   downloadUrl: [IOS_STORE_URL, ANDROID_STORE_URL],
   inLanguage: "en",
   featureList: [
-    "Unlimited trips and bookings (Basic, free)",
+    "Up to 3 active trips at a time (Basic, free); unlimited trips (Lifetime and Pro)",
     "Trips with flights, stays, rental cars, trains, buses, parking, events, restaurants, tours and meetings (Basic, free)",
     "Cancellation-deadline reminders 7 days, 2 days or 1 day before, or on the day (Basic, free)",
     "Check-in reminders 48 and 24 hours before departure, with a check-in shortcut (Basic, free)",
@@ -117,7 +117,7 @@ const mobileApplicationSchema = {
       "@type": "Offer",
       name: "TripCache Basic",
       description:
-        "Free plan: unlimited trips, cancellation-deadline and check-in reminders, boarding-pass scanning, the document vault, expenses in 153 currencies, CSV and PDF export, CSV import, live calendar feed, trip map, travel history and offline access. Storage limits are the same on every plan.",
+        "Free plan: up to 3 active trips at a time (past trips don't count), cancellation-deadline and check-in reminders, boarding-pass scanning, the document vault, expenses in 153 currencies, CSV and PDF export, CSV import, live calendar feed, trip map, travel history and offline access. Storage limits are the same on every plan.",
       price: "0",
       priceCurrency: "USD",
       url: PRICING_URL,
@@ -184,6 +184,16 @@ const mobileApplicationSchema = {
         },
       ],
       url: IOS_STORE_URL,
+    },
+    {
+      "@type": "Offer",
+      name: "TripCache Lifetime",
+      description:
+        "One-time purchase on the App Store and Google Play, no subscription. Unlimited trips, 5 booking imports a month from forwarded emails, PDFs or screenshots, live flight tracking and alerts for 2 flight legs a month with schedule-based updates for every other flight, Live Activity, Dynamic Island, Android flight-progress notifications and widgets, and AI assistant access for Claude, ChatGPT and others. Allowances reset on the 1st of each month (UTC).",
+      price: "99.99",
+      priceCurrency: "USD",
+      eligibleRegion: US_REGION,
+      url: PRICING_URL,
     },
   ],
 }
