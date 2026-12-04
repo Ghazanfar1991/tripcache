@@ -1,41 +1,20 @@
 {
   "source": "App Store Connect Sales and Trends Summary Sales Report",
-  "generatedAt": "2026-12-02T05:21:46.389Z",
+  "generatedAt": "2026-12-04T16:40:36.631Z",
   "appleId": "6758403056",
   "timezone": "America/Los_Angeles",
   "reportingLagDays": 1,
   "coveredDateRange": {
-    "startDate": "2026-11-03",
-    "endDate": "2026-11-30"
+    "startDate": "2026-11-05",
+    "endDate": "2026-12-02"
   },
-  "latestReportedDate": "2026-11-30",
+  "latestReportedDate": "2026-12-02",
   "totals28Days": {
-    "firstTimeDownloads": 33,
-    "redownloads": 3,
-    "updates": 51
+    "firstTimeDownloads": 34,
+    "redownloads": 2,
+    "updates": 45
   },
   "daily": [
-    {
-      "date": "2026-10-28",
-      "reportAvailable": true,
-      "firstTimeDownloads": 1,
-      "redownloads": 0,
-      "updates": 0
-    },
-    {
-      "date": "2026-10-29",
-      "reportAvailable": false,
-      "firstTimeDownloads": 0,
-      "redownloads": 0,
-      "updates": 0
-    },
-    {
-      "date": "2026-10-30",
-      "reportAvailable": true,
-      "firstTimeDownloads": 2,
-      "redownloads": 0,
-      "updates": 0
-    },
     {
       "date": "2026-10-31",
       "reportAvailable": true,
@@ -255,6 +234,27 @@
     },
     {
       "date": "2026-12-01",
+      "reportAvailable": true,
+      "firstTimeDownloads": 2,
+      "redownloads": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-02",
+      "reportAvailable": true,
+      "firstTimeDownloads": 1,
+      "redownloads": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-03",
+      "reportAvailable": false,
+      "firstTimeDownloads": 0,
+      "redownloads": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-04",
       "reportAvailable": false,
       "firstTimeDownloads": 0,
       "redownloads": 0,

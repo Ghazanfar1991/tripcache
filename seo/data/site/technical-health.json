@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T09:44:49.761Z",
+  "generatedAt": "2026-12-04T16:40:13.443Z",
   "baseUrl": "https://trip-cache.com",
   "status": "PASS",
   "checks": {
@@ -15,5 +15,8 @@
     "duplicateDescriptionGroups": 0
   },
   "failures": [],
-  "warnings": []
+  "warnings": [
+    "/ meta description is 190 characters; aim for ≤160",
+    "/pricing meta description is 167 characters; aim for ≤160"
+  ]
 }
