@@ -27,7 +27,7 @@ const lifetimeFeatures = [
   "Everything in Basic, with unlimited trips",
   "5 booking imports a month: forward a confirmation email, or add a PDF or screenshot",
   "Live flight tracking and alerts for 2 flight legs a month",
-  "Every other flight follows its schedule: flight card, map and updates from the planned times",
+  "Every other flight follows its schedule: flight card, map and Live Activity from the planned times",
   "Live Activity and Dynamic Island on iPhone; flight progress in notifications and widgets on Android",
   "Connect Claude, ChatGPT or another AI assistant to your trips",
 ]
@@ -181,7 +181,7 @@ const pricingFaqs = [
   {
     question: "What is TripCache Lifetime?",
     answer:
-      "Lifetime is a one-time $99.99 purchase (US price) with no subscription. It gives you unlimited trips, 5 booking imports a month from forwarded emails, PDFs or screenshots, live flight tracking and alerts for 2 flight legs a month, schedule-based flight updates for every other flight, and AI assistant connections for Claude, ChatGPT and others. Allowances reset on the 1st of each month (UTC). Live Activity and Dynamic Island on iPhone, and flight-progress notifications and widgets on Android, are included. It is not Pro forever: Pro has larger monthly allowances and flight-number autofill.",
+      "Lifetime is a one-time $99.99 purchase (US price) with no subscription. It gives you unlimited trips, 5 booking imports a month from forwarded emails, PDFs or screenshots, live flight tracking and alerts for 2 flight legs a month, a schedule-based flight card, map and Live Activity for every other flight, and AI assistant connections for Claude, ChatGPT and others. Allowances reset on the 1st of each month (UTC). Live Activity and Dynamic Island on iPhone, and flight-progress notifications and widgets on Android, are included. It is not Pro forever: Pro has larger monthly allowances and flight-number autofill.",
   },
   {
     question: "Lifetime or Pro: which should I choose?",
