@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T09:45:12.800Z",
+  "generatedAt": "2026-12-04T16:40:37.360Z",
   "currency": "AUD",
   "reportingWindow": {
-    "startDate": "2026-09-04",
-    "endDate": "2026-12-03"
+    "startDate": "2026-09-06",
+    "endDate": "2026-12-05"
   },
   "charts": {
     "mrr": {
@@ -123,6 +123,14 @@
             "id": "product_id",
             "object": "chart_filter_option",
             "options": [
+              {
+                "display_name": "TripCache Lifetime (tripcache_lifetime)",
+                "id": "prod6754887cc8"
+              },
+              {
+                "display_name": "TripCache Lifetime (tripcache_lifetime)",
+                "id": "prodde464bf9ff"
+              },
               {
                 "display_name": "pro_yearly:yearly",
                 "id": "prode8bc8722b1"
@@ -1347,10 +1355,6 @@
             "object": "chart_filter_option",
             "options": [
               {
-                "display_name": "New Paywall",
-                "id": "pw68dfc0aa98594b35"
-              },
-              {
                 "display_name": "Trip Cache Paywall",
                 "id": "pw97ff310eddaf4ed3"
               }
@@ -1783,7 +1787,7 @@
         "display_name": "MRR",
         "display_type": "default",
         "documentation_link": "dashboard-and-metrics/charts/monthly-recurring-revenue-mrr-chart",
-        "end_date": 1796256000,
+        "end_date": 1796428800,
         "filtering_allowed": true,
         "last_computed_at": null,
         "measures": [
@@ -1802,10 +1806,10 @@
         "segmenting_allowed": true,
         "segments": null,
         "segments_limit": null,
-        "start_date": 1788480000,
+        "start_date": 1788652800,
         "summary": {
           "average": {
-            "MRR": 34.87
+            "MRR": 35.9
           }
         },
         "unsupported_params": null,
@@ -1813,18 +1817,6 @@
           "revenue_type": "revenue"
         },
         "values": [
-          {
-            "cohort": 1788480000,
-            "incomplete": false,
-            "measure": 0,
-            "value": 11.49
-          },
-          {
-            "cohort": 1788566400,
-            "incomplete": false,
-            "measure": 0,
-            "value": 11.49
-          },
           {
             "cohort": 1788652800,
             "incomplete": false,
@@ -2355,6 +2347,18 @@
           },
           {
             "cohort": 1796256000,
+            "incomplete": false,
+            "measure": 0,
+            "value": 58.29
+          },
+          {
+            "cohort": 1796342400,
+            "incomplete": true,
+            "measure": 0,
+            "value": 58.29
+          },
+          {
+            "cohort": 1796428800,
             "incomplete": true,
             "measure": 0,
             "value": 58.29
@@ -2481,6 +2485,14 @@
             "id": "product_id",
             "object": "chart_filter_option",
             "options": [
+              {
+                "display_name": "TripCache Lifetime (tripcache_lifetime)",
+                "id": "prod6754887cc8"
+              },
+              {
+                "display_name": "TripCache Lifetime (tripcache_lifetime)",
+                "id": "prodde464bf9ff"
+              },
               {
                 "display_name": "pro_yearly:yearly",
                 "id": "prode8bc8722b1"
@@ -3761,10 +3773,6 @@
             "object": "chart_filter_option",
             "options": [
               {
-                "display_name": "New Paywall",
-                "id": "pw68dfc0aa98594b35"
-              },
-              {
                 "display_name": "Trip Cache Paywall",
                 "id": "pw97ff310eddaf4ed3"
               }
@@ -4209,7 +4217,7 @@
         "display_name": "Revenue",
         "display_type": "default",
         "documentation_link": "dashboard-and-metrics/charts/revenue-chart",
-        "end_date": 1796256000,
+        "end_date": 1796428800,
         "filtering_allowed": true,
         "last_computed_at": null,
         "measures": [
@@ -4236,7 +4244,7 @@
         "segmenting_allowed": true,
         "segments": null,
         "segments_limit": null,
-        "start_date": 1788480000,
+        "start_date": 1788652800,
         "summary": {
           "average": {
             "Revenue": 2.35,
@@ -4252,30 +4260,6 @@
           "revenue_type": "revenue"
         },
         "values": [
-          {
-            "cohort": 1788480000,
-            "incomplete": false,
-            "measure": 0,
-            "value": 0
-          },
-          {
-            "cohort": 1788480000,
-            "incomplete": false,
-            "measure": 1,
-            "value": 0
-          },
-          {
-            "cohort": 1788566400,
-            "incomplete": false,
-            "measure": 0,
-            "value": 0
-          },
-          {
-            "cohort": 1788566400,
-            "incomplete": false,
-            "measure": 1,
-            "value": 0
-          },
           {
             "cohort": 1788652800,
             "incomplete": false,
@@ -5334,12 +5318,36 @@
           },
           {
             "cohort": 1796256000,
-            "incomplete": true,
+            "incomplete": false,
             "measure": 0,
             "value": 0
           },
           {
             "cohort": 1796256000,
+            "incomplete": false,
+            "measure": 1,
+            "value": 0
+          },
+          {
+            "cohort": 1796342400,
+            "incomplete": true,
+            "measure": 0,
+            "value": 0
+          },
+          {
+            "cohort": 1796342400,
+            "incomplete": true,
+            "measure": 1,
+            "value": 0
+          },
+          {
+            "cohort": 1796428800,
+            "incomplete": true,
+            "measure": 0,
+            "value": 0
+          },
+          {
+            "cohort": 1796428800,
             "incomplete": true,
             "measure": 1,
             "value": 0
@@ -5466,6 +5474,14 @@
             "id": "product_id",
             "object": "chart_filter_option",
             "options": [
+              {
+                "display_name": "TripCache Lifetime (tripcache_lifetime)",
+                "id": "prod6754887cc8"
+              },
+              {
+                "display_name": "TripCache Lifetime (tripcache_lifetime)",
+                "id": "prodde464bf9ff"
+              },
               {
                 "display_name": "pro_yearly:yearly",
                 "id": "prode8bc8722b1"
@@ -6690,10 +6706,6 @@
             "object": "chart_filter_option",
             "options": [
               {
-                "display_name": "New Paywall",
-                "id": "pw68dfc0aa98594b35"
-              },
-              {
                 "display_name": "Trip Cache Paywall",
                 "id": "pw97ff310eddaf4ed3"
               }
@@ -7105,7 +7117,7 @@
         "display_name": "Active Subscriptions",
         "display_type": "default",
         "documentation_link": "dashboard-and-metrics/charts/active-subscriptions-chart",
-        "end_date": 1796256000,
+        "end_date": 1796428800,
         "filtering_allowed": true,
         "last_computed_at": null,
         "measures": [
@@ -7124,27 +7136,15 @@
         "segmenting_allowed": true,
         "segments": null,
         "segments_limit": null,
-        "start_date": 1788480000,
+        "start_date": 1788652800,
         "summary": {
           "average": {
-            "Actives": 4.16
+            "Actives": 4.3
           }
         },
         "unsupported_params": null,
         "user_selectors": {},
         "values": [
-          {
-            "cohort": 1788480000,
-            "incomplete": false,
-            "measure": 0,
-            "value": 1
-          },
-          {
-            "cohort": 1788566400,
-            "incomplete": false,
-            "measure": 0,
-            "value": 1
-          },
           {
             "cohort": 1788652800,
             "incomplete": false,
@@ -7675,6 +7675,18 @@
           },
           {
             "cohort": 1796256000,
+            "incomplete": false,
+            "measure": 0,
+            "value": 7
+          },
+          {
+            "cohort": 1796342400,
+            "incomplete": true,
+            "measure": 0,
+            "value": 7
+          },
+          {
+            "cohort": 1796428800,
             "incomplete": true,
             "measure": 0,
             "value": 7
@@ -7801,6 +7813,14 @@
             "id": "product_id",
             "object": "chart_filter_option",
             "options": [
+              {
+                "display_name": "TripCache Lifetime (tripcache_lifetime)",
+                "id": "prod6754887cc8"
+              },
+              {
+                "display_name": "TripCache Lifetime (tripcache_lifetime)",
+                "id": "prodde464bf9ff"
+              },
               {
                 "display_name": "pro_yearly:yearly",
                 "id": "prode8bc8722b1"
@@ -8993,10 +9013,6 @@
             "object": "chart_filter_option",
             "options": [
               {
-                "display_name": "New Paywall",
-                "id": "pw68dfc0aa98594b35"
-              },
-              {
                 "display_name": "Trip Cache Paywall",
                 "id": "pw97ff310eddaf4ed3"
               }
@@ -9402,7 +9418,7 @@
         "display_name": "Active Trials",
         "display_type": "default",
         "documentation_link": "dashboard-and-metrics/charts/active-trials-chart",
-        "end_date": 1796256000,
+        "end_date": 1796428800,
         "filtering_allowed": true,
         "last_computed_at": null,
         "measures": [
@@ -9421,7 +9437,7 @@
         "segmenting_allowed": true,
         "segments": null,
         "segments_limit": null,
-        "start_date": 1788480000,
+        "start_date": 1788652800,
         "summary": {
           "average": {
             "Active Trials": 0.22
@@ -9430,18 +9446,6 @@
         "unsupported_params": null,
         "user_selectors": {},
         "values": [
-          {
-            "cohort": 1788480000,
-            "incomplete": false,
-            "measure": 0,
-            "value": 0
-          },
-          {
-            "cohort": 1788566400,
-            "incomplete": false,
-            "measure": 0,
-            "value": 0
-          },
           {
             "cohort": 1788652800,
             "incomplete": false,
@@ -9972,6 +9976,18 @@
           },
           {
             "cohort": 1796256000,
+            "incomplete": false,
+            "measure": 0,
+            "value": 0
+          },
+          {
+            "cohort": 1796342400,
+            "incomplete": true,
+            "measure": 0,
+            "value": 0
+          },
+          {
+            "cohort": 1796428800,
             "incomplete": true,
             "measure": 0,
             "value": 0
@@ -10098,6 +10114,14 @@
             "id": "product_id",
             "object": "chart_filter_option",
             "options": [
+              {
+                "display_name": "TripCache Lifetime (tripcache_lifetime)",
+                "id": "prod6754887cc8"
+              },
+              {
+                "display_name": "TripCache Lifetime (tripcache_lifetime)",
+                "id": "prodde464bf9ff"
+              },
               {
                 "display_name": "pro_yearly:yearly",
                 "id": "prode8bc8722b1"
@@ -11357,10 +11381,6 @@
             "id": "paywall_id",
             "object": "chart_filter_option",
             "options": [
-              {
-                "display_name": "New Paywall",
-                "id": "pw68dfc0aa98594b35"
-              },
               {
                 "display_name": "Trip Cache Paywall",
                 "id": "pw97ff310eddaf4ed3"

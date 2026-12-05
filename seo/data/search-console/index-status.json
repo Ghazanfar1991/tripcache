@@ -1,19 +1,19 @@
 {
   "source": "Search Console URL Inspection API",
-  "generatedAt": "2026-12-03T09:44:39.078Z",
+  "generatedAt": "2026-12-04T16:39:58.448Z",
   "sitemapUrls": 63,
   "indexed": 59,
   "notIndexed": 4,
   "byCoverageState": {
     "Submitted and indexed": 59,
-    "URL is unknown to Google": 2,
-    "Discovered - currently not indexed": 2
+    "Discovered - currently not indexed": 3,
+    "URL is unknown to Google": 1
   },
   "issues": [
     {
       "path": "/account-delete",
       "kind": "not-indexed",
-      "detail": "URL is unknown to Google"
+      "detail": "Discovered - currently not indexed"
     },
     {
       "path": "/ai-agents/claude",
@@ -38,7 +38,7 @@
     {
       "path": "/blog/travel-booking-organizer-app-2026",
       "kind": "not-indexed",
-      "detail": "URL is unknown to Google"
+      "detail": "Discovered - currently not indexed"
     },
     {
       "path": "/blog/ai-trip-planner-2026",
@@ -48,7 +48,7 @@
     {
       "path": "/blog/travel-itinerary-template-2026",
       "kind": "not-indexed",
-      "detail": "Discovered - currently not indexed"
+      "detail": "URL is unknown to Google"
     }
   ],
   "sitemaps": [
@@ -77,7 +77,7 @@
     {
       "path": "/account-delete",
       "verdict": "NEUTRAL",
-      "coverageState": "URL is unknown to Google",
+      "coverageState": "Discovered - currently not indexed",
       "indexed": false,
       "lastCrawlTime": null,
       "googleCanonical": null,
@@ -85,7 +85,7 @@
       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "crawledAs": null,
+      "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
       "referringUrls": [],
       "richResults": null,
       "firstSeenAt": "2026-10-04T17:04:21.208Z",
@@ -113,6 +113,25 @@
     {
       "path": "/blog/travel-booking-organizer-app-2026",
       "verdict": "NEUTRAL",
+      "coverageState": "Discovered - currently not indexed",
+      "indexed": false,
+      "lastCrawlTime": null,
+      "googleCanonical": null,
+      "userCanonical": null,
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+      "referringUrls": [
+        "/sitemap.xml"
+      ],
+      "richResults": null,
+      "firstSeenAt": "2026-10-04T17:05:50.124Z",
+      "indexedSince": null
+    },
+    {
+      "path": "/blog/travel-itinerary-template-2026",
+      "verdict": "NEUTRAL",
       "coverageState": "URL is unknown to Google",
       "indexed": false,
       "lastCrawlTime": null,
@@ -124,26 +143,6 @@
       "crawledAs": null,
       "referringUrls": [],
       "richResults": null,
-      "firstSeenAt": "2026-10-04T17:05:50.124Z",
-      "indexedSince": null
-    },
-    {
-      "path": "/blog/travel-itinerary-template-2026",
-      "verdict": "NEUTRAL",
-      "coverageState": "Discovered - currently not indexed",
-      "indexed": false,
-      "lastCrawlTime": null,
-      "googleCanonical": null,
-      "userCanonical": null,
-      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
-      "referringUrls": [
-        "/sitemap.xml",
-        "/blog"
-      ],
-      "richResults": null,
       "firstSeenAt": "2026-11-12T16:34:18.636Z",
       "indexedSince": null
     },
@@ -152,7 +151,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-22T06:48:01Z",
+      "lastCrawlTime": "2026-12-04T10:05:43Z",
       "googleCanonical": "https://trip-cache.com",
       "userCanonical": "https://trip-cache.com/",
       "robotsTxtState": "ALLOWED",
@@ -549,7 +548,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-23T09:46:53Z",
+      "lastCrawlTime": "2026-12-04T16:32:46Z",
       "googleCanonical": "https://trip-cache.com/alternatives/tripit",
       "userCanonical": "https://trip-cache.com/alternatives/tripit",
       "robotsTxtState": "ALLOWED",
@@ -578,7 +577,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-21T18:05:32Z",
+      "lastCrawlTime": "2026-12-02T03:49:06Z",
       "googleCanonical": "https://trip-cache.com/blog",
       "userCanonical": "https://trip-cache.com/blog",
       "robotsTxtState": "ALLOWED",
@@ -671,7 +670,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-21T19:33:02Z",
+      "lastCrawlTime": "2026-12-03T03:59:55Z",
       "googleCanonical": "https://trip-cache.com/blog/best-claude-connectors-for-travel",
       "userCanonical": "https://trip-cache.com/blog/best-claude-connectors-for-travel",
       "robotsTxtState": "ALLOWED",
@@ -725,7 +724,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-25T12:44:47Z",
+      "lastCrawlTime": "2026-12-04T16:07:53Z",
       "googleCanonical": "https://trip-cache.com/blog/best-travel-document-organizer-app-2026",
       "userCanonical": "https://trip-cache.com/blog/best-travel-document-organizer-app-2026",
       "robotsTxtState": "ALLOWED",
@@ -752,7 +751,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-25T06:30:55Z",
+      "lastCrawlTime": "2026-12-04T01:20:43Z",
       "googleCanonical": "https://trip-cache.com/blog/best-tripit-alternatives-2026",
       "userCanonical": "https://trip-cache.com/blog/best-tripit-alternatives-2026",
       "robotsTxtState": "ALLOWED",
@@ -865,7 +864,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-21T17:40:31Z",
+      "lastCrawlTime": "2026-12-03T15:20:44Z",
       "googleCanonical": "https://trip-cache.com/blog/does-tripit-work-with-claude-chatgpt",
       "userCanonical": "https://trip-cache.com/blog/does-tripit-work-with-claude-chatgpt",
       "robotsTxtState": "ALLOWED",
@@ -1053,7 +1052,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-18T00:20:51Z",
+      "lastCrawlTime": "2026-12-03T10:20:43Z",
       "googleCanonical": "https://trip-cache.com/blog/iphone-duo-travel-apps",
       "userCanonical": "https://trip-cache.com/blog/iphone-duo-travel-apps",
       "robotsTxtState": "ALLOWED",
@@ -1080,7 +1079,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-18T04:05:51Z",
+      "lastCrawlTime": "2026-12-04T15:42:46Z",
       "googleCanonical": "https://trip-cache.com/blog/organize-travel-confirmation-emails-2026",
       "userCanonical": "https://trip-cache.com/blog/organize-travel-confirmation-emails-2026",
       "robotsTxtState": "ALLOWED",
@@ -1350,7 +1349,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-21T23:18:02Z",
+      "lastCrawlTime": "2026-12-02T02:34:05Z",
       "googleCanonical": "https://trip-cache.com/features",
       "userCanonical": "https://trip-cache.com/features",
       "robotsTxtState": "ALLOWED",
@@ -1519,6 +1518,8 @@
       "indexingState": "INDEXING_ALLOWED",
       "crawledAs": "MOBILE",
       "referringUrls": [
+        "/ai-agents/hermes",
+        "/blog/tripcase-shutdown-what-now",
         "/features/business-travel-expenses",
         "/vn/app/trip-cache-flight-tracker/id6758403056"
       ],
@@ -1571,7 +1572,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-26T23:15:20Z",
+      "lastCrawlTime": "2026-12-04T03:37:29Z",
       "googleCanonical": "https://trip-cache.com/tools/flight-arrival-time-calculator",
       "userCanonical": "https://trip-cache.com/tools/flight-arrival-time-calculator",
       "robotsTxtState": "ALLOWED",
@@ -1599,7 +1600,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-21T14:58:02Z",
+      "lastCrawlTime": "2026-12-03T02:07:25Z",
       "googleCanonical": "https://trip-cache.com/tools/hotel-cancellation-deadline-calculator",
       "userCanonical": "https://trip-cache.com/tools/hotel-cancellation-deadline-calculator",
       "robotsTxtState": "ALLOWED",
@@ -1628,7 +1629,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-26T19:04:08Z",
+      "lastCrawlTime": "2026-12-04T05:05:43Z",
       "googleCanonical": "https://trip-cache.com/tools/jet-lag-calculator",
       "userCanonical": "https://trip-cache.com/tools/jet-lag-calculator",
       "robotsTxtState": "ALLOWED",
