@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:40:54.072Z",
+  "generatedAt": "2026-12-05T16:50:10.661Z",
   "cohorts": [
     {
       "dimensions": {
@@ -7,8 +7,8 @@
         "platform": "web"
       },
       "metrics": {
-        "activeUsers": 900,
-        "sessions": 902
+        "activeUsers": 934,
+        "sessions": 935
       }
     },
     {
@@ -17,28 +17,28 @@
         "platform": "web"
       },
       "metrics": {
-        "activeUsers": 80,
-        "sessions": 92
+        "activeUsers": 87,
+        "sessions": 101
       }
     },
     {
       "dimensions": {
         "newVsReturning": "new",
         "platform": "Android"
-      },
-      "metrics": {
-        "activeUsers": 36,
-        "sessions": 32
-      }
-    },
-    {
-      "dimensions": {
-        "newVsReturning": "new",
-        "platform": "iOS"
       },
       "metrics": {
         "activeUsers": 33,
-        "sessions": 31
+        "sessions": 28
+      }
+    },
+    {
+      "dimensions": {
+        "newVsReturning": "new",
+        "platform": "iOS"
+      },
+      "metrics": {
+        "activeUsers": 31,
+        "sessions": 29
       }
     },
     {
@@ -47,8 +47,8 @@
         "platform": "iOS"
       },
       "metrics": {
-        "activeUsers": 18,
-        "sessions": 65
+        "activeUsers": 17,
+        "sessions": 61
       }
     },
     {
@@ -57,8 +57,8 @@
         "platform": "Android"
       },
       "metrics": {
-        "activeUsers": 16,
-        "sessions": 113
+        "activeUsers": 15,
+        "sessions": 112
       }
     },
     {
@@ -68,7 +68,7 @@
       },
       "metrics": {
         "activeUsers": 0,
-        "sessions": 16
+        "sessions": 17
       }
     },
     {
@@ -78,7 +78,7 @@
       },
       "metrics": {
         "activeUsers": 0,
-        "sessions": 50
+        "sessions": 55
       }
     }
   ]

@@ -1,30 +1,30 @@
-# TripCache SEO summary — 2026-12-05
+# TripCache SEO summary — 2026-12-06
 
-Generated 2026-12-04T16:40:13.606Z by `npm run seo:feed`. Search Console data lags 3 days; period 2026-11-05 → 2026-12-02.
+Generated 2026-12-05T16:49:31.692Z by `npm run seo:feed`. Search Console data lags 3 days; period 2026-11-06 → 2026-12-03.
 
 ## Data sources
 
 - search-console: **SUCCESS** (fresh) — Search Console API via the repository-scoped short-lived Google token.
 - index-status: **SUCCESS** (fresh) — 59/63 sitemap URLs indexed.
-- ga4-web: **SUCCESS** (fresh) — Store intent 4.6% (46/1008 users, 28 days).
+- ga4-web: **SUCCESS** (fresh) — Store intent 4.6% (47/1020 users, 28 days).
 - site-health: **SUCCESS** (fresh) — 63 sitemap URLs verified; 2 warnings.
 
 ## Google Search, last 28 days
 
 | Clicks | Impressions | CTR | Avg position |
 | ---: | ---: | ---: | ---: |
-| 810 (+265%) | 113710 (+346%) | 0.7% | 7.1 |
+| 842 (+271%) | 117721 (+331%) | 0.7% | 7.1 |
 
 Change is versus the previous 28 days.
 
 ## Indexing
 
-59/63 sitemap URLs indexed (checked 2026-12-04).
+59/63 sitemap URLs indexed (checked 2026-12-05).
 
 - `/account-delete` — Discovered - currently not indexed (never crawled)
 - `/blog/ai-trip-planner-2026` — Discovered - currently not indexed (never crawled)
 - `/blog/travel-booking-organizer-app-2026` — Discovered - currently not indexed (never crawled)
-- `/blog/travel-itinerary-template-2026` — URL is unknown to Google (never crawled)
+- `/blog/travel-itinerary-template-2026` — Discovered - currently not indexed (never crawled)
 
 Other Search Console issues (structured data, canonicals, fetch, robots, sitemap):
 
@@ -37,48 +37,48 @@ Other Search Console issues (structured data, canonicals, fetch, robots, sitemap
 
 | Page | Clicks | Impr | CTR | Pos | Store-click users |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| `/tools/layover-calculator` | 216 | 16508 | 1.3% | 4.8 | 9 |
-| `/tools/flight-arrival-time-calculator` | 148 | 38169 | 0.4% | 6.1 | 6 |
-| `/blog/how-to-find-your-travel-history` | 134 | 15312 | 0.9% | 8.3 | 4 |
-| `/tools/jet-lag-calculator` | 89 | 6702 | 1.3% | 6.3 | 2 |
-| `/blog/best-claude-connectors-for-travel` | 60 | 1123 | 5.3% | 5.0 | 0 |
-| `/blog/tripcase-shutdown-what-now` | 41 | 3000 | 1.4% | 7.7 | 1 |
-| `/` | 25 | 1071 | 2.3% | 12.6 | 15 |
-| `/blog/hotel-cancellation-policies` | 16 | 12400 | 0.1% | 8.6 | 0 |
-| `/blog/does-tripit-work-with-claude-chatgpt` | 12 | 368 | 3.3% | 4.6 | 2 |
-| `/blog/best-tripit-alternatives-2026` | 9 | 1285 | 0.7% | 15.0 | 1 |
-| `/tools/hotel-cancellation-deadline-calculator` | 8 | 664 | 1.2% | 5.7 | 0 |
-| `/ai-agents/claude` | 7 | 251 | 2.8% | 8.6 | 0 |
-| `/blog/iphone-duo-travel-apps` | 7 | 230 | 3.0% | 5.9 | 0 |
-| `/blog/best-travel-document-organizer-app-2026` | 5 | 806 | 0.6% | 7.6 | 2 |
-| `/blog/best-travel-apps-2025` | 4 | 6765 | 0.1% | 9.2 | 0 |
-| `/tools/travel-checklist` | 4 | 178 | 2.2% | 8.0 | 0 |
-| `/ai-agents` | 3 | 193 | 1.6% | 8.6 | 0 |
-| `/ai-agents/hermes` | 2 | 67 | 3.0% | 10.9 | 1 |
-| `/blog/connect-chatgpt-claude-to-travel-app` | 2 | 168 | 1.2% | 8.4 | 1 |
-| `/blog/flight-time-zones-arrival-date` | 2 | 1556 | 0.1% | 7.3 | 0 |
+| `/tools/layover-calculator` | 222 | 17586 | 1.3% | 4.9 | 10 |
+| `/tools/flight-arrival-time-calculator` | 162 | 39942 | 0.4% | 6.1 | 6 |
+| `/blog/how-to-find-your-travel-history` | 135 | 15528 | 0.9% | 8.3 | 4 |
+| `/tools/jet-lag-calculator` | 89 | 7050 | 1.3% | 6.3 | 3 |
+| `/blog/best-claude-connectors-for-travel` | 65 | 1211 | 5.4% | 5.0 | 0 |
+| `/blog/tripcase-shutdown-what-now` | 42 | 3025 | 1.4% | 7.8 | 1 |
+| `/` | 26 | 1111 | 2.3% | 12.7 | 14 |
+| `/blog/hotel-cancellation-policies` | 19 | 13120 | 0.1% | 8.4 | 0 |
+| `/blog/does-tripit-work-with-claude-chatgpt` | 12 | 387 | 3.1% | 4.6 | 2 |
+| `/tools/hotel-cancellation-deadline-calculator` | 11 | 693 | 1.6% | 5.8 | 0 |
+| `/blog/best-tripit-alternatives-2026` | 8 | 1275 | 0.6% | 15.3 | 1 |
+| `/blog/iphone-duo-travel-apps` | 7 | 238 | 2.9% | 5.9 | 0 |
+| `/ai-agents/claude` | 6 | 264 | 2.3% | 8.8 | 0 |
+| `/blog/best-travel-document-organizer-app-2026` | 5 | 832 | 0.6% | 7.8 | 2 |
+| `/blog/best-travel-apps-2025` | 4 | 6563 | 0.1% | 9.2 | 0 |
+| `/ai-agents` | 3 | 210 | 1.4% | 9.2 | 0 |
+| `/tools/travel-checklist` | 3 | 180 | 1.7% | 8.0 | 0 |
+| `/ai-agents/hermes` | 2 | 70 | 2.9% | 10.8 | 1 |
+| `/blog/connect-chatgpt-claude-to-travel-app` | 2 | 175 | 1.1% | 8.2 | 1 |
+| `/blog/flight-time-zones-arrival-date` | 2 | 1563 | 0.1% | 7.3 | 0 |
 
-Website store intent: 4.6% of 1008 visitors clicked an App Store/Play link (GA4, 28 days).
+Website store intent: 4.6% of 1020 visitors clicked an App Store/Play link (GA4, 28 days).
 
 ## Quick wins (position 4–20, weak CTR)
 
 | Query | Page | Impr | CTR | Pos |
 | --- | --- | ---: | ---: | ---: |
-| i94 travel history | `/blog/how-to-find-your-travel-history` | 2870 | 0.3% | 7.3 |
-| wanderlog vs tripit | `/blog/wanderlog-vs-tripit` | 2080 | 0.0% | 9.7 |
-| wanderlog cost | `/blog/wanderlog-vs-tripit` | 887 | 0.0% | 5.7 |
-| tripcase | `/blog/tripcase-shutdown-what-now` | 843 | 0.9% | 7.3 |
-| endless travel plans alternatives | `/blog/best-travel-apps-2025` | 782 | 0.0% | 6.4 |
-| wanderlog pro cost | `/blog/wanderlog-vs-tripit` | 662 | 0.0% | 8.6 |
-| i-94 travel history | `/blog/how-to-find-your-travel-history` | 437 | 0.0% | 8.8 |
-| a flight departs for beijing (aest) at 19:30 and takes 11 hours and 45 minutes. what time is it expected to arrive? | `/tools/flight-arrival-time-calculator` | 430 | 0.0% | 5.5 |
-| travel history | `/blog/how-to-find-your-travel-history` | 424 | 0.0% | 15.5 |
-| jet lag recovery calculator | `/tools/jet-lag-calculator` | 322 | 0.6% | 10.8 |
-| us travel history | `/blog/how-to-find-your-travel-history` | 321 | 0.3% | 8.7 |
-| tripcase app | `/blog/tripcase-shutdown-what-now` | 274 | 1.1% | 11.1 |
-| vacation-planner.app alternatives | `/blog/best-travel-apps-2025` | 272 | 0.0% | 6.2 |
-| i 94 travel history | `/blog/how-to-find-your-travel-history` | 254 | 0.8% | 8.3 |
-| tripexpert alternatives | `/blog/best-travel-apps-2025` | 243 | 0.0% | 4.2 |
+| i94 travel history | `/blog/how-to-find-your-travel-history` | 2934 | 0.3% | 7.3 |
+| wanderlog vs tripit | `/blog/wanderlog-vs-tripit` | 2051 | 0.0% | 9.8 |
+| wanderlog cost | `/blog/wanderlog-vs-tripit` | 889 | 0.0% | 5.7 |
+| tripcase | `/blog/tripcase-shutdown-what-now` | 836 | 0.8% | 7.3 |
+| endless travel plans alternatives | `/blog/best-travel-apps-2025` | 738 | 0.0% | 6.4 |
+| i-94 travel history | `/blog/how-to-find-your-travel-history` | 440 | 0.0% | 8.7 |
+| travel history | `/blog/how-to-find-your-travel-history` | 419 | 0.0% | 15.4 |
+| a flight departs for beijing (aest) at 19:30 and takes 11 hours and 45 minutes. what time is it expected to arrive? | `/tools/flight-arrival-time-calculator` | 417 | 0.0% | 5.3 |
+| wanderlog pro cost | `/blog/wanderlog-vs-tripit` | 383 | 0.0% | 8.6 |
+| us travel history | `/blog/how-to-find-your-travel-history` | 337 | 0.3% | 8.7 |
+| jet lag recovery calculator | `/tools/jet-lag-calculator` | 332 | 0.6% | 10.7 |
+| tripcase app | `/blog/tripcase-shutdown-what-now` | 278 | 1.1% | 11.1 |
+| i 94 travel history | `/blog/how-to-find-your-travel-history` | 265 | 0.8% | 8.3 |
+| vacation-planner.app alternatives | `/blog/best-travel-apps-2025` | 250 | 0.0% | 6.1 |
+| tripexpert alternatives | `/blog/best-travel-apps-2025` | 234 | 0.0% | 4.1 |
 
 ## Target keywords (seo/keywords.csv: the 30 largest P1 keywords)
 
@@ -90,8 +90,8 @@ Website store intent: 4.6% of 1008 visitors clicked an App Store/Play link (GA4,
 | trip itinerary template | `/blog/travel-itinerary-template-2026` | 9900 | 0 | not ranking |
 | i-94 travel history | `/blog/how-to-find-your-travel-history` | 4400 | 0 | not ranking |
 | wanderlog vs tripit | `/blog/wanderlog-vs-tripit` | 4400 | 0 | not ranking |
-| flight time calculator | `/tools/flight-arrival-time-calculator` | 3600 | 60 | 11.0 |
-| best travel apps for planning | `/blog/best-travel-apps-2025` | 2900 | 2 | 79.5 |
+| flight time calculator | `/tools/flight-arrival-time-calculator` | 3600 | 73 | 10.6 |
+| best travel apps for planning | `/blog/best-travel-apps-2025` | 2900 | 1 | 69.0 |
 | flight travel time estimator | `/tools/flight-arrival-time-calculator` | 2400 | 0 | not ranking |
 | google doc itinerary template | `NEW:/templates/travel-itinerary-google-docs` | 1900 | 0 | not ranking |
 | travel itinerary template google docs | `NEW:/templates/travel-itinerary-google-docs` | 1900 | 0 | not ranking |
@@ -100,13 +100,13 @@ Website store intent: 4.6% of 1008 visitors clicked an App Store/Play link (GA4,
 | free itinerary template | `/blog/travel-itinerary-template-2026` | 1600 | 0 | not ranking |
 | vacation itinerary template | `/blog/travel-itinerary-template-2026` | 1600 | 0 | not ranking |
 | best travel apps | `/blog/best-travel-apps-2025` | 1300 | 1 | 3.0 |
-| best travel planning apps | `/blog/best-travel-apps-2025` | 1300 | 4 | 64.8 |
+| best travel planning apps | `/blog/best-travel-apps-2025` | 1300 | 2 | 59.5 |
 | flight time estimator | `/tools/flight-arrival-time-calculator` | 1300 | 0 | not ranking |
 | google docs itinerary template | `NEW:/templates/travel-itinerary-google-docs` | 1300 | 0 | not ranking |
 | travel itinerary template google sheets | `NEW:/templates/travel-itinerary-google-sheets` | 1300 | 0 | not ranking |
 | free travel itinerary template | `/blog/travel-itinerary-template-2026` | 1300 | 0 | not ranking |
-| tripcase | `/blog/tripcase-shutdown-what-now` | 1300 | 1066 | 10.8 |
-| best trip planning app | `/blog/best-travel-apps-2025` | 1000 | 2 | 58.5 |
+| tripcase | `/blog/tripcase-shutdown-what-now` | 1300 | 1073 | 10.9 |
+| best trip planning app | `/blog/best-travel-apps-2025` | 1000 | 1 | 44.0 |
 | hotel cancellation policy | `/blog/hotel-cancellation-policies` | 1000 | 0 | not ranking |
 | itinerary template free | `/blog/travel-itinerary-template-2026` | 1000 | 0 | not ranking |
 | google docs travel itinerary template | `NEW:/templates/travel-itinerary-google-docs` | 880 | 0 | not ranking |
@@ -182,6 +182,6 @@ Website store intent: 4.6% of 1008 visitors clicked an App Store/Play link (GA4,
 
 ## Site health
 
-PASS — 0 failures, 2 warnings (https://trip-cache.com, 2026-12-04).
+PASS — 0 failures, 2 warnings (https://trip-cache.com, 2026-12-05).
 - ⚠️ / meta description is 190 characters; aim for ≤160
 - ⚠️ /pricing meta description is 167 characters; aim for ≤160

@@ -1,13 +1,12 @@
 {
   "source": "Search Console URL Inspection API",
-  "generatedAt": "2026-12-04T16:39:58.448Z",
+  "generatedAt": "2026-12-05T16:49:23.592Z",
   "sitemapUrls": 63,
   "indexed": 59,
   "notIndexed": 4,
   "byCoverageState": {
     "Submitted and indexed": 59,
-    "Discovered - currently not indexed": 3,
-    "URL is unknown to Google": 1
+    "Discovered - currently not indexed": 4
   },
   "issues": [
     {
@@ -48,7 +47,7 @@
     {
       "path": "/blog/travel-itinerary-template-2026",
       "kind": "not-indexed",
-      "detail": "URL is unknown to Google"
+      "detail": "Discovered - currently not indexed"
     }
   ],
   "sitemaps": [
@@ -132,7 +131,7 @@
     {
       "path": "/blog/travel-itinerary-template-2026",
       "verdict": "NEUTRAL",
-      "coverageState": "URL is unknown to Google",
+      "coverageState": "Discovered - currently not indexed",
       "indexed": false,
       "lastCrawlTime": null,
       "googleCanonical": null,
@@ -140,8 +139,11 @@
       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "crawledAs": null,
-      "referringUrls": [],
+      "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+      "referringUrls": [
+        "/sitemap.xml",
+        "/blog"
+      ],
       "richResults": null,
       "firstSeenAt": "2026-11-12T16:34:18.636Z",
       "indexedSince": null
@@ -171,7 +173,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-23T16:01:56Z",
+      "lastCrawlTime": "2026-12-03T12:50:44Z",
       "googleCanonical": "https://trip-cache.com/about",
       "userCanonical": "https://trip-cache.com/about",
       "robotsTxtState": "ALLOWED",
@@ -343,7 +345,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-23T12:03:08Z",
+      "lastCrawlTime": "2026-12-04T04:52:29Z",
       "googleCanonical": "https://trip-cache.com/ai-agents/hermes",
       "userCanonical": "https://trip-cache.com/ai-agents/hermes",
       "robotsTxtState": "ALLOWED",
@@ -473,7 +475,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-23T06:01:53Z",
+      "lastCrawlTime": "2026-12-04T17:10:15Z",
       "googleCanonical": "https://trip-cache.com/alternatives",
       "userCanonical": "https://trip-cache.com/alternatives",
       "robotsTxtState": "ALLOWED",
@@ -520,7 +522,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-27T07:04:56Z",
+      "lastCrawlTime": "2026-12-05T00:02:46Z",
       "googleCanonical": "https://trip-cache.com/alternatives/tripcase",
       "userCanonical": "https://trip-cache.com/alternatives/tripcase",
       "robotsTxtState": "ALLOWED",
@@ -1431,7 +1433,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-23T21:01:53Z",
+      "lastCrawlTime": "2026-12-04T19:53:49Z",
       "googleCanonical": "https://trip-cache.com/features/email-to-itinerary",
       "userCanonical": "https://trip-cache.com/features/email-to-itinerary",
       "robotsTxtState": "ALLOWED",
@@ -1629,7 +1631,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-12-04T05:05:43Z",
+      "lastCrawlTime": "2026-12-04T17:24:12Z",
       "googleCanonical": "https://trip-cache.com/tools/jet-lag-calculator",
       "userCanonical": "https://trip-cache.com/tools/jet-lag-calculator",
       "robotsTxtState": "ALLOWED",
