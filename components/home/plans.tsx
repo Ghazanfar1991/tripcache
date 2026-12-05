@@ -17,7 +17,7 @@ const BASIC = [
 const LIFETIME = [
   "Unlimited trips",
   "5 booking imports a month",
-  "Live flight alerts for 2 flight legs a month",
+  "Flight updates on every flight; live alerts on 2 a month",
   "Live Activity, Dynamic Island and widgets",
   "Connect Claude, ChatGPT or another AI assistant",
 ]

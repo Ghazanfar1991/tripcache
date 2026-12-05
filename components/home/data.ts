@@ -144,7 +144,7 @@ export const FAQS = [
   {
     question: "Is TripCache free?",
     answer:
-      "Yes. Basic is free and includes up to 3 active trips (past trips don't count), cancellation-deadline and check-in reminders, boarding-pass scanning, the document vault, expenses and budgets, CSV and PDF export, the trip map, and travel history. Pro adds unlimited trips, booking-email import, live flight-status alerts, and Live Activity and widgets. Or pay once for Lifetime ($99.99 in the US): unlimited trips, 5 imports and 2 live-tracked flight legs a month, Live Activity and widgets, and AI assistant connections. Storage limits are the same on every plan. You upgrade inside the mobile app.",
+      "Yes. Basic is free and includes up to 3 active trips (past trips don't count), cancellation-deadline and check-in reminders, boarding-pass scanning, the document vault, expenses and budgets, CSV and PDF export, the trip map, and travel history. Pro adds unlimited trips, booking-email import, live flight-status alerts, and Live Activity and widgets. Or pay once for Lifetime ($99.99 in the US): unlimited trips, departure, arrival and progress updates on every flight, 5 imports and 2 live-tracked flight legs a month, Live Activity and widgets, and AI assistant connections. Storage limits are the same on every plan. You upgrade inside the mobile app.",
   },
   {
     question: "How does booking-email import work?",

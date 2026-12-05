@@ -189,7 +189,7 @@ const mobileApplicationSchema = {
       "@type": "Offer",
       name: "TripCache Lifetime",
       description:
-        "One-time purchase on the App Store and Google Play, no subscription. Unlimited trips, 5 booking imports a month from forwarded emails, PDFs or screenshots, live flight tracking and alerts for 2 flight legs a month with schedule-based updates for every other flight, Live Activity, Dynamic Island, Android flight-progress notifications and widgets, and AI assistant access for Claude, ChatGPT and others. Allowances reset on the 1st of each month (UTC).",
+        "One-time purchase on the App Store and Google Play, no subscription. Unlimited trips, 5 booking imports a month from forwarded emails, PDFs or screenshots, departure, arrival and flight-progress updates on every flight from its booked times, live tracking with delay, gate, terminal and baggage-belt alerts for 2 flight legs a month, Live Activity, Dynamic Island, Android flight-progress notifications and widgets, and AI assistant access for Claude, ChatGPT and others. Allowances reset on the 1st of each month (UTC).",
       price: "99.99",
       priceCurrency: "USD",
       eligibleRegion: US_REGION,
