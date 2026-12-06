@@ -164,7 +164,7 @@ Anthropic says Claude is designed to ask for your confirmation before it books o
 
 The best Claude connectors for travel depend on where you are in the trip. Expedia, Kiwi.com, Booking.com, Tripadvisor and Viator cover planning, chain connectors go deeper for loyalty members, and Navan or Otto handle work trips. After you book, add a trip organizer so Claude answers from your own bookings.
 
-To try that last part, [download TripCache](/download), add or forward a booking, and follow the [Claude setup guide](/ai-agents/claude). Prefer ChatGPT? The [ChatGPT guide](/ai-agents/chatgpt) has the same steps, and [which AI assistants can read your bookings](/blog/ai-travel-assistant-for-your-bookings) covers the rest.
+To try that last part, [download TripCache](/download), add or forward a booking, and follow the [Claude setup guide](/ai-agents/claude). Prefer ChatGPT? See the [best ChatGPT apps for travel](/blog/best-chatgpt-apps-for-travel); the [ChatGPT guide](/ai-agents/chatgpt) has the same steps, and [which AI assistants can read your bookings](/blog/ai-travel-assistant-for-your-bookings) covers the rest.
 `
 
 export const faq: BlogFaq[] = [

@@ -5,6 +5,7 @@ import { useCallback, useEffect, useId, useMemo, useRef, useState, type ReactNod
 import { JetLagTimeline, Legend } from "@/components/seo/jet-lag-timeline"
 import { DepartureBoard, type BoardRow, type BoardTime } from "@/components/site/tools-departure-board"
 import { cx } from "@/components/site/kit"
+import { ResultSavePrompt } from "@/components/seo/result-save-prompt"
 import { estimateMinutes, formatDuration, formatIn, greatCircleKm, zoneAbbreviation, type Place } from "@/lib/flight-time"
 import { formatShift, planIcs, planJetLag, planText, sleepLengthMinutes, summaryLine, type JetLagPlan } from "@/lib/jet-lag"
 
@@ -378,6 +379,12 @@ export function JetLagPlanner({ defaults }: { defaults: JetLagDefaults }) {
                   {copied ? "Copied" : "Copy plan"}
                 </button>
               </div>
+
+              <ResultSavePrompt
+                placement="tools-jet-lag-result"
+                title="Keep the whole trip in one place."
+                text="The free TripCache app holds your flights in local time, hotel check-ins, cancellation deadlines and documents, so the first days after landing need less thinking."
+              />
               <p className="mt-4 flex gap-2 text-[12.5px] leading-5 text-tc-mute">
                 <Info className="mt-0.5 size-3.5 shrink-0" aria-hidden="true" />
                 General guidance, not medical advice. Recovery times are estimates and vary from person to person.

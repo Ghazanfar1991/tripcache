@@ -13,6 +13,7 @@ export const blogTopics: BlogTopic[] = [
     title: "Build your itinerary",
     description: "Bring bookings together, understand flight dates, and start with a useful trip template.",
     slugs: [
+      "what-is-a-travel-itinerary",
       "flight-time-zones-arrival-date",
       "travel-itinerary-template-2026",
       "travel-booking-organizer-app-2026",
@@ -63,6 +64,7 @@ export const blogTopics: BlogTopic[] = [
       "ask-siri-about-your-flight",
       "connect-chatgpt-claude-to-travel-app",
       "ai-travel-assistant-for-your-bookings",
+      "best-chatgpt-apps-for-travel",
       "iphone-duo-travel-apps",
       "sync-travel-itinerary-to-calendar",
     ],

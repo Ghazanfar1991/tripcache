@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     absolute: "Travel Itinerary App for Booking Emails | TripCache",
   },
   description:
-    "Free trip organizer: cancellation and check-in reminders, documents, expenses, a live calendar and Siri. Pro or a one-time Lifetime purchase adds booking-email import and live flight alerts.",
+    "Free trip organizer: cancellation and check-in reminders, documents, expenses and a live calendar. Pro adds booking-email import and live flight alerts.",
   alternates: {
     canonical: "/",
   },

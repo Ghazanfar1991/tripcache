@@ -3,13 +3,13 @@ import type { BlogFaq, BlogFrontmatter } from "@/types/blog"
 export const metadata: BlogFrontmatter = {
   slug: "how-to-find-your-travel-history",
   title: "I-94 Travel History and Other Ways to Find Your Past Trips",
-  seoTitle: "I-94 Travel History: How to Find All Your Past Trips",
+  seoTitle: "How to Check Your I-94 Travel History Online: Steps & Fixes",
   excerpt:
     "Get your I-94 travel history from CBP step by step, understand what it leaves out, and rebuild older or non-US trips from FOIA, passport stamps, email and Google Maps.",
   description:
-    "Get your I-94 travel history from CBP step by step, see what it leaves out, and find older trips with FOIA, passport stamps, emails and Google Maps.",
+    "Check your I-94 travel history on CBP's website: 10 years of US arrivals and departures. Plus how to fix errors, and FOIA and passport records.",
   date: "2026-10-05",
-  updatedAt: "2026-10-05",
+  updatedAt: "2026-12-07",
   author: "TripCache Editorial Team",
   readTime: "12 min read",
   category: "Guide",
@@ -146,6 +146,8 @@ Before you start digging, check exactly what your form wants. The period and det
 | **US visa (DS-160)** | Dates of your last five visits to the US; you may also be asked for international travel in the past five years | [State Department DS-160 FAQ](https://adoption.state.gov/content/travel/en/us-visas/visa-information-resources/forms/ds-160-online-nonimmigrant-visa-application/ds-160-faqs.html) |
 | **US citizenship (N-400)** | Every trip outside the US in the last 5 years (3 for some spouses of US citizens), with dates left, dates returned and countries; day trips under 24 hours are excluded | [USCIS N-400](https://www.uscis.gov/sites/default/files/document/forms/n-400.pdf) |
 | **Canadian citizenship** | Days physically present in Canada: at least 1,095 in the last 5 years | [IRCC](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/become-canadian-citizen/eligibility.html) |
+
+If you visit Europe without a visa, your past trips matter in a different way: short stays in the Schengen area are capped at 90 days in any 180. The [Schengen calculator](/tools/schengen-calculator) counts your days from entry and exit dates.
 
 GOV.UK also warns that a UK visa may be cancelled if your travel history shows you're repeatedly living in the UK for extended periods. Consistent, accurate dates matter. If two records disagree, use the official one, or explain the difference.
 

@@ -9,7 +9,7 @@ export const metadata: BlogFrontmatter = {
   description:
     "Compare the best TripIt alternatives in 2026: TripCache, Tripsy, Wanderlog, Flighty and more, by email import, documents, reminders, expenses and price.",
   date: "2026-06-01",
-  updatedAt: "2026-10-05",
+  updatedAt: "2026-12-07",
   author: "TripCache Editorial Team",
   readTime: "12 min read",
   category: "Comparison",
@@ -87,6 +87,8 @@ TripCache is built for the work after you book. Most of it is free on the Basic 
 - **CSV import** of past flights, and offline access to trips and cached documents.
 
 **Pro** ($5.99 a month, or $49.99 a year on Google Play and $50.00 on the App Store) adds forwarding confirmation emails, including attached PDFs and screenshots, to your own TripCache address, with a monthly import allowance; live flight-status alerts on supported flights for delays, gates and baggage belts; and Live Activities and widgets on iPhone, with an ongoing notification and widget on Android. Receipts are saved as trip documents; they aren't attached to individual expenses.
+
+**Don't want another subscription?** TripCache Lifetime is a one-time $99.99 purchase: unlimited trips, 5 booking imports a month and live tracking for 2 flight legs a month. Basic stays free with up to three active trips at a time; past trips don't count.
 
 **Main tradeoff:** email import is free in TripIt but Pro-only in TripCache. TripCache is also a newer app with a much shorter track record.
 

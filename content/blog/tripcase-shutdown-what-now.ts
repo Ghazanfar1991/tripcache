@@ -9,7 +9,7 @@ export const metadata: BlogFrontmatter = {
   description:
     "TripCase shut down on April 1, 2025, and old trips can't be recovered. Compare the best replacements: TripIt, Tripsy, TripCache, Flighty and Wanderlog.",
   date: "2025-04-10",
-  updatedAt: "2026-10-05",
+  updatedAt: "2026-12-07",
   author: "TripCache Editorial Team",
   readTime: "10 min read",
   category: "Migration Guide",
@@ -118,6 +118,8 @@ TripCache is built for the work after you book. It isn't a copy of TripCase: it 
 
 **Pro adds:** forwarding confirmation emails (with attached PDFs and screenshots) to your own TripCache address to create drafts you review, with a monthly import allowance; live flight-status alerts for delays, gate changes and baggage belts; and Live Activities, the Dynamic Island and home-screen widgets on iPhone, with an ongoing notification and widget on Android.
 
+**Don't want another subscription?** TripCache Lifetime is a one-time $99.99 purchase: unlimited trips, 5 booking imports a month and live tracking for 2 flight legs a month. Basic stays free with up to three active trips at a time; past trips don't count.
+
 One honest difference: TripCase and TripIt let you forward emails for free, but email import is a Pro feature in TripCache. If free forwarding is all you need, TripIt is the better match.
 
 **Choose TripCache if** your bookings are refundable, you carry documents you need to find fast, or you track what trips cost. Get it on the [App Store](https://apps.apple.com/app/id6758403056) or [Google Play](https://play.google.com/store/apps/details?id=app.tripcache), or compare [Basic and Pro](/pricing).
@@ -159,7 +161,7 @@ If your company booked travel through an agency, check whether it now uses a man
 
 ## Rebuilding your trips in TripCache
 
-Everything below is free on TripCache Basic except email import, which needs Pro.
+Everything below is free on TripCache Basic except email import, which needs Pro or Lifetime. Basic holds up to three active trips at a time; past trips don't count toward the limit.
 
 1. Download TripCache from the [App Store](https://apps.apple.com/app/id6758403056) or [Google Play](https://play.google.com/store/apps/details?id=app.tripcache).
 2. Create the upcoming trip, then add each booking by hand or scan the barcode on a boarding pass to add the flight, both free. With Pro, you can forward the confirmation email instead; see how [email-to-itinerary import](/features/email-to-itinerary) works and review each imported draft before saving it.

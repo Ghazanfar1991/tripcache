@@ -9,7 +9,7 @@ export const metadata: BlogFrontmatter = {
   description:
     "Google Maps, Wanderlog, Skyscanner, Rome2Rio, TripIt, Tripsy, Flighty and TripCache: what each planning app does best, what's free and what Pro costs.",
   date: "2025-04-05",
-  updatedAt: "2026-10-29",
+  updatedAt: "2026-12-07",
   author: "TripCache Editorial Team",
   readTime: "11 min read",
   category: "Comparison",
@@ -106,7 +106,7 @@ Tripsy is a polished itinerary app for iPhone, iPad, Mac and Apple Watch. Forwar
 
 ### 7. TripCache: best for after you book
 
-TripCache organizes the details that cost money or time when they're missed. Its free Basic plan includes:
+TripCache organizes the details that cost money or time when they're missed. Its free Basic plan holds up to three active trips at a time and includes:
 
 - Trips with flights, hotels, rental cars, trains, buses, parking, events, restaurants, tours and meetings.
 - Reminders before a refundable hotel, car, tour or ticket stops being free to cancel, at 7 days, 2 days, 1 day or on the day.
@@ -115,7 +115,7 @@ TripCache organizes the details that cost money or time when they're missed. Its
 - Expenses in 153 currencies, budgets, and CSV or PDF export, including a visa travel-history summary.
 - Offline access to trips and cached documents.
 
-TripCache Pro ($5.99 a month, or $49.99 a year on Google Play and $50.00 on the App Store) adds booking-email import into reviewable drafts with a monthly allowance, live flight-status alerts on supported flights, and Live Activities and widgets.
+TripCache Pro ($5.99 a month, or $49.99 a year on Google Play and $50.00 on the App Store) adds booking-email import into reviewable drafts with a monthly allowance, live flight-status alerts on supported flights, and Live Activities and widgets. There is also a one-time Lifetime plan at $99.99, with no subscription.
 
 **Tradeoff:** it isn't for choosing destinations, and email import is a paid feature (it's free in TripIt). It is also a newer app with a much shorter track record than the others here.
 
@@ -146,6 +146,20 @@ Google Maps for saving places and offline maps, and Wanderlog's free plan for th
 ### Best app to organize a travel itinerary
 
 TripIt if you want confirmation emails forwarded into an itinerary for free. TripCache if you also want reminders before refundable bookings lock in, plus documents and expenses kept with each trip.
+
+### Best travel apps when your plans change
+
+It depends on what changed.
+
+- **The flight moved.** Flighty is built for this: live status and early delay alerts, on iPhone. TripIt Pro and TripCache Pro both send flight alerts inside a full itinerary, and both run on Android too. TripCache's cover supported flights only.
+- **You need to cancel or rebook.** The deadline matters more than the app. TripCache reminds you before a refundable hotel, car, tour or ticket stops being free to cancel, on the free plan.
+- **You're reshuffling days.** Wanderlog lets you drag places between days and see the new distances on the map.
+
+No app changes a booking for you. The airline, hotel or booking site still makes the change, and its confirmation is the record.
+
+### Moving from a flight tracker to a full trip organizer
+
+A flight tracker knows your flight. It doesn't know your hotel's check-in time, your rental car's cancellation deadline or where your insurance PDF is. If you're adding an organizer, TripIt is the free way to turn confirmation emails into one itinerary, and TripCache keeps deadlines, documents and expenses with each booking. Either works alongside Flighty; you don't have to give it up.
 
 ### Best travel planning apps for Android
 

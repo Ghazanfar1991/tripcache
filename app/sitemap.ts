@@ -68,6 +68,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: redesigned,
     })),
     {
+      url: `${baseUrl}/tools/schengen-calculator`,
+      lastModified: changed("2026-12-07"),
+    },
+    ...["/templates/travel-itinerary-google-sheets", "/templates/travel-itinerary-google-docs"].map((path) => ({
+      url: `${baseUrl}${path}`,
+      lastModified: changed("2026-12-07"),
+    })),
+    {
       url: `${baseUrl}/privacy`,
       lastModified: changed("2026-11-04"),
     },

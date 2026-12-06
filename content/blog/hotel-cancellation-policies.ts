@@ -3,13 +3,13 @@ import type { BlogFaq, BlogFrontmatter } from "@/types/blog"
 export const metadata: BlogFrontmatter = {
   slug: "hotel-cancellation-policies",
   title: "Hotel Cancellation Policies: How They Work, What They Cost and How to Avoid Fees",
-  seoTitle: "Hotel Cancellation Policy Guide: Fees, Deadlines, Brands",
+  seoTitle: "Hotel Cancellation Policy: Fees, Deadlines & Refund Rules",
   excerpt:
     "How hotel cancellation policies really work: refundable and non-refundable rates, local-time deadlines, deposits, booking-site rules, fees, and the current rules at Hilton, IHG, Disney, Choice, Drury and Vrbo.",
   description:
-    "Learn how hotel cancellation policies work: refundable vs prepaid rates, local-time deadlines, fees, booking sites, and Hilton, IHG, Disney and Vrbo rules.",
+    "Can you cancel a hotel for free? Usually, on a refundable rate, before the deadline in the hotel's local time. Fees, deposits and brand rules explained.",
   date: "2026-10-05",
-  updatedAt: "2026-10-05",
+  updatedAt: "2026-12-07",
   author: "TripCache Editorial Team",
   readTime: "13 min read",
   category: "Guide",
@@ -88,6 +88,21 @@ There's no standard hotel cancellation fee. Each hotel and rate sets its own, an
 - **A flat fee** on some packages. Walt Disney World charges $200 per package to cancel 2 to 29 days before arrival.
 - **Everything** on prepaid, non-refundable rates and, often, on no-shows.
 
+### How to find your free-cancellation deadline
+
+The deadline for cancelling for free is written in three places, and they should all agree. If they don't, the confirmation wins.
+
+1. **Before you pay:** the rate details on the checkout page. Choice shows the deadline there; Hilton lists it under the rate's details and policies.
+2. **After you book:** the confirmation email. Look for the words "cancellation policy", "cancel by" or "free cancellation until". Marriott puts it under Rate Details and Cancellation Policy.
+3. **Any time later:** the booking itself. Use Find Stay on hilton.com, Manage Your Reservations on ihg.com, or Trips on Expedia. On Booking.com the policy is in your booking confirmation.
+
+Then turn the wording into a date. "Cancel by 6 p.m. 48 hours before arrival" for a Friday check-in means 6 p.m. on Wednesday at the hotel. Two things catch people out:
+
+- **"Days before arrival" counts back from the check-in date,** not from the time you plan to walk in.
+- **The clock is the hotel's.** If you're in another time zone, your deadline lands at a different hour, sometimes on a different day.
+
+Can't find a deadline anywhere? Treat the booking as non-refundable until the hotel or booking site tells you otherwise in writing.
+
 ## Booking direct vs through Expedia or Booking.com
 
 The hotel sets its cancellation terms, but when you book through an online travel agency (OTA), the OTA usually handles the cancellation and the refund. The hotel cancellation policy you agreed to is the one shown on the OTA's booking page and confirmation.
@@ -114,6 +129,18 @@ Here are the current rules from each brand's own pages, checked on 5 October 202
 | **Disneyland Resort hotels** | Room-only: 4+ days before arrival | Deposit (first night) kept if you cancel later | Disneyland account or (714) 520-5060 |
 | **Vrbo** | Set by the host: from 24 hours to 60 days, or no refund | "No refund" policy exists | The cancellation policy on your booking |
 | **Airbnb** | Set by the host: Flexible, Moderate, Limited or Firm | Some listings use Strict policies | The listing's cancellation policy |
+
+### Which hotel chains are the most flexible?
+
+No large chain we checked publishes one flexible rule for every hotel. Hilton, IHG, Marriott, Choice and Drury all say the policy depends on the hotel, the rate and the dates. So the honest answer is that the **rate** matters more than the logo: a flexible rate at almost any chain beats an advance-purchase rate at the most generous one.
+
+Within that, the published patterns differ:
+
+- **Latest usual cut-offs:** Drury (most reservations until 12:00 p.m. the day before arrival) and IHG Reward Nights (most until a day before check-in).
+- **Longer lead times:** resorts and packages. Disneyland Resort room-only stays need 4 or more days' notice, and Walt Disney World packages charge $200 from 29 days out.
+- **Widest range:** vacation rentals. A Vrbo host can choose anything from 24 hours' notice to 60 days, or no refund at all.
+
+If flexibility is what you're buying, compare the deadline on the rate you're about to book, not the chain's reputation.
 
 ### Holiday Inn and IHG cancellation policy
 
@@ -210,6 +237,21 @@ TripCache is on the [App Store](https://apps.apple.com/app/id6758403056) and [Go
 `
 
 export const faq: BlogFaq[] = [
+  {
+    question: "Are hotels refundable?",
+    answer:
+      "It depends on the rate, not the hotel. A flexible or standard rate is refundable if you cancel before the deadline in your confirmation. An advance-purchase or prepaid rate usually is not refundable at all. The same room is often sold both ways, with the non-refundable rate priced lower.",
+  },
+  {
+    question: "How do I know the deadline for cancelling a hotel booking for free?",
+    answer:
+      "It is in the rate details before you pay, in your confirmation email, and on the booking when you look it up on the hotel or booking site. It reads something like cancel by 6 pm, 2 days before arrival. Count back from the check-in date and use the hotel's local time, not yours.",
+  },
+  {
+    question: "Which hotel chains have the most flexible cancellation policies?",
+    answer:
+      "None of the large chains we checked has one flexible rule for every hotel. Hilton, IHG, Marriott, Choice and Drury all set the policy by hotel, rate and dates. Drury says most reservations can be cancelled until noon the day before arrival, which is among the latest published cut-offs. A flexible rate matters more than the brand.",
+  },
   {
     question: "Can you cancel hotel reservations?",
     answer:

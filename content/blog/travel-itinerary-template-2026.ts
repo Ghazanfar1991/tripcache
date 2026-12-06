@@ -9,7 +9,7 @@ export const metadata: BlogFrontmatter = {
   description:
     "Copy free vacation, business trip, road trip, and group travel itinerary templates with fields for bookings, contacts, documents, deadlines, and expenses.",
   date: "2026-03-15",
-  updatedAt: "2026-08-26",
+  updatedAt: "2026-12-07",
   author: "TripCache Editorial Team",
   readTime: "10 min read",
   category: "Templates",
@@ -41,7 +41,7 @@ export const body = `# Travel Itinerary Template: Free Vacation and Business Tri
 | 10 Sep, 11:00 AM AEST | Flight | Airline / ABC123 | SYD to SIN | Boarding pass | Arrives 5:30 PM SGT |
 | 10 Sep, 7:00 PM SGT | Hotel check-in | Hotel / H4567 | Street address | Confirmation PDF | Cancel by 8 Sep, 6 PM SGT |
 
-Use one row per confirmed event. If an item changes, update the row and keep the revised provider message.
+Use one row per confirmed event. If an item changes, update the row and keep the revised provider message. New to this? [What is a travel itinerary?](/blog/what-is-a-travel-itinerary) explains what belongs in one and how it differs from a ticket, with a worked example.
 
 ## Copy-and-Paste Vacation Itinerary
 
@@ -203,6 +203,8 @@ List what must be available offline or in original form. For international trips
 | Document | Printable schedules and client handoffs | Harder to update and filter |
 | Notes app | Fast personal checklist | Weak structure across many bookings |
 | Itinerary app | Chronological travel-day view and attachments | Requires setup and careful privacy review |
+
+Want a file instead of copy and paste? Download the [Google Sheets travel itinerary template](/templates/travel-itinerary-google-sheets) (four tabs: plan, bookings, budget, documents) or the [Google Docs travel itinerary template](/templates/travel-itinerary-google-docs) (a printable day-by-day document). Both are free and need no sign-up.
 
 A template is enough for a short, stable trip. An itinerary app becomes more useful when confirmations arrive from several providers, plans change, or documents and deadlines need to stay attached to each booking.
 

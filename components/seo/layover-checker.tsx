@@ -4,6 +4,7 @@ import { CalendarPlus, Check, Copy, DoorOpen, Info, MoonStar, Plane, PlaneLandin
 import { useEffect, useId, useRef, useState, type ReactNode } from "react"
 import { DepartureBoard, type BoardTime } from "@/components/site/tools-departure-board"
 import { cx } from "@/components/site/kit"
+import { ResultSavePrompt } from "@/components/seo/result-save-prompt"
 import { zoneAbbreviation, type Place } from "@/lib/flight-time"
 import {
   addDays,
@@ -467,6 +468,12 @@ export function LayoverChecker({ defaults }: { defaults: LayoverDefaults }) {
                 {copied ? "Copied" : "Copy summary"}
               </button>
             </div>
+
+            <ResultSavePrompt
+              placement="tools-layover-result"
+              title="Flying this connection? Keep both flights together."
+              text="Add them to a trip in the free TripCache app, with local times, check-in reminders and your documents. Pro adds live flight-status alerts on supported flights."
+            />
 
             <p className="mt-5 flex gap-2 border-t border-tc-line pt-4 text-[12.5px] leading-5 text-tc-mute">
               <Info className="mt-0.5 size-3.5 shrink-0" aria-hidden="true" />
