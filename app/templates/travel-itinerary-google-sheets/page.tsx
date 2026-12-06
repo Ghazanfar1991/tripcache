@@ -21,7 +21,7 @@ const CSV_URL = "/templates/travel-itinerary-template.csv"
  * "https://docs.google.com/spreadsheets/d/<id>/copy". While this is null the page offers the
  * .xlsx download only and never mentions a copy link.
  */
-const GOOGLE_COPY_URL = null as string | null
+const GOOGLE_COPY_URL = "https://docs.google.com/spreadsheets/d/1jdnEes127G0-2Vja_xWm7-GM2eZTz22q2sGv6Zo8-3w/copy" as string | null
 
 const TITLE = "Free Travel Itinerary Template for Google Sheets"
 const DESCRIPTION =
@@ -162,6 +162,11 @@ const fillIn = [
 
 const faqs: ToolFaq[] = [
   {
+    question: "How do I make a copy of the template in Google Sheets?",
+    answer:
+      "Click Make a copy in Google Sheets at the top of this page, sign in to your Google account if asked, and click Make a copy. The spreadsheet is saved to your own Google Drive with all four tabs. Your copy is private to you, and changes you make never touch the original.",
+  },
+  {
     question: "Is this travel itinerary template free?",
     answer:
       "Yes. The .xlsx and .csv files download straight from this page with no sign-up, and you can change them however you like for personal or work trips.",
@@ -205,11 +210,11 @@ export default function GoogleSheetsItineraryTemplatePage() {
         title="Travel itinerary template for Google Sheets"
         lede={
           <p>
-            A four-tab trip spreadsheet: the day-by-day itinerary, a list of bookings, a budget and your documents and contacts. Download
-            it, import it into Google Sheets and replace the sample rows with your own trip.
+            A four-tab trip spreadsheet: the day-by-day itinerary, a list of bookings, a budget and your documents and contacts. Make
+            your own copy in Google Sheets with one click, or download the file, then replace the sample rows with your own trip.
           </p>
         }
-        note="Free, no sign-up. Opens in Google Sheets, Excel and Numbers."
+        note="Free. The copy opens in your own Google account; the download needs no account and opens in Excel and Numbers too."
         aside={<InsideList title="What's inside" items={inside} />}
       >
         {GOOGLE_COPY_URL ? (

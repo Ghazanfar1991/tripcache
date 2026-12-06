@@ -20,7 +20,7 @@ const DOCX_URL = "/templates/travel-itinerary-template.docx"
  * "https://docs.google.com/document/d/<id>/copy". While this is null the page offers the
  * .docx download only and never mentions a copy link.
  */
-const GOOGLE_COPY_URL = null as string | null
+const GOOGLE_COPY_URL = "https://docs.google.com/document/d/1HJviGasHk-Lpq-3_h6KMSAZanOwa-y8-9uJ8-XTtYwY/copy" as string | null
 
 const TITLE = "Free Travel Itinerary Template for Google Docs"
 const DESCRIPTION =
@@ -142,6 +142,11 @@ const fromScratch = [
 
 const faqs: ToolFaq[] = [
   {
+    question: "How do I make a copy of the template in Google Docs?",
+    answer:
+      "Click Make a copy in Google Docs at the top of this page, sign in to your Google account if asked, and click Make a copy. The document is saved to your own Google Drive. Your copy is private to you, and changes you make never touch the original.",
+  },
+  {
     question: "How do I open the template in Google Docs?",
     answer:
       "Download the .docx file, then in Google Drive click New and File upload to add it. Double-click the file in Drive and, if a preview opens, click Open with Google Docs. The tables, headings and checklist open ready to edit.",
@@ -185,10 +190,10 @@ export default function GoogleDocsItineraryTemplatePage() {
         lede={
           <p>
             An itinerary you read from top to bottom: a trip summary and bookings table on the first page, then a block for each day, a
-            checklist and a list of deadlines. Download the Word file and open it in Google Docs, or copy the text version further down.
+            checklist and a list of deadlines. Make your own copy in Google Docs with one click, download the Word file, or copy the text version further down.
           </p>
         }
-        note="Free, no sign-up. Opens in Google Docs, Word and Pages."
+        note="Free. The copy opens in your own Google account; the download needs no account and opens in Word and Pages too."
         aside={<InsideList title="What's in the document" items={inside} />}
       >
         {GOOGLE_COPY_URL ? (
