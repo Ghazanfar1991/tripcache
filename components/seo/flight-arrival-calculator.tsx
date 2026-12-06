@@ -4,6 +4,7 @@ import { ArrowLeftRight, CalendarPlus, Check, Clock, Copy, Globe2, MoonStar, Pla
 import { useCallback, useEffect, useId, useMemo, useRef, useState, type ReactNode } from "react"
 import { DepartureBoard, type BoardTime } from "@/components/site/tools-departure-board"
 import { cx } from "@/components/site/kit"
+import { ResultSavePrompt } from "@/components/seo/result-save-prompt"
 import {
   calculateArrival,
   estimateMinutes,
@@ -338,6 +339,12 @@ export function FlightArrivalCalculator({ defaults }: { defaults: FlightCalculat
                 {copied ? "Copied" : "Copy summary"}
               </button>
             </div>
+
+            <ResultSavePrompt
+              placement="tools-flight-arrival-result"
+              title="Taking this flight? Keep it with the trip."
+              text="Add it to a trip in the free TripCache app: local departure and arrival times, a check-in reminder and your documents in one place."
+            />
           </div>
         ) : (
           <p className="rounded-[20px] border border-dashed border-tc-line bg-white px-5 py-4 text-[15px] text-tc-mute">

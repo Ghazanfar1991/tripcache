@@ -9,7 +9,7 @@ export const metadata: BlogFrontmatter = {
   description:
     "Copy free vacation, business trip, road trip, and group travel itinerary templates with fields for bookings, contacts, documents, deadlines, and expenses.",
   date: "2026-03-15",
-  updatedAt: "2026-08-26",
+  updatedAt: "2026-12-07",
   author: "TripCache Editorial Team",
   readTime: "10 min read",
   category: "Templates",
@@ -203,6 +203,8 @@ List what must be available offline or in original form. For international trips
 | Document | Printable schedules and client handoffs | Harder to update and filter |
 | Notes app | Fast personal checklist | Weak structure across many bookings |
 | Itinerary app | Chronological travel-day view and attachments | Requires setup and careful privacy review |
+
+Want a file instead of copy and paste? Download the [Google Sheets travel itinerary template](/templates/travel-itinerary-google-sheets) (four tabs: plan, bookings, budget, documents) or the [Google Docs travel itinerary template](/templates/travel-itinerary-google-docs) (a printable day-by-day document). Both are free and need no sign-up.
 
 A template is enough for a short, stable trip. An itinerary app becomes more useful when confirmations arrive from several providers, plans change, or documents and deadlines need to stay attached to each booking.
 

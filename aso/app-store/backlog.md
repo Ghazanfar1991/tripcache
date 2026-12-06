@@ -9,6 +9,8 @@
 - [ ] 28 days after 1.4.1 goes live: compare search impressions per day with the Sep 7–Oct 1 baseline (28.4/day)
 - [ ] Later: localized captions if more languages are added; product page optimization test of the static vs video header
 - [ ] Later: custom product pages for flight-tracking and travel-documents searches
+- [ ] Next metadata update: re-test `tripcase` in the keyword field. Apple Ads (5 Nov–6 Dec 2026) got 3 of 8 installs from [tripcase] / [trip case] at $1.73–$6.51 each, so the SKIP in `keywords.csv` looks wrong (`research/apple-ads-2026-12-06.md`)
+- [ ] Apple Ads: owner to decide on Discovery negatives, the Duo ad groups and whether to extend past 12 Dec 2026 (`research/apple-ads-2026-12-06.md`)
 
 ## Google Play
 

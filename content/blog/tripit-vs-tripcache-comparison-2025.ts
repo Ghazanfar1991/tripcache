@@ -9,7 +9,7 @@ export const metadata: BlogFrontmatter = {
   description:
     "TripIt Pro costs $49 a year after a 30-day free trial and adds flight alerts, check-in reminders and 25 documents per trip. Free vs Pro, plus TripCache.",
   date: "2025-01-15",
-  updatedAt: "2026-10-05",
+  updatedAt: "2026-12-07",
   author: "TripCache Editorial Team",
   readTime: "8 min read",
   category: "Comparison",
@@ -92,7 +92,7 @@ We make TripCache, so here is a straight comparison using TripIt's published fea
 
 | | TripIt Pro | TripCache |
 |---|---|---|
-| Price | $49/year (no monthly plan listed) | Basic is free. Pro is $5.99/month, or $49.99/year on Google Play ($50.00 in the US App Store) |
+| Price | $49/year (no monthly plan listed) | Basic is free (up to 3 active trips). Pro is $5.99/month, or $49.99/year on Google Play ($50.00 in the US App Store). Lifetime is $99.99 once |
 | Free trial | 30 days on tripit.com | None advertised; Basic is free to use |
 | Email forwarding | Included in TripIt's free plan | Pro only, with a monthly import allowance |
 | Real-time flight alerts | Pro | Pro: delays, gate and terminal changes and baggage belts, from a third-party flight-data provider (coverage varies) |
@@ -143,7 +143,7 @@ Yes. tripit.com offers a 30-day free trial before the first yearly charge.
 
 ### Is TripCache cheaper than TripIt Pro?
 
-The yearly prices are about the same. TripCache also has a $5.99 monthly plan, and its Basic plan includes check-in reminders, cancellation-deadline reminders, the document vault and expense exports for free.
+The yearly prices are about the same. TripCache also has a $5.99 monthly plan and a one-time $99.99 Lifetime plan with no subscription, and its Basic plan includes check-in reminders, cancellation-deadline reminders, the document vault and expense exports for free.
 
 ## Bottom line
 

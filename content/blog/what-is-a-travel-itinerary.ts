@@ -91,7 +91,7 @@ A few things in it are deliberate:
 - Unbooked plans sit in the same list and say "not booked".
 - The hotel's cancellation deadline is written as a date and time, in the hotel's time zone, because that's how the hotel will apply it. The [hotel cancellation deadline calculator](/tools/hotel-cancellation-deadline-calculator) converts a policy like "48 hours before arrival" into that date.
 
-If you'd like blank versions of this layout, the [travel itinerary templates](/blog/travel-itinerary-template-2026) have copy-and-paste formats for holidays, work trips, road trips and groups.
+If you'd like blank versions of this layout, the [travel itinerary templates](/blog/travel-itinerary-template-2026) have copy-and-paste formats for holidays, work trips, road trips and groups. There are also ready-made files for [Google Sheets](/templates/travel-itinerary-google-sheets) and [Google Docs](/templates/travel-itinerary-google-docs).
 
 ## How to make a travel itinerary
 
@@ -112,6 +112,7 @@ Often, yes, in some form. Many consulates ask where you'll be and when, and some
 Two points hold nearly everywhere:
 
 - The dates and addresses on your itinerary should match your application form and your hotel bookings.
+- Short stays in the Schengen area are limited to 90 days in any 180, counting earlier trips. The [Schengen calculator](/tools/schengen-calculator) checks your dates against the rule.
 - Applications also tend to ask where you've travelled before. That's a different record: see [how to find your travel history](/blog/how-to-find-your-travel-history).
 
 ## Paper, spreadsheet or app?

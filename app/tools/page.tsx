@@ -4,7 +4,7 @@ import "./tools.css"
 import type { Metadata } from "next"
 import Link from "next/link"
 import type { ReactNode } from "react"
-import { ArrowRight, CalendarClock, ListChecks, MoonStar, Plane, Timer, type LucideIcon } from "lucide-react"
+import { ArrowRight, CalendarClock, ListChecks, MoonStar, Plane, Stamp, Timer, type LucideIcon } from "lucide-react"
 
 import { Footer } from "@/components/footer"
 import { Bloom } from "@/components/home/category"
@@ -15,7 +15,7 @@ import { createPageMetadata } from "@/lib/seo-metadata"
 export const metadata: Metadata = createPageMetadata({
   title: "Free Travel Tools",
   description:
-    "Free TripCache travel tools: flight time, jet lag and layover calculators, a travel checklist generator and a hotel cancellation deadline calculator.",
+    "Free TripCache travel tools: flight time, jet lag, layover and Schengen 90/180 calculators, a travel checklist and a hotel cancellation deadline calculator.",
   path: "/tools",
 })
 
@@ -114,6 +114,25 @@ const tools: Tool[] = [
       icon: (
         <span className="grid size-6 shrink-0 place-items-center rounded-full bg-[#f59e0b]/25 text-[#fcd34d]">
           <ListChecks className="size-3.5" />
+        </span>
+      ),
+    },
+  },
+  {
+    href: "/tools/schengen-calculator",
+    icon: Stamp,
+    tile: "bg-[#e8f8f0] text-[#067647]",
+    bloom: "#10b981",
+    title: "Schengen calculator",
+    text: "Count your days under the 90/180-day rule from entry and exit dates, and see the latest date you could stay until.",
+    action: "Open calculator",
+    board: {
+      meta: "90/180 RULE",
+      label: "Days left",
+      rows: [{ text: "86 OF 90 USED" }, { text: "4 DAYS LEFT", tone: "gold" }],
+      icon: (
+        <span className="grid size-6 shrink-0 place-items-center rounded-full bg-[#10b981]/25 text-[#6ee7b7]">
+          <Stamp className="size-3.5" />
         </span>
       ),
     },
