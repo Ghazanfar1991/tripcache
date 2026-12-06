@@ -76,14 +76,14 @@ Here is a short trip written the way it's easiest to use on the day. The booking
 
 | When (local time) | What | Details | Reference and deadline |
 |---|---|---|---|
-| Thu 14 May, 07:10 BST | Flight London Heathrow → Lisbon | Terminal 2. Lands 09:55 WEST | Ref K7QM2P. Check-in opens Wed 07:10 |
+| Thu 14 May, 07:10 BST | Flight London Heathrow → Lisbon | Leaves from Heathrow Terminal 2. Lands 09:55 WEST | Ref K7QM2P. Check-in opens Wed 07:10 |
 | Thu 14 May, 15:00 | Hotel check-in | Rua Garrett, Chiado. Bags can be left from 10:00 | Ref 88214-A. Free cancellation until Tue 12 May, 18:00 Lisbon time |
 | Fri 15 May, 09:30 | Tram 28 and Alfama on foot | Not booked. Start at Martim Moniz | None |
 | Sat 16 May, 08:41 | Train Lisbon Rossio → Sintra | About 40 minutes. Buy at the station | None |
 | Sat 16 May, 11:00 | Pena Palace, timed entry | Tickets are for a fixed slot | Ref PP-55013. Non-refundable |
 | Sun 17 May, 20:00 | Dinner | Table for 2 under "Rivera" | Cancel by Sat to avoid a fee |
 | Mon 18 May, 12:00 | Hotel check-out | Late check-out not confirmed | None |
-| Mon 18 May, 16:25 WEST | Flight Lisbon → London Heathrow | Terminal 1. Lands 19:05 BST | Ref K7QM2P |
+| Mon 18 May, 16:25 WEST | Flight Lisbon → London Heathrow | Leaves from Lisbon Terminal 1. Lands 19:05 BST | Ref K7QM2P |
 
 A few things in it are deliberate:
 
