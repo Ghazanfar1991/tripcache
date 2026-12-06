@@ -50,9 +50,9 @@ const faqs: ToolFaq[] = [
 ]
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Flight Time Calculator: Local Arrival Time",
+  title: "Flight Time Calculator: What Time Will You Land?",
   description:
-    "Free flight time calculator. Enter two airports, the departure time and duration, or use the estimate, to see your local arrival time, date and time zone.",
+    "Free flight time calculator. Enter the departure time and flight duration to see what time you land in local time, with time zones and +1 day changes.",
   keywords: [
     "flight time calculator",
     "flight time estimator",

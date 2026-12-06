@@ -3,11 +3,11 @@ import type { BlogFaq, BlogFrontmatter } from "@/types/blog"
 export const metadata: BlogFrontmatter = {
   slug: "hotel-cancellation-policies",
   title: "Hotel Cancellation Policies: How They Work, What They Cost and How to Avoid Fees",
-  seoTitle: "Hotel Cancellation Policy Guide: Fees, Deadlines, Brands",
+  seoTitle: "Hotel Cancellation Policy: Fees, Deadlines & Refund Rules",
   excerpt:
     "How hotel cancellation policies really work: refundable and non-refundable rates, local-time deadlines, deposits, booking-site rules, fees, and the current rules at Hilton, IHG, Disney, Choice, Drury and Vrbo.",
   description:
-    "Learn how hotel cancellation policies work: refundable vs prepaid rates, local-time deadlines, fees, booking sites, and Hilton, IHG, Disney and Vrbo rules.",
+    "Can you cancel a hotel for free? Usually, on a refundable rate, before the deadline in the hotel's local time. Fees, deposits and brand rules explained.",
   date: "2026-10-05",
   updatedAt: "2026-10-05",
   author: "TripCache Editorial Team",

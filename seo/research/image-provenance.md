@@ -60,3 +60,10 @@ Generated 2026-10-29 with the OpenAI image tool via Codex (`codex-imagegen` skil
 | `public/blog-media/blog-cover-live-travel-calendar.webp` | Cover: a calendar grid where a boarding-pass block slides to a later slot beside a refresh arrow | OpenAI image generation via Codex (`codex-imagegen` skill, model `gpt-6-luna`; the owner's default `gpt-6.1-sol` is refused for ChatGPT-account Codex), 1536×1024 PNG cropped to 1200×630 WebP; hotel-cancellation and Siri covers as style references |
 | `public/blog-media/blog-cover-app-in-the-air-alternative.webp` | Cover: boarding passes and a map travelling from an old journal into a new folder | Same as above; Wanderlog-vs-TripIt and travel-history covers as style references |
 | `public/blog-media/live-calendar-sheet.webp`, `live-calendar-synced.webp`, `live-calendar-ios-subscribe.webp` | Real app UI from the calendar-ux session's iOS simulator captures (`side-session-notes/…/calendar-ux-shots/v3/01, 04, 03`, trip-cache-app main, 2026-10-30) | Cropped with sharp to the Calendar sheet so the profile header (owner's name and email) is excluded; on the iOS subscribe screen the feed token was covered with a plain `https://trip-cache.com/calendar/…` label. No other edits. |
+
+## 2026-12-06 additions
+
+| File | Concept / source | How |
+| --- | --- | --- |
+| `public/blog-media/blog-cover-what-is-a-travel-itinerary.webp` | Cover: a folded paper timeline with a plane, hotel key, train, map pin and suitcase placed along it in order | OpenAI image generation via Codex (`codex-imagegen` skill, default model), 1536×1024 PNG cropped to 1200×630 WebP; Wanderlog-vs-TripIt and Claude-connectors covers as style references |
+| `public/blog-media/blog-cover-chatgpt-travel-apps.webp` | Cover: a speech bubble with square tiles (plane, bed, cutlery, ticket) docked in slots and a suitcase tile arriving | Same as above; Claude-connectors and connect-ChatGPT/Claude covers as style references |

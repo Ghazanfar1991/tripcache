@@ -32,7 +32,7 @@ export const body = String.raw`# How to Organize Travel Confirmation Emails Auto
 The problem is that confirmation emails are designed for delivery, not organization. TripCache helps turn those emails into a structured itinerary through its [email-to-itinerary automation](/features/email-to-itinerary). Email import is part of TripCache Pro and includes a monthly import allowance; cancellation reminders, documents, and exports are free on every plan.
 
 > **Key takeaways**
-> - An inbox label preserves the source message; an itinerary makes the booking usable in trip order.
+> - An inbox label preserves the source message; an itinerary makes the booking usable in trip order. (New to the term? See [what a travel itinerary is](/blog/what-is-a-travel-itinerary).)
 > - Selective forwarding gives you control over which messages leave the inbox.
 > - The booking provider remains the final authority for schedule, status, and refund rules.
 

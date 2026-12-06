@@ -41,7 +41,7 @@ export const body = `# Travel Itinerary Template: Free Vacation and Business Tri
 | 10 Sep, 11:00 AM AEST | Flight | Airline / ABC123 | SYD to SIN | Boarding pass | Arrives 5:30 PM SGT |
 | 10 Sep, 7:00 PM SGT | Hotel check-in | Hotel / H4567 | Street address | Confirmation PDF | Cancel by 8 Sep, 6 PM SGT |
 
-Use one row per confirmed event. If an item changes, update the row and keep the revised provider message.
+Use one row per confirmed event. If an item changes, update the row and keep the revised provider message. New to this? [What is a travel itinerary?](/blog/what-is-a-travel-itinerary) explains what belongs in one and how it differs from a ticket, with a worked example.
 
 ## Copy-and-Paste Vacation Itinerary
 

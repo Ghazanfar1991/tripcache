@@ -3,11 +3,11 @@ import type { BlogFaq, BlogFrontmatter } from "@/types/blog"
 export const metadata: BlogFrontmatter = {
   slug: "how-to-find-your-travel-history",
   title: "I-94 Travel History and Other Ways to Find Your Past Trips",
-  seoTitle: "I-94 Travel History: How to Find All Your Past Trips",
+  seoTitle: "How to Check Your I-94 Travel History Online: Steps & Fixes",
   excerpt:
     "Get your I-94 travel history from CBP step by step, understand what it leaves out, and rebuild older or non-US trips from FOIA, passport stamps, email and Google Maps.",
   description:
-    "Get your I-94 travel history from CBP step by step, see what it leaves out, and find older trips with FOIA, passport stamps, emails and Google Maps.",
+    "Check your I-94 travel history on CBP's website: 10 years of US arrivals and departures. Plus how to fix errors, and FOIA and passport records.",
   date: "2026-10-05",
   updatedAt: "2026-10-05",
   author: "TripCache Editorial Team",

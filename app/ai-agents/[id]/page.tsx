@@ -71,7 +71,7 @@ function schemaFor(agent: AiAgentGuide, video?: { poster?: string; mp4?: string;
       "@id": `${url}#video`,
       name: `How to connect TripCache to ${agent.name}`,
       description: `Every step in ${agent.name}, from copying the TripCache link to approving on your phone.`,
-      uploadDate: agent.video.uploadDate,
+      uploadDate: `${agent.video.uploadDate}T00:00:00+00:00`,
       duration: `PT${agent.video.seconds}S`,
       thumbnailUrl: video.poster ? `${SITE_URL}${video.poster}` : undefined,
       contentUrl: `${SITE_URL}${video.mp4 ?? video.webm}`,

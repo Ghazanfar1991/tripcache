@@ -3,11 +3,11 @@ import type { BlogFaq, BlogFrontmatter } from "@/types/blog"
 export const metadata: BlogFrontmatter = {
   slug: "wanderlog-vs-tripit",
   title: "Wanderlog vs TripIt: Which Travel App Fits How You Travel?",
-  seoTitle: "Wanderlog vs TripIt: Features, Pricing and Which to Pick",
+  seoTitle: "Wanderlog vs TripIt (2026): Cost, Free Plans and Verdict",
   excerpt:
     "Wanderlog plans the trip; TripIt organizes the bookings. A feature-by-feature comparison with current pricing, plus where a post-booking organizer like TripCache fits.",
   description:
-    "Wanderlog vs TripIt compared: free plans, Pro prices ($39.99 vs $49 a year), email import, offline use, flight alerts, and who should pick which app.",
+    "Wanderlog Pro costs from $39.99 a year and TripIt Pro $49. Compare the free plans, email import, offline use and flight alerts, and see which to pick.",
   date: "2026-10-05",
   updatedAt: "2026-10-05",
   author: "TripCache Editorial Team",
