@@ -1,22 +1,19 @@
 {
-  "generatedAt": "2026-12-05T16:49:31.508Z",
+  "generatedAt": "2026-12-06T16:50:52.120Z",
   "baseUrl": "https://trip-cache.com",
   "status": "PASS",
   "checks": {
     "homepageStatus": 200,
     "robotsStatus": 200,
     "sitemapStatus": 200,
-    "sitemapUrls": 63,
-    "registeredUrls": 82,
+    "sitemapUrls": 68,
+    "registeredUrls": 87,
     "redirectsVerified": 19,
-    "pagesWithOneH1": 63,
-    "parseableJsonLdBlocks": 252,
+    "pagesWithOneH1": 68,
+    "parseableJsonLdBlocks": 272,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 0
   },
   "failures": [],
-  "warnings": [
-    "/ meta description is 190 characters; aim for ≤160",
-    "/pricing meta description is 167 characters; aim for ≤160"
-  ]
+  "warnings": []
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T16:49:31.508Z",
+  "generatedAt": "2026-12-06T16:50:52.120Z",
   "baseUrl": "https://trip-cache.com",
   "pages": [
     {
@@ -8,7 +8,7 @@
       "status": 200,
       "finalUrl": "https://trip-cache.com/",
       "title": "Travel Itinerary App for Booking Emails | TripCache",
-      "description": "Free trip organizer: cancellation and check-in reminders, documents, expenses, a live calendar and Siri. Pro or a one-time Lifetime purchase adds booking-email import and live flight alerts.",
+      "description": "Free trip organizer: cancellation and check-in reminders, documents, expenses and a live calendar. Pro adds booking-email import and live flight alerts.",
       "canonical": "https://trip-cache.com/",
       "robots": "index, follow",
       "openGraphUrl": "https://trip-cache.com/",
@@ -16,7 +16,7 @@
       "jsonLdCount": 4,
       "jsonLdErrors": [],
       "words": 2742,
-      "inboundLinks": 62
+      "inboundLinks": 67
     },
     {
       "url": "https://trip-cache.com/about",
@@ -32,7 +32,7 @@
       "jsonLdCount": 4,
       "jsonLdErrors": [],
       "words": 636,
-      "inboundLinks": 62
+      "inboundLinks": 67
     },
     {
       "url": "https://trip-cache.com/pricing",
@@ -40,7 +40,7 @@
       "status": 200,
       "finalUrl": "https://trip-cache.com/pricing",
       "title": "Travel App Pricing | TripCache",
-      "description": "TripCache Basic is free. Pro adds email import, live flight alerts and ChatGPT or Claude access from $5.99/month. Or pay once: Lifetime is $99.99 with no subscription.",
+      "description": "TripCache Basic is free. Pro adds email import, live flight alerts and ChatGPT or Claude access from $5.99/month. Lifetime is $99.99, paid once.",
       "canonical": "https://trip-cache.com/pricing",
       "robots": "index, follow",
       "openGraphUrl": "https://trip-cache.com/pricing",
@@ -48,7 +48,7 @@
       "jsonLdCount": 4,
       "jsonLdErrors": [],
       "words": 2130,
-      "inboundLinks": 62
+      "inboundLinks": 67
     },
     {
       "url": "https://trip-cache.com/features",
@@ -64,7 +64,7 @@
       "jsonLdCount": 4,
       "jsonLdErrors": [],
       "words": 763,
-      "inboundLinks": 62
+      "inboundLinks": 67
     },
     {
       "url": "https://trip-cache.com/alternatives",
@@ -80,7 +80,7 @@
       "jsonLdCount": 3,
       "jsonLdErrors": [],
       "words": 278,
-      "inboundLinks": 62
+      "inboundLinks": 67
     },
     {
       "url": "https://trip-cache.com/tools",
@@ -88,15 +88,15 @@
       "status": 200,
       "finalUrl": "https://trip-cache.com/tools",
       "title": "Free Travel Tools | TripCache",
-      "description": "Free TripCache travel tools: flight time, jet lag and layover calculators, a travel checklist generator and a hotel cancellation deadline calculator.",
+      "description": "Free TripCache travel tools: flight time, jet lag, layover and Schengen 90/180 calculators, a travel checklist and a hotel cancellation deadline calculator.",
       "canonical": "https://trip-cache.com/tools",
       "robots": "index, follow",
       "openGraphUrl": "https://trip-cache.com/tools",
       "h1Count": 1,
       "jsonLdCount": 3,
       "jsonLdErrors": [],
-      "words": 374,
-      "inboundLinks": 62
+      "words": 422,
+      "inboundLinks": 67
     },
     {
       "url": "https://trip-cache.com/tools/hotel-cancellation-deadline-calculator",
@@ -112,23 +112,23 @@
       "jsonLdCount": 5,
       "jsonLdErrors": [],
       "words": 451,
-      "inboundLinks": 62
+      "inboundLinks": 67
     },
     {
       "url": "https://trip-cache.com/tools/flight-arrival-time-calculator",
       "path": "/tools/flight-arrival-time-calculator",
       "status": 200,
       "finalUrl": "https://trip-cache.com/tools/flight-arrival-time-calculator",
-      "title": "Flight Time Calculator: Local Arrival Time | TripCache",
-      "description": "Free flight time calculator. Enter two airports, the departure time and duration, or use the estimate, to see your local arrival time, date and time zone.",
+      "title": "Flight Time Calculator: What Time Will You Land? | TripCache",
+      "description": "Free flight time calculator. Enter the departure time and flight duration to see what time you land in local time, with time zones and +1 day changes.",
       "canonical": "https://trip-cache.com/tools/flight-arrival-time-calculator",
       "robots": "index, follow",
       "openGraphUrl": "https://trip-cache.com/tools/flight-arrival-time-calculator",
       "h1Count": 1,
       "jsonLdCount": 4,
       "jsonLdErrors": [],
-      "words": 800,
-      "inboundLinks": 62
+      "words": 1347,
+      "inboundLinks": 67
     },
     {
       "url": "https://trip-cache.com/tools/jet-lag-calculator",
@@ -143,8 +143,8 @@
       "h1Count": 1,
       "jsonLdCount": 4,
       "jsonLdErrors": [],
-      "words": 1897,
-      "inboundLinks": 62
+      "words": 1929,
+      "inboundLinks": 67
     },
     {
       "url": "https://trip-cache.com/tools/layover-calculator",
@@ -159,8 +159,8 @@
       "h1Count": 1,
       "jsonLdCount": 4,
       "jsonLdErrors": [],
-      "words": 1794,
-      "inboundLinks": 62
+      "words": 1827,
+      "inboundLinks": 67
     },
     {
       "url": "https://trip-cache.com/tools/travel-checklist",
@@ -176,7 +176,55 @@
       "jsonLdCount": 4,
       "jsonLdErrors": [],
       "words": 1743,
-      "inboundLinks": 62
+      "inboundLinks": 67
+    },
+    {
+      "url": "https://trip-cache.com/tools/schengen-calculator",
+      "path": "/tools/schengen-calculator",
+      "status": 200,
+      "finalUrl": "https://trip-cache.com/tools/schengen-calculator",
+      "title": "Schengen Calculator: 90/180-Day Rule Checker | TripCache",
+      "description": "Free Schengen calculator for the 90/180-day rule. Enter your entry and exit dates to see days used, days left and the latest date you can stay until.",
+      "canonical": "https://trip-cache.com/tools/schengen-calculator",
+      "robots": "index, follow",
+      "openGraphUrl": "https://trip-cache.com/tools/schengen-calculator",
+      "h1Count": 1,
+      "jsonLdCount": 4,
+      "jsonLdErrors": [],
+      "words": 2345,
+      "inboundLinks": 3
+    },
+    {
+      "url": "https://trip-cache.com/templates/travel-itinerary-google-sheets",
+      "path": "/templates/travel-itinerary-google-sheets",
+      "status": 200,
+      "finalUrl": "https://trip-cache.com/templates/travel-itinerary-google-sheets",
+      "title": "Free Travel Itinerary Template for Google Sheets | TripCache",
+      "description": "Free travel itinerary template for Google Sheets: tabs for the day-by-day plan, bookings, budget and documents. Download the .xlsx or copy the table.",
+      "canonical": "https://trip-cache.com/templates/travel-itinerary-google-sheets",
+      "robots": "index, follow",
+      "openGraphUrl": "https://trip-cache.com/templates/travel-itinerary-google-sheets",
+      "h1Count": 1,
+      "jsonLdCount": 4,
+      "jsonLdErrors": [],
+      "words": 1757,
+      "inboundLinks": 3
+    },
+    {
+      "url": "https://trip-cache.com/templates/travel-itinerary-google-docs",
+      "path": "/templates/travel-itinerary-google-docs",
+      "status": 200,
+      "finalUrl": "https://trip-cache.com/templates/travel-itinerary-google-docs",
+      "title": "Free Travel Itinerary Template for Google Docs | TripCache",
+      "description": "Free Google Docs travel itinerary template: trip summary, bookings table, day-by-day blocks, checklist and deadlines. Download the .docx or copy the text.",
+      "canonical": "https://trip-cache.com/templates/travel-itinerary-google-docs",
+      "robots": "index, follow",
+      "openGraphUrl": "https://trip-cache.com/templates/travel-itinerary-google-docs",
+      "h1Count": 1,
+      "jsonLdCount": 4,
+      "jsonLdErrors": [],
+      "words": 1972,
+      "inboundLinks": 3
     },
     {
       "url": "https://trip-cache.com/privacy",
@@ -192,7 +240,7 @@
       "jsonLdCount": 3,
       "jsonLdErrors": [],
       "words": 913,
-      "inboundLinks": 62
+      "inboundLinks": 67
     },
     {
       "url": "https://trip-cache.com/terms",
@@ -208,7 +256,7 @@
       "jsonLdCount": 3,
       "jsonLdErrors": [],
       "words": 548,
-      "inboundLinks": 62
+      "inboundLinks": 67
     },
     {
       "url": "https://trip-cache.com/account-delete",
@@ -239,8 +287,8 @@
       "h1Count": 1,
       "jsonLdCount": 4,
       "jsonLdErrors": [],
-      "words": 1667,
-      "inboundLinks": 62
+      "words": 1784,
+      "inboundLinks": 67
     },
     {
       "url": "https://trip-cache.com/features/email-to-itinerary",
@@ -256,7 +304,7 @@
       "jsonLdCount": 5,
       "jsonLdErrors": [],
       "words": 562,
-      "inboundLinks": 62
+      "inboundLinks": 67
     },
     {
       "url": "https://trip-cache.com/features/cancellation-reminders",
@@ -272,7 +320,7 @@
       "jsonLdCount": 5,
       "jsonLdErrors": [],
       "words": 617,
-      "inboundLinks": 62
+      "inboundLinks": 67
     },
     {
       "url": "https://trip-cache.com/features/business-travel-expenses",
@@ -288,7 +336,7 @@
       "jsonLdCount": 5,
       "jsonLdErrors": [],
       "words": 550,
-      "inboundLinks": 62
+      "inboundLinks": 67
     },
     {
       "url": "https://trip-cache.com/alternatives/tripit",
@@ -304,7 +352,7 @@
       "jsonLdCount": 5,
       "jsonLdErrors": [],
       "words": 647,
-      "inboundLinks": 62
+      "inboundLinks": 67
     },
     {
       "url": "https://trip-cache.com/alternatives/tripcase",
@@ -320,7 +368,7 @@
       "jsonLdCount": 5,
       "jsonLdErrors": [],
       "words": 618,
-      "inboundLinks": 62
+      "inboundLinks": 67
     },
     {
       "url": "https://trip-cache.com/alternatives/app-in-the-air",
@@ -384,7 +432,7 @@
       "jsonLdCount": 4,
       "jsonLdErrors": [],
       "words": 775,
-      "inboundLinks": 13
+      "inboundLinks": 14
     },
     {
       "url": "https://trip-cache.com/ai-agents/gemini",
@@ -496,7 +544,7 @@
       "jsonLdCount": 3,
       "jsonLdErrors": [],
       "words": 1302,
-      "inboundLinks": 62
+      "inboundLinks": 67
     },
     {
       "url": "https://trip-cache.com/support",
@@ -512,7 +560,39 @@
       "jsonLdCount": 3,
       "jsonLdErrors": [],
       "words": 291,
-      "inboundLinks": 62
+      "inboundLinks": 67
+    },
+    {
+      "url": "https://trip-cache.com/blog/best-chatgpt-apps-for-travel",
+      "path": "/blog/best-chatgpt-apps-for-travel",
+      "status": 200,
+      "finalUrl": "https://trip-cache.com/blog/best-chatgpt-apps-for-travel",
+      "title": "Best ChatGPT Apps for Travel: Flights, Hotels, Trips",
+      "description": "The best ChatGPT apps for travel by trip stage: Skyscanner, Booking.com, Expedia, Tripadvisor, GetYourGuide and more, and what each can and can&#x27;t do.",
+      "canonical": "https://trip-cache.com/blog/best-chatgpt-apps-for-travel",
+      "robots": "index, follow",
+      "openGraphUrl": "https://trip-cache.com/blog/best-chatgpt-apps-for-travel",
+      "h1Count": 1,
+      "jsonLdCount": 4,
+      "jsonLdErrors": [],
+      "words": 2333,
+      "inboundLinks": 10
+    },
+    {
+      "url": "https://trip-cache.com/blog/what-is-a-travel-itinerary",
+      "path": "/blog/what-is-a-travel-itinerary",
+      "status": 200,
+      "finalUrl": "https://trip-cache.com/blog/what-is-a-travel-itinerary",
+      "title": "What Is a Travel Itinerary? Meaning, Example, How-To",
+      "description": "A travel itinerary is your trip&#x27;s schedule: flights, stays and plans in order, with times and booking details. See an example and how to make your own.",
+      "canonical": "https://trip-cache.com/blog/what-is-a-travel-itinerary",
+      "robots": "index, follow",
+      "openGraphUrl": "https://trip-cache.com/blog/what-is-a-travel-itinerary",
+      "h1Count": 1,
+      "jsonLdCount": 4,
+      "jsonLdErrors": [],
+      "words": 2590,
+      "inboundLinks": 10
     },
     {
       "url": "https://trip-cache.com/blog/best-claude-connectors-for-travel",
@@ -527,8 +607,8 @@
       "h1Count": 1,
       "jsonLdCount": 4,
       "jsonLdErrors": [],
-      "words": 2195,
-      "inboundLinks": 6
+      "words": 2202,
+      "inboundLinks": 7
     },
     {
       "url": "https://trip-cache.com/blog/does-tripit-work-with-claude-chatgpt",
@@ -543,8 +623,8 @@
       "h1Count": 1,
       "jsonLdCount": 4,
       "jsonLdErrors": [],
-      "words": 1929,
-      "inboundLinks": 4
+      "words": 1936,
+      "inboundLinks": 5
     },
     {
       "url": "https://trip-cache.com/blog/sync-travel-itinerary-to-calendar",
@@ -559,8 +639,8 @@
       "h1Count": 1,
       "jsonLdCount": 4,
       "jsonLdErrors": [],
-      "words": 1936,
-      "inboundLinks": 12
+      "words": 1948,
+      "inboundLinks": 13
     },
     {
       "url": "https://trip-cache.com/blog/connect-chatgpt-claude-to-travel-app",
@@ -575,8 +655,8 @@
       "h1Count": 1,
       "jsonLdCount": 4,
       "jsonLdErrors": [],
-      "words": 2223,
-      "inboundLinks": 18
+      "words": 2237,
+      "inboundLinks": 17
     },
     {
       "url": "https://trip-cache.com/blog/ai-travel-assistant-for-your-bookings",
@@ -591,8 +671,8 @@
       "h1Count": 1,
       "jsonLdCount": 4,
       "jsonLdErrors": [],
-      "words": 2080,
-      "inboundLinks": 17
+      "words": 2088,
+      "inboundLinks": 19
     },
     {
       "url": "https://trip-cache.com/blog/ask-siri-about-your-flight",
@@ -607,7 +687,7 @@
       "h1Count": 1,
       "jsonLdCount": 4,
       "jsonLdErrors": [],
-      "words": 1857,
+      "words": 1844,
       "inboundLinks": 5
     },
     {
@@ -623,23 +703,23 @@
       "h1Count": 1,
       "jsonLdCount": 4,
       "jsonLdErrors": [],
-      "words": 1717,
-      "inboundLinks": 6
+      "words": 1715,
+      "inboundLinks": 4
     },
     {
       "url": "https://trip-cache.com/blog/hotel-cancellation-policies",
       "path": "/blog/hotel-cancellation-policies",
       "status": 200,
       "finalUrl": "https://trip-cache.com/blog/hotel-cancellation-policies",
-      "title": "Hotel Cancellation Policy Guide: Fees, Deadlines, Brands",
-      "description": "Learn how hotel cancellation policies work: refundable vs prepaid rates, local-time deadlines, fees, booking sites, and Hilton, IHG, Disney and Vrbo rules.",
+      "title": "Hotel Cancellation Policy: Fees, Deadlines &amp; Refund Rules",
+      "description": "Can you cancel a hotel for free? Usually, on a refundable rate, before the deadline in the hotel&#x27;s local time. Fees, deposits and brand rules explained.",
       "canonical": "https://trip-cache.com/blog/hotel-cancellation-policies",
       "robots": "index, follow",
       "openGraphUrl": "https://trip-cache.com/blog/hotel-cancellation-policies",
       "h1Count": 1,
       "jsonLdCount": 4,
       "jsonLdErrors": [],
-      "words": 4014,
+      "words": 4567,
       "inboundLinks": 5
     },
     {
@@ -647,24 +727,24 @@
       "path": "/blog/how-to-find-your-travel-history",
       "status": 200,
       "finalUrl": "https://trip-cache.com/blog/how-to-find-your-travel-history",
-      "title": "I-94 Travel History: How to Find All Your Past Trips",
-      "description": "Get your I-94 travel history from CBP step by step, see what it leaves out, and find older trips with FOIA, passport stamps, emails and Google Maps.",
+      "title": "How to Check Your I-94 Travel History Online: Steps &amp; Fixes",
+      "description": "Check your I-94 travel history on CBP&#x27;s website: 10 years of US arrivals and departures. Plus how to fix errors, and FOIA and passport records.",
       "canonical": "https://trip-cache.com/blog/how-to-find-your-travel-history",
       "robots": "index, follow",
       "openGraphUrl": "https://trip-cache.com/blog/how-to-find-your-travel-history",
       "h1Count": 1,
       "jsonLdCount": 4,
       "jsonLdErrors": [],
-      "words": 3524,
-      "inboundLinks": 8
+      "words": 3565,
+      "inboundLinks": 10
     },
     {
       "url": "https://trip-cache.com/blog/wanderlog-vs-tripit",
       "path": "/blog/wanderlog-vs-tripit",
       "status": 200,
       "finalUrl": "https://trip-cache.com/blog/wanderlog-vs-tripit",
-      "title": "Wanderlog vs TripIt: Features, Pricing and Which to Pick",
-      "description": "Wanderlog vs TripIt compared: free plans, Pro prices ($39.99 vs $49 a year), email import, offline use, flight alerts, and who should pick which app.",
+      "title": "Wanderlog vs TripIt (2026): Cost, Free Plans and Verdict",
+      "description": "Wanderlog Pro costs from $39.99 a year and TripIt Pro $49. Compare the free plans, email import, offline use and flight alerts, and see which to pick.",
       "canonical": "https://trip-cache.com/blog/wanderlog-vs-tripit",
       "robots": "index, follow",
       "openGraphUrl": "https://trip-cache.com/blog/wanderlog-vs-tripit",
@@ -687,7 +767,7 @@
       "h1Count": 1,
       "jsonLdCount": 4,
       "jsonLdErrors": [],
-      "words": 1833,
+      "words": 1826,
       "inboundLinks": 7
     },
     {
@@ -704,7 +784,7 @@
       "jsonLdCount": 4,
       "jsonLdErrors": [],
       "words": 1932,
-      "inboundLinks": 5
+      "inboundLinks": 6
     },
     {
       "url": "https://trip-cache.com/blog/best-tripit-alternatives-2026",
@@ -719,7 +799,7 @@
       "h1Count": 1,
       "jsonLdCount": 4,
       "jsonLdErrors": [],
-      "words": 2428,
+      "words": 2471,
       "inboundLinks": 10
     },
     {
@@ -736,7 +816,7 @@
       "jsonLdCount": 4,
       "jsonLdErrors": [],
       "words": 1631,
-      "inboundLinks": 13
+      "inboundLinks": 12
     },
     {
       "url": "https://trip-cache.com/blog/hotel-cancellation-reminder-app-2026",
@@ -847,7 +927,7 @@
       "h1Count": 1,
       "jsonLdCount": 4,
       "jsonLdErrors": [],
-      "words": 1031,
+      "words": 1042,
       "inboundLinks": 8
     },
     {
@@ -911,8 +991,8 @@
       "h1Count": 1,
       "jsonLdCount": 4,
       "jsonLdErrors": [],
-      "words": 1531,
-      "inboundLinks": 3
+      "words": 1594,
+      "inboundLinks": 6
     },
     {
       "url": "https://trip-cache.com/blog/flighty-vs-tripcache-2026",
@@ -944,7 +1024,7 @@
       "jsonLdCount": 4,
       "jsonLdErrors": [],
       "words": 1536,
-      "inboundLinks": 2
+      "inboundLinks": 1
     },
     {
       "url": "https://trip-cache.com/blog/tripcase-shutdown-what-now",
@@ -959,7 +1039,7 @@
       "h1Count": 1,
       "jsonLdCount": 4,
       "jsonLdErrors": [],
-      "words": 2828,
+      "words": 2911,
       "inboundLinks": 4
     },
     {
@@ -975,7 +1055,7 @@
       "h1Count": 1,
       "jsonLdCount": 4,
       "jsonLdErrors": [],
-      "words": 2007,
+      "words": 2227,
       "inboundLinks": 6
     },
     {
@@ -991,7 +1071,7 @@
       "h1Count": 1,
       "jsonLdCount": 4,
       "jsonLdErrors": [],
-      "words": 2150,
+      "words": 2177,
       "inboundLinks": 6
     },
     {
