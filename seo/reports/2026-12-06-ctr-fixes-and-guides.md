@@ -29,7 +29,7 @@ Search Console: requested indexing for `/blog/travel-itinerary-template-2026`, `
 - **`/` and `/pricing` meta descriptions (190 and 167 characters):** both pages changed on about 2026-12-04 (Lifetime plan, PRs #61 and #62) with no changelog entry, so they are inside an unlogged window. Log those two PRs, then shorten.
 - **A jet lag or layover guide:** both questions already belong to the calculators' clusters (R5). The research is saved in the session if the tool FAQs get source links later.
 - **`/blog/best-travel-apps-2025`:** its impressions are almost all "X alternatives" queries for products it doesn't cover (endless travel plans, tripbase, tripexpert). Not install intent (R7).
-- **Changelog lessons:** about 50 scored entries still need one. That is the weekly review's job and the scheduled task still doesn't run.
+- **Changelog lessons:** about 50 scored entries still need one. That is the weekly review's job; the November report said the scheduled task wasn't running, which I didn't re-check.
 
 ## Suggested next
 
