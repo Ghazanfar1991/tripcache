@@ -1,6 +1,6 @@
 {
   "source": "Google Play Console Cloud Storage statistics export",
-  "generatedAt": "2026-12-06T16:51:15.052Z",
+  "generatedAt": "2026-12-07T21:20:47.116Z",
   "packageName": "app.tripcache",
   "reportingLagDays": "3-7",
   "filesProcessed": [
@@ -10,22 +10,14 @@
     "installs_app.tripcache_202609_country.csv"
   ],
   "totals28Days": {
-    "userInstalls": 26,
-    "userUninstalls": 19,
+    "userInstalls": 25,
+    "userUninstalls": 20,
     "deviceInstalls": 25,
     "deviceUninstalls": 0
   },
-  "latestReportedDate": "2026-12-02",
-  "latestInstalledAudience": 36,
+  "latestReportedDate": "2026-12-03",
+  "latestInstalledAudience": 35,
   "daily": [
-    {
-      "date": "2026-09-02",
-      "dailyUserInstalls": 0,
-      "dailyUserUninstalls": 0,
-      "dailyDeviceInstalls": 0,
-      "dailyDeviceUninstalls": 0,
-      "activeDeviceInstalls": 16
-    },
     {
       "date": "2026-09-03",
       "dailyUserInstalls": 0,
@@ -753,6 +745,14 @@
       "dailyDeviceInstalls": 0,
       "dailyDeviceUninstalls": 0,
       "activeDeviceInstalls": 36
+    },
+    {
+      "date": "2026-12-03",
+      "dailyUserInstalls": 2,
+      "dailyUserUninstalls": 2,
+      "dailyDeviceInstalls": 2,
+      "dailyDeviceUninstalls": 0,
+      "activeDeviceInstalls": 35
     }
   ],
   "countries": [
@@ -764,7 +764,7 @@
     {
       "country": "AU",
       "dailyUserInstalls": 5,
-      "dailyUserUninstalls": 5
+      "dailyUserUninstalls": 6
     },
     {
       "country": "GB",
@@ -797,6 +797,11 @@
       "dailyUserUninstalls": 0
     },
     {
+      "country": "ID",
+      "dailyUserInstalls": 2,
+      "dailyUserUninstalls": 3
+    },
+    {
       "country": "IT",
       "dailyUserInstalls": 2,
       "dailyUserUninstalls": 1
@@ -827,11 +832,6 @@
       "dailyUserUninstalls": 1
     },
     {
-      "country": "ID",
-      "dailyUserInstalls": 1,
-      "dailyUserUninstalls": 2
-    },
-    {
       "country": "IL",
       "dailyUserInstalls": 1,
       "dailyUserUninstalls": 1
@@ -853,6 +853,11 @@
     },
     {
       "country": "ZA",
+      "dailyUserInstalls": 1,
+      "dailyUserUninstalls": 0
+    },
+    {
+      "country": "TH",
       "dailyUserInstalls": 1,
       "dailyUserUninstalls": 0
     },
@@ -908,11 +913,6 @@
     },
     {
       "country": "NI",
-      "dailyUserInstalls": 0,
-      "dailyUserUninstalls": 0
-    },
-    {
-      "country": "TH",
       "dailyUserInstalls": 0,
       "dailyUserUninstalls": 0
     },

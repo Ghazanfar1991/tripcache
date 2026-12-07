@@ -1,6 +1,6 @@
 {
   "source": "GA4 Data API",
-  "generatedAt": "2026-12-06T16:51:32.353Z",
+  "generatedAt": "2026-12-07T21:21:03.245Z",
   "reportingWindow": "28daysAgo through 3daysAgo",
   "steps": [
     {
@@ -9,8 +9,8 @@
         "first_open"
       ],
       "measured": true,
-      "eventCount": 64,
-      "activeUsers": 64,
+      "eventCount": 60,
+      "activeUsers": 60,
       "byPlatform": [
         {
           "dimensions": {
@@ -18,8 +18,8 @@
             "platform": "Android"
           },
           "metrics": {
-            "eventCount": 34,
-            "activeUsers": 34
+            "eventCount": 31,
+            "activeUsers": 31
           }
         },
         {
@@ -28,8 +28,8 @@
             "platform": "iOS"
           },
           "metrics": {
-            "eventCount": 30,
-            "activeUsers": 30
+            "eventCount": 29,
+            "activeUsers": 29
           }
         }
       ]
@@ -51,8 +51,8 @@
         "onboarding_completed"
       ],
       "measured": true,
-      "eventCount": 20,
-      "activeUsers": 20,
+      "eventCount": 19,
+      "activeUsers": 19,
       "byPlatform": [
         {
           "dimensions": {
@@ -60,8 +60,8 @@
             "platform": "iOS"
           },
           "metrics": {
-            "eventCount": 20,
-            "activeUsers": 20
+            "eventCount": 19,
+            "activeUsers": 19
           }
         }
       ]
@@ -74,7 +74,7 @@
         "draft_approved"
       ],
       "measured": true,
-      "eventCount": 20,
+      "eventCount": 18,
       "activeUsers": 12,
       "byPlatform": [
         {
@@ -83,7 +83,7 @@
             "platform": "iOS"
           },
           "metrics": {
-            "eventCount": 20,
+            "eventCount": 18,
             "activeUsers": 12
           }
         }
@@ -96,8 +96,8 @@
         "paywall_opened"
       ],
       "measured": true,
-      "eventCount": 27,
-      "activeUsers": 17,
+      "eventCount": 25,
+      "activeUsers": 16,
       "byPlatform": [
         {
           "dimensions": {
@@ -105,8 +105,8 @@
             "platform": "iOS"
           },
           "metrics": {
-            "eventCount": 27,
-            "activeUsers": 17
+            "eventCount": 25,
+            "activeUsers": 16
           }
         }
       ]
