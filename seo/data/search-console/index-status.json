@@ -1,40 +1,14 @@
 {
   "source": "Search Console URL Inspection API",
-  "generatedAt": "2026-12-07T21:20:04.904Z",
+  "generatedAt": "2026-12-08T20:02:26.971Z",
   "sitemapUrls": 68,
-  "indexed": 63,
-  "notIndexed": 5,
+  "indexed": 68,
+  "notIndexed": 0,
   "byCoverageState": {
-    "Submitted and indexed": 63,
-    "URL is unknown to Google": 5
+    "Submitted and indexed": 68
   },
   "issues": [
     {
-      "path": "/templates/travel-itinerary-google-sheets",
-      "kind": "not-indexed",
-      "detail": "URL is unknown to Google"
-    },
-    {
-      "path": "/templates/travel-itinerary-google-docs",
-      "kind": "not-indexed",
-      "detail": "URL is unknown to Google"
-    },
-    {
-      "path": "/account-delete",
-      "kind": "not-indexed",
-      "detail": "URL is unknown to Google"
-    },
-    {
-      "path": "/ai-agents/claude",
-      "kind": "rich-result:Videos",
-      "detail": "WARNING: Invalid datetime value for \"uploadDate\""
-    },
-    {
-      "path": "/ai-agents/claude",
-      "kind": "rich-result:Videos",
-      "detail": "WARNING: Datetime property \"uploadDate\" is missing a timezone"
-    },
-    {
       "path": "/ai-agents/chatgpt",
       "kind": "rich-result:Videos",
       "detail": "WARNING: Invalid datetime value for \"uploadDate\""
@@ -43,16 +17,6 @@
       "path": "/ai-agents/chatgpt",
       "kind": "rich-result:Videos",
       "detail": "WARNING: Datetime property \"uploadDate\" is missing a timezone"
-    },
-    {
-      "path": "/blog/best-chatgpt-apps-for-travel",
-      "kind": "not-indexed",
-      "detail": "URL is unknown to Google"
-    },
-    {
-      "path": "/blog/what-is-a-travel-itinerary",
-      "kind": "not-indexed",
-      "detail": "URL is unknown to Google"
     }
   ],
   "sitemaps": [
@@ -78,91 +42,6 @@
     }
   ],
   "pages": [
-    {
-      "path": "/account-delete",
-      "verdict": "NEUTRAL",
-      "coverageState": "URL is unknown to Google",
-      "indexed": false,
-      "lastCrawlTime": null,
-      "googleCanonical": null,
-      "userCanonical": null,
-      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "crawledAs": null,
-      "referringUrls": [],
-      "richResults": null,
-      "firstSeenAt": "2026-10-04T17:04:21.208Z",
-      "indexedSince": null
-    },
-    {
-      "path": "/blog/best-chatgpt-apps-for-travel",
-      "verdict": "NEUTRAL",
-      "coverageState": "URL is unknown to Google",
-      "indexed": false,
-      "lastCrawlTime": null,
-      "googleCanonical": null,
-      "userCanonical": null,
-      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "crawledAs": null,
-      "referringUrls": [],
-      "richResults": null,
-      "firstSeenAt": "2026-12-06T16:47:24.959Z",
-      "indexedSince": null
-    },
-    {
-      "path": "/blog/what-is-a-travel-itinerary",
-      "verdict": "NEUTRAL",
-      "coverageState": "URL is unknown to Google",
-      "indexed": false,
-      "lastCrawlTime": null,
-      "googleCanonical": null,
-      "userCanonical": null,
-      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "crawledAs": null,
-      "referringUrls": [],
-      "richResults": null,
-      "firstSeenAt": "2026-12-06T16:47:31.126Z",
-      "indexedSince": null
-    },
-    {
-      "path": "/templates/travel-itinerary-google-docs",
-      "verdict": "NEUTRAL",
-      "coverageState": "URL is unknown to Google",
-      "indexed": false,
-      "lastCrawlTime": null,
-      "googleCanonical": null,
-      "userCanonical": null,
-      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "crawledAs": null,
-      "referringUrls": [],
-      "richResults": null,
-      "firstSeenAt": "2026-12-06T16:45:08.896Z",
-      "indexedSince": null
-    },
-    {
-      "path": "/templates/travel-itinerary-google-sheets",
-      "verdict": "NEUTRAL",
-      "coverageState": "URL is unknown to Google",
-      "indexed": false,
-      "lastCrawlTime": null,
-      "googleCanonical": null,
-      "userCanonical": null,
-      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "crawledAs": null,
-      "referringUrls": [],
-      "richResults": null,
-      "firstSeenAt": "2026-12-06T16:45:02.773Z",
-      "indexedSince": null
-    },
     {
       "path": "/",
       "verdict": "PASS",
@@ -201,6 +80,23 @@
       "richResults": null,
       "firstSeenAt": "2026-10-15T12:58:40.917Z",
       "indexedSince": "2026-10-15T12:58:40.918Z"
+    },
+    {
+      "path": "/account-delete",
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "indexed": true,
+      "lastCrawlTime": "2026-12-07T22:04:51Z",
+      "googleCanonical": "https://trip-cache.com/account-delete",
+      "userCanonical": "https://trip-cache.com/account-delete",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "referringUrls": [],
+      "richResults": null,
+      "firstSeenAt": "2026-10-04T17:04:21.208Z",
+      "indexedSince": "2026-12-08T19:57:03.131Z"
     },
     {
       "path": "/ai-agents",
@@ -270,7 +166,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-21T04:05:14Z",
+      "lastCrawlTime": "2026-12-08T10:11:04Z",
       "googleCanonical": "https://trip-cache.com/ai-agents/claude",
       "userCanonical": "https://trip-cache.com/ai-agents/claude",
       "robotsTxtState": "ALLOWED",
@@ -289,10 +185,7 @@
           },
           {
             "type": "Videos",
-            "issues": [
-              "WARNING: Invalid datetime value for \"uploadDate\"",
-              "WARNING: Datetime property \"uploadDate\" is missing a timezone"
-            ]
+            "issues": []
           }
         ]
       },
@@ -332,7 +225,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-26T11:22:18Z",
+      "lastCrawlTime": "2026-12-01T00:13:39Z",
       "googleCanonical": "https://trip-cache.com/ai-agents/grok",
       "userCanonical": "https://trip-cache.com/ai-agents/grok",
       "robotsTxtState": "ALLOWED",
@@ -360,7 +253,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-12-04T04:52:29Z",
+      "lastCrawlTime": "2026-12-08T13:31:05Z",
       "googleCanonical": "https://trip-cache.com/ai-agents/hermes",
       "userCanonical": "https://trip-cache.com/ai-agents/hermes",
       "robotsTxtState": "ALLOWED",
@@ -710,11 +603,36 @@
       "indexedSince": "2026-12-02T05:18:32.886Z"
     },
     {
+      "path": "/blog/best-chatgpt-apps-for-travel",
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "indexed": true,
+      "lastCrawlTime": "2026-12-08T04:09:36Z",
+      "googleCanonical": "https://trip-cache.com/blog/best-chatgpt-apps-for-travel",
+      "userCanonical": "https://trip-cache.com/blog/best-chatgpt-apps-for-travel",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "referringUrls": [],
+      "richResults": {
+        "verdict": "PASS",
+        "items": [
+          {
+            "type": "Breadcrumbs",
+            "issues": []
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-06T16:47:24.959Z",
+      "indexedSince": "2026-12-08T19:59:03.695Z"
+    },
+    {
       "path": "/blog/best-claude-connectors-for-travel",
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-12-06T06:28:20Z",
+      "lastCrawlTime": "2026-12-08T19:21:04Z",
       "googleCanonical": "https://trip-cache.com/blog/best-claude-connectors-for-travel",
       "userCanonical": "https://trip-cache.com/blog/best-claude-connectors-for-travel",
       "robotsTxtState": "ALLOWED",
@@ -741,7 +659,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-26T19:54:09Z",
+      "lastCrawlTime": "2026-12-08T14:21:04Z",
       "googleCanonical": "https://trip-cache.com/blog/best-travel-apps-2025",
       "userCanonical": "https://trip-cache.com/blog/best-travel-apps-2025",
       "robotsTxtState": "ALLOWED",
@@ -881,7 +799,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-26T23:52:50Z",
+      "lastCrawlTime": "2026-12-08T07:41:05Z",
       "googleCanonical": "https://trip-cache.com/blog/connect-chatgpt-claude-to-travel-app",
       "userCanonical": "https://trip-cache.com/blog/connect-chatgpt-claude-to-travel-app",
       "robotsTxtState": "ALLOWED",
@@ -1204,7 +1122,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-06T13:59:02Z",
+      "lastCrawlTime": "2026-12-08T02:16:04Z",
       "googleCanonical": "https://trip-cache.com/blog/save-travel-documents-offline",
       "userCanonical": "https://trip-cache.com/blog/save-travel-documents-offline",
       "robotsTxtState": "ALLOWED",
@@ -1314,7 +1232,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-04T20:19:49Z",
+      "lastCrawlTime": "2026-12-08T12:41:04Z",
       "googleCanonical": "https://trip-cache.com/blog/trip-expense-management-app-2026",
       "userCanonical": "https://trip-cache.com/blog/trip-expense-management-app-2026",
       "robotsTxtState": "ALLOWED",
@@ -1369,7 +1287,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-26T17:07:24Z",
+      "lastCrawlTime": "2026-12-08T05:11:04Z",
       "googleCanonical": "https://trip-cache.com/blog/tripcase-shutdown-what-now",
       "userCanonical": "https://trip-cache.com/blog/tripcase-shutdown-what-now",
       "robotsTxtState": "ALLOWED",
@@ -1443,6 +1361,33 @@
       },
       "firstSeenAt": "2026-10-05T16:40:19.073Z",
       "indexedSince": "2026-10-05T16:40:19.073Z"
+    },
+    {
+      "path": "/blog/what-is-a-travel-itinerary",
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "indexed": true,
+      "lastCrawlTime": "2026-12-08T04:54:14Z",
+      "googleCanonical": "https://trip-cache.com/blog/what-is-a-travel-itinerary",
+      "userCanonical": "https://trip-cache.com/blog/what-is-a-travel-itinerary",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "referringUrls": [
+        "/blog/best-chatgpt-apps-for-travel"
+      ],
+      "richResults": {
+        "verdict": "PASS",
+        "items": [
+          {
+            "type": "Breadcrumbs",
+            "issues": []
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-06T16:47:31.126Z",
+      "indexedSince": "2026-12-08T19:59:10.043Z"
     },
     {
       "path": "/features",
@@ -1610,7 +1555,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-12-03T02:44:55Z",
+      "lastCrawlTime": "2026-12-08T04:50:02Z",
       "googleCanonical": "https://trip-cache.com/support",
       "userCanonical": "https://trip-cache.com/support",
       "robotsTxtState": "ALLOWED",
@@ -1618,6 +1563,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "crawledAs": "MOBILE",
       "referringUrls": [
+        "/blog/what-is-a-travel-itinerary",
         "/ai-agents/hermes",
         "/blog/tripcase-shutdown-what-now",
         "/features/business-travel-expenses",
@@ -1626,6 +1572,60 @@
       "richResults": null,
       "firstSeenAt": "2026-11-04T15:56:10.879Z",
       "indexedSince": "2026-12-03T09:41:27.765Z"
+    },
+    {
+      "path": "/templates/travel-itinerary-google-docs",
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "indexed": true,
+      "lastCrawlTime": "2026-12-08T07:29:24Z",
+      "googleCanonical": "https://trip-cache.com/templates/travel-itinerary-google-docs",
+      "userCanonical": "https://trip-cache.com/templates/travel-itinerary-google-docs",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "referringUrls": [
+        "/blog/what-is-a-travel-itinerary"
+      ],
+      "richResults": {
+        "verdict": "PASS",
+        "items": [
+          {
+            "type": "Breadcrumbs",
+            "issues": []
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-06T16:45:08.896Z",
+      "indexedSince": "2026-12-08T19:56:44.099Z"
+    },
+    {
+      "path": "/templates/travel-itinerary-google-sheets",
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "indexed": true,
+      "lastCrawlTime": "2026-12-08T07:09:37Z",
+      "googleCanonical": "https://trip-cache.com/templates/travel-itinerary-google-sheets",
+      "userCanonical": "https://trip-cache.com/templates/travel-itinerary-google-sheets",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "referringUrls": [
+        "/blog/what-is-a-travel-itinerary"
+      ],
+      "richResults": {
+        "verdict": "PASS",
+        "items": [
+          {
+            "type": "Breadcrumbs",
+            "issues": []
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-06T16:45:02.773Z",
+      "indexedSince": "2026-12-08T19:56:37.741Z"
     },
     {
       "path": "/terms",
@@ -1729,7 +1729,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-12-04T17:24:12Z",
+      "lastCrawlTime": "2026-12-08T11:26:04Z",
       "googleCanonical": "https://trip-cache.com/tools/jet-lag-calculator",
       "userCanonical": "https://trip-cache.com/tools/jet-lag-calculator",
       "robotsTxtState": "ALLOWED",
@@ -1811,7 +1811,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-19T04:08:33Z",
+      "lastCrawlTime": "2026-12-08T08:50:20Z",
       "googleCanonical": "https://trip-cache.com/tools/travel-checklist",
       "userCanonical": "https://trip-cache.com/tools/travel-checklist",
       "robotsTxtState": "ALLOWED",

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-07T21:20:47.162Z",
+  "generatedAt": "2026-12-08T20:03:10.990Z",
   "currency": "AUD",
   "reportingWindow": {
-    "startDate": "2026-09-09",
-    "endDate": "2026-12-08"
+    "startDate": "2026-09-10",
+    "endDate": "2026-12-09"
   },
   "charts": {
     "mrr": {
@@ -1443,6 +1443,10 @@
                 "id": "1.5.0"
               },
               {
+                "display_name": "1.5.1",
+                "id": "1.5.1"
+              },
+              {
                 "display_name": "Unknown",
                 "id": "Unknown"
               }
@@ -1787,7 +1791,7 @@
         "display_name": "MRR",
         "display_type": "default",
         "documentation_link": "dashboard-and-metrics/charts/monthly-recurring-revenue-mrr-chart",
-        "end_date": 1796688000,
+        "end_date": 1796774400,
         "filtering_allowed": true,
         "last_computed_at": null,
         "measures": [
@@ -1806,10 +1810,10 @@
         "segmenting_allowed": true,
         "segments": null,
         "segments_limit": null,
-        "start_date": 1788912000,
+        "start_date": 1788998400,
         "summary": {
           "average": {
-            "MRR": 37.44
+            "MRR": 37.89
           }
         },
         "unsupported_params": null,
@@ -1817,12 +1821,6 @@
           "revenue_type": "revenue"
         },
         "values": [
-          {
-            "cohort": 1788912000,
-            "incomplete": false,
-            "measure": 0,
-            "value": 17.25
-          },
           {
             "cohort": 1788998400,
             "incomplete": false,
@@ -2353,12 +2351,18 @@
           },
           {
             "cohort": 1796601600,
-            "incomplete": true,
+            "incomplete": false,
             "measure": 0,
             "value": 58.29
           },
           {
             "cohort": 1796688000,
+            "incomplete": true,
+            "measure": 0,
+            "value": 58.29
+          },
+          {
+            "cohort": 1796774400,
             "incomplete": true,
             "measure": 0,
             "value": 58.29
@@ -3857,6 +3861,10 @@
                 "id": "1.5.0"
               },
               {
+                "display_name": "1.5.1",
+                "id": "1.5.1"
+              },
+              {
                 "display_name": "Unknown",
                 "id": "Unknown"
               }
@@ -4217,7 +4225,7 @@
         "display_name": "Revenue",
         "display_type": "default",
         "documentation_link": "dashboard-and-metrics/charts/revenue-chart",
-        "end_date": 1796688000,
+        "end_date": 1796774400,
         "filtering_allowed": true,
         "last_computed_at": null,
         "measures": [
@@ -4244,15 +4252,15 @@
         "segmenting_allowed": true,
         "segments": null,
         "segments_limit": null,
-        "start_date": 1788912000,
+        "start_date": 1788998400,
         "summary": {
           "average": {
-            "Revenue": 2.35,
-            "Transactions": 0.11
+            "Revenue": 1.59,
+            "Transactions": 0.1
           },
           "total": {
-            "Revenue": 213.62,
-            "Transactions": 10
+            "Revenue": 144.42,
+            "Transactions": 9
           }
         },
         "unsupported_params": null,
@@ -4260,18 +4268,6 @@
           "revenue_type": "revenue"
         },
         "values": [
-          {
-            "cohort": 1788912000,
-            "incomplete": false,
-            "measure": 0,
-            "value": 69.2
-          },
-          {
-            "cohort": 1788912000,
-            "incomplete": false,
-            "measure": 1,
-            "value": 1
-          },
           {
             "cohort": 1788998400,
             "incomplete": false,
@@ -5330,13 +5326,13 @@
           },
           {
             "cohort": 1796601600,
-            "incomplete": true,
+            "incomplete": false,
             "measure": 0,
             "value": 0
           },
           {
             "cohort": 1796601600,
-            "incomplete": true,
+            "incomplete": false,
             "measure": 1,
             "value": 0
           },
@@ -5348,6 +5344,18 @@
           },
           {
             "cohort": 1796688000,
+            "incomplete": true,
+            "measure": 1,
+            "value": 0
+          },
+          {
+            "cohort": 1796774400,
+            "incomplete": true,
+            "measure": 0,
+            "value": 0
+          },
+          {
+            "cohort": 1796774400,
             "incomplete": true,
             "measure": 1,
             "value": 0
@@ -6794,6 +6802,10 @@
                 "id": "1.5.0"
               },
               {
+                "display_name": "1.5.1",
+                "id": "1.5.1"
+              },
+              {
                 "display_name": "Unknown",
                 "id": "Unknown"
               }
@@ -7117,7 +7129,7 @@
         "display_name": "Active Subscriptions",
         "display_type": "default",
         "documentation_link": "dashboard-and-metrics/charts/active-subscriptions-chart",
-        "end_date": 1796688000,
+        "end_date": 1796774400,
         "filtering_allowed": true,
         "last_computed_at": null,
         "measures": [
@@ -7136,21 +7148,15 @@
         "segmenting_allowed": true,
         "segments": null,
         "segments_limit": null,
-        "start_date": 1788912000,
+        "start_date": 1788998400,
         "summary": {
           "average": {
-            "Actives": 4.49
+            "Actives": 4.55
           }
         },
         "unsupported_params": null,
         "user_selectors": {},
         "values": [
-          {
-            "cohort": 1788912000,
-            "incomplete": false,
-            "measure": 0,
-            "value": 2
-          },
           {
             "cohort": 1788998400,
             "incomplete": false,
@@ -7681,12 +7687,18 @@
           },
           {
             "cohort": 1796601600,
-            "incomplete": true,
+            "incomplete": false,
             "measure": 0,
             "value": 7
           },
           {
             "cohort": 1796688000,
+            "incomplete": true,
+            "measure": 0,
+            "value": 7
+          },
+          {
+            "cohort": 1796774400,
             "incomplete": true,
             "measure": 0,
             "value": 7
@@ -9101,6 +9113,10 @@
                 "id": "1.5.0"
               },
               {
+                "display_name": "1.5.1",
+                "id": "1.5.1"
+              },
+              {
                 "display_name": "Unknown",
                 "id": "Unknown"
               }
@@ -9418,7 +9434,7 @@
         "display_name": "Active Trials",
         "display_type": "default",
         "documentation_link": "dashboard-and-metrics/charts/active-trials-chart",
-        "end_date": 1796688000,
+        "end_date": 1796774400,
         "filtering_allowed": true,
         "last_computed_at": null,
         "measures": [
@@ -9437,21 +9453,15 @@
         "segmenting_allowed": true,
         "segments": null,
         "segments_limit": null,
-        "start_date": 1788912000,
+        "start_date": 1788998400,
         "summary": {
           "average": {
-            "Active Trials": 0.24
+            "Active Trials": 0.25
           }
         },
         "unsupported_params": null,
         "user_selectors": {},
         "values": [
-          {
-            "cohort": 1788912000,
-            "incomplete": false,
-            "measure": 0,
-            "value": 0
-          },
           {
             "cohort": 1788998400,
             "incomplete": false,
@@ -9982,12 +9992,18 @@
           },
           {
             "cohort": 1796601600,
-            "incomplete": true,
+            "incomplete": false,
             "measure": 0,
             "value": 1
           },
           {
             "cohort": 1796688000,
+            "incomplete": true,
+            "measure": 0,
+            "value": 1
+          },
+          {
+            "cohort": 1796774400,
             "incomplete": true,
             "measure": 0,
             "value": 1
@@ -11464,6 +11480,10 @@
               {
                 "display_name": "1.5.0",
                 "id": "1.5.0"
+              },
+              {
+                "display_name": "1.5.1",
+                "id": "1.5.1"
               },
               {
                 "display_name": "Unknown",

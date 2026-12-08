@@ -1,6 +1,6 @@
 {
   "source": "GA4 Data API",
-  "generatedAt": "2026-12-07T21:21:03.245Z",
+  "generatedAt": "2026-12-08T20:03:25.422Z",
   "propertyId": "514130776",
   "reportingWindow": "28daysAgo through 3daysAgo",
   "events": [
@@ -10,8 +10,8 @@
         "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 1154,
-        "activeUsers": 40
+        "eventCount": 992,
+        "activeUsers": 41
       }
     },
     {
@@ -20,8 +20,8 @@
         "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 885,
-        "activeUsers": 36
+        "eventCount": 722,
+        "activeUsers": 37
       }
     },
     {
@@ -30,7 +30,7 @@
         "platform": "Android"
       },
       "metrics": {
-        "eventCount": 393,
+        "eventCount": 403,
         "activeUsers": 30
       }
     },
@@ -40,8 +40,8 @@
         "platform": "Android"
       },
       "metrics": {
-        "eventCount": 359,
-        "activeUsers": 28
+        "eventCount": 276,
+        "activeUsers": 27
       }
     },
     {
@@ -50,7 +50,7 @@
         "platform": "Android"
       },
       "metrics": {
-        "eventCount": 150,
+        "eventCount": 153,
         "activeUsers": 36
       }
     },
@@ -60,8 +60,8 @@
         "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 84,
-        "activeUsers": 38
+        "eventCount": 79,
+        "activeUsers": 39
       }
     },
     {
@@ -80,8 +80,8 @@
         "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 29,
-        "activeUsers": 29
+        "eventCount": 30,
+        "activeUsers": 30
       }
     },
     {
@@ -90,8 +90,8 @@
         "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 25,
-        "activeUsers": 16
+        "eventCount": 23,
+        "activeUsers": 15
       }
     },
     {
@@ -106,11 +106,21 @@
     },
     {
       "dimensions": {
+        "eventName": "app_remove",
+        "platform": "Android"
+      },
+      "metrics": {
+        "eventCount": 17,
+        "activeUsers": 11
+      }
+    },
+    {
+      "dimensions": {
         "eventName": "notification_receive",
         "platform": "Android"
       },
       "metrics": {
-        "eventCount": 18,
+        "eventCount": 17,
         "activeUsers": 4
       }
     },
@@ -120,8 +130,8 @@
         "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 18,
-        "activeUsers": 12
+        "eventCount": 17,
+        "activeUsers": 11
       }
     },
     {
@@ -130,17 +140,7 @@
         "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 18,
-        "activeUsers": 12
-      }
-    },
-    {
-      "dimensions": {
-        "eventName": "app_remove",
-        "platform": "Android"
-      },
-      "metrics": {
-        "eventCount": 17,
+        "eventCount": 13,
         "activeUsers": 11
       }
     },
@@ -156,26 +156,6 @@
     },
     {
       "dimensions": {
-        "eventName": "pro_prompt_tap",
-        "platform": "iOS"
-      },
-      "metrics": {
-        "eventCount": 7,
-        "activeUsers": 6
-      }
-    },
-    {
-      "dimensions": {
-        "eventName": "notification_foreground",
-        "platform": "Android"
-      },
-      "metrics": {
-        "eventCount": 6,
-        "activeUsers": 3
-      }
-    },
-    {
-      "dimensions": {
         "eventName": "os_update",
         "platform": "iOS"
       },
@@ -186,7 +166,27 @@
     },
     {
       "dimensions": {
-        "eventName": "pro_prompt_dismiss",
+        "eventName": "notification_foreground",
+        "platform": "Android"
+      },
+      "metrics": {
+        "eventCount": 5,
+        "activeUsers": 3
+      }
+    },
+    {
+      "dimensions": {
+        "eventName": "os_update",
+        "platform": "Android"
+      },
+      "metrics": {
+        "eventCount": 5,
+        "activeUsers": 2
+      }
+    },
+    {
+      "dimensions": {
+        "eventName": "pro_prompt_tap",
         "platform": "iOS"
       },
       "metrics": {
@@ -206,12 +206,22 @@
     },
     {
       "dimensions": {
-        "eventName": "os_update",
-        "platform": "Android"
+        "eventName": "pro_prompt_dismiss",
+        "platform": "iOS"
       },
       "metrics": {
         "eventCount": 4,
-        "activeUsers": 2
+        "activeUsers": 4
+      }
+    },
+    {
+      "dimensions": {
+        "eventName": "notification_open",
+        "platform": "Android"
+      },
+      "metrics": {
+        "eventCount": 3,
+        "activeUsers": 1
       }
     },
     {
@@ -246,27 +256,17 @@
     },
     {
       "dimensions": {
-        "eventName": "notification_open",
-        "platform": "Android"
+        "eventName": "app_store_subscription_renew",
+        "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 2,
+        "eventCount": 1,
         "activeUsers": 1
       }
     },
     {
       "dimensions": {
         "eventName": "paywall_purchase",
-        "platform": "iOS"
-      },
-      "metrics": {
-        "eventCount": 2,
-        "activeUsers": 2
-      }
-    },
-    {
-      "dimensions": {
-        "eventName": "app_store_subscription_renew",
         "platform": "iOS"
       },
       "metrics": {
@@ -291,7 +291,7 @@
       },
       "metrics": {
         "eventCount": 0,
-        "activeUsers": 2
+        "activeUsers": 4
       }
     }
   ],
@@ -303,8 +303,8 @@
         "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 245,
-        "activeUsers": 26
+        "eventCount": 195,
+        "activeUsers": 25
       }
     },
     {
@@ -314,8 +314,8 @@
         "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 184,
-        "activeUsers": 14
+        "eventCount": 156,
+        "activeUsers": 13
       }
     },
     {
@@ -325,8 +325,8 @@
         "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 101,
-        "activeUsers": 7
+        "eventCount": 86,
+        "activeUsers": 6
       }
     },
     {
@@ -336,7 +336,7 @@
         "platform": "Android"
       },
       "metrics": {
-        "eventCount": 98,
+        "eventCount": 78,
         "activeUsers": 12
       }
     },
@@ -347,19 +347,8 @@
         "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 90,
-        "activeUsers": 10
-      }
-    },
-    {
-      "dimensions": {
-        "unifiedScreenName": "TripDetail",
-        "unifiedScreenClass": "TripDetail",
-        "platform": "Android"
-      },
-      "metrics": {
-        "eventCount": 86,
-        "activeUsers": 7
+        "eventCount": 63,
+        "activeUsers": 8
       }
     },
     {
@@ -369,8 +358,19 @@
         "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 71,
-        "activeUsers": 14
+        "eventCount": 61,
+        "activeUsers": 13
+      }
+    },
+    {
+      "dimensions": {
+        "unifiedScreenName": "TripDetail",
+        "unifiedScreenClass": "TripDetail",
+        "platform": "Android"
+      },
+      "metrics": {
+        "eventCount": 60,
+        "activeUsers": 7
       }
     },
     {
@@ -380,8 +380,8 @@
         "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 64,
-        "activeUsers": 14
+        "eventCount": 49,
+        "activeUsers": 13
       }
     },
     {
@@ -391,8 +391,19 @@
         "platform": "Android"
       },
       "metrics": {
-        "eventCount": 50,
+        "eventCount": 36,
         "activeUsers": 2
+      }
+    },
+    {
+      "dimensions": {
+        "unifiedScreenName": "Onboarding",
+        "unifiedScreenClass": "Onboarding",
+        "platform": "iOS"
+      },
+      "metrics": {
+        "eventCount": 33,
+        "activeUsers": 31
       }
     },
     {
@@ -402,30 +413,8 @@
         "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 35,
-        "activeUsers": 4
-      }
-    },
-    {
-      "dimensions": {
-        "unifiedScreenName": "Drafts",
-        "unifiedScreenClass": "Drafts",
-        "platform": "Android"
-      },
-      "metrics": {
-        "eventCount": 34,
-        "activeUsers": 7
-      }
-    },
-    {
-      "dimensions": {
-        "unifiedScreenName": "Onboarding",
-        "unifiedScreenClass": "Onboarding",
-        "platform": "iOS"
-      },
-      "metrics": {
-        "eventCount": 32,
-        "activeUsers": 30
+        "eventCount": 24,
+        "activeUsers": 3
       }
     },
     {
@@ -435,8 +424,19 @@
         "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 25,
-        "activeUsers": 16
+        "eventCount": 23,
+        "activeUsers": 15
+      }
+    },
+    {
+      "dimensions": {
+        "unifiedScreenName": "Drafts",
+        "unifiedScreenClass": "Drafts",
+        "platform": "Android"
+      },
+      "metrics": {
+        "eventCount": 22,
+        "activeUsers": 7
       }
     },
     {
@@ -446,8 +446,8 @@
         "platform": "Android"
       },
       "metrics": {
-        "eventCount": 23,
-        "activeUsers": 22
+        "eventCount": 22,
+        "activeUsers": 21
       }
     },
     {
@@ -457,7 +457,7 @@
         "platform": "Android"
       },
       "metrics": {
-        "eventCount": 19,
+        "eventCount": 17,
         "activeUsers": 8
       }
     },
@@ -468,30 +468,8 @@
         "platform": "Android"
       },
       "metrics": {
-        "eventCount": 17,
+        "eventCount": 16,
         "activeUsers": 5
-      }
-    },
-    {
-      "dimensions": {
-        "unifiedScreenName": "DraftReview",
-        "unifiedScreenClass": "DraftReview",
-        "platform": "Android"
-      },
-      "metrics": {
-        "eventCount": 11,
-        "activeUsers": 1
-      }
-    },
-    {
-      "dimensions": {
-        "unifiedScreenName": "Profile",
-        "unifiedScreenClass": "Profile",
-        "platform": "iOS"
-      },
-      "metrics": {
-        "eventCount": 11,
-        "activeUsers": 6
       }
     },
     {
@@ -512,41 +490,41 @@
         "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 8,
-        "activeUsers": 7
-      }
-    },
-    {
-      "dimensions": {
-        "unifiedScreenName": "TripExpenses",
-        "unifiedScreenClass": "TripExpenses",
-        "platform": "Android"
-      },
-      "metrics": {
-        "eventCount": 6,
-        "activeUsers": 3
-      }
-    },
-    {
-      "dimensions": {
-        "unifiedScreenName": "TripExpenses",
-        "unifiedScreenClass": "TripExpenses",
-        "platform": "iOS"
-      },
-      "metrics": {
-        "eventCount": 6,
-        "activeUsers": 5
+        "eventCount": 9,
+        "activeUsers": 8
       }
     },
     {
       "dimensions": {
         "unifiedScreenName": "Profile",
         "unifiedScreenClass": "Profile",
+        "platform": "iOS"
+      },
+      "metrics": {
+        "eventCount": 6,
+        "activeUsers": 4
+      }
+    },
+    {
+      "dimensions": {
+        "unifiedScreenName": "TripExpenses",
+        "unifiedScreenClass": "TripExpenses",
+        "platform": "Android"
+      },
+      "metrics": {
+        "eventCount": 6,
+        "activeUsers": 3
+      }
+    },
+    {
+      "dimensions": {
+        "unifiedScreenName": "DraftReview",
+        "unifiedScreenClass": "DraftReview",
         "platform": "Android"
       },
       "metrics": {
         "eventCount": 5,
-        "activeUsers": 3
+        "activeUsers": 1
       }
     },
     {
@@ -558,6 +536,28 @@
       "metrics": {
         "eventCount": 5,
         "activeUsers": 4
+      }
+    },
+    {
+      "dimensions": {
+        "unifiedScreenName": "TripExpenses",
+        "unifiedScreenClass": "TripExpenses",
+        "platform": "iOS"
+      },
+      "metrics": {
+        "eventCount": 5,
+        "activeUsers": 4
+      }
+    },
+    {
+      "dimensions": {
+        "unifiedScreenName": "Profile",
+        "unifiedScreenClass": "Profile",
+        "platform": "Android"
+      },
+      "metrics": {
+        "eventCount": 4,
+        "activeUsers": 2
       }
     },
     {
@@ -595,17 +595,6 @@
     },
     {
       "dimensions": {
-        "unifiedScreenName": "AuthCallback",
-        "unifiedScreenClass": "AuthCallback",
-        "platform": "iOS"
-      },
-      "metrics": {
-        "eventCount": 1,
-        "activeUsers": 1
-      }
-    },
-    {
-      "dimensions": {
         "unifiedScreenName": "ForgotPassword",
         "unifiedScreenClass": "ForgotPassword",
         "platform": "iOS"
@@ -634,8 +623,8 @@
         "platform": "iOS"
       },
       "metrics": {
-        "newUsers": 27,
-        "activeUsers": 37
+        "newUsers": 26,
+        "activeUsers": 36
       }
     },
     {
@@ -664,8 +653,8 @@
         "platform": "iOS"
       },
       "metrics": {
-        "newUsers": 2,
-        "activeUsers": 3
+        "newUsers": 4,
+        "activeUsers": 5
       }
     },
     {
