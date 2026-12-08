@@ -117,7 +117,7 @@ export function Plans() {
                       exit={{ opacity: 0, scale: 0.8 }}
                       transition={{ duration: 0.3, ease: EASE }}
                     >
-                      14 days free · save 30%
+                      3 days free · save 30%
                     </motion.span>
                   ) : null}
                 </AnimatePresence>
@@ -141,7 +141,7 @@ export function Plans() {
               </div>
               <p className="relative mt-2 text-[14px] text-[#e4dcff]">
                 {yearly
-                  ? "14-day free trial, then $49.99 on Google Play or $50.00 on the App Store: about $4.17 a month, 30% less than monthly."
+                  ? "3-day free trial, then $49.99 on Google Play or $50.00 on the App Store: about $4.17 a month, 30% less than monthly."
                   : "$71.88 over 12 months. Cancel anytime in your App Store or Google Play subscriptions."}
               </p>
               <ul className="relative mt-8 grid gap-3.5 sm:grid-cols-2">
