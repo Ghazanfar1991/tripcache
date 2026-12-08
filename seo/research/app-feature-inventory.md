@@ -126,3 +126,7 @@ Source: `trip-cache-app` at `a136e4a` (2 Nov 2026). The app paywall copy (`compo
 - **Basic (free), new:** unlimited trips and bookings; a **live calendar feed** that calendar apps subscribe to (see the 2026-11-01 section for scope and release status); Siri, Shortcuts and Spotlight on iOS.
 - **Free trial:** the owner confirmed on 2026-11-04 that Pro Yearly carries a 14-day free trial. The app shows a trial only when the store product has one (`lib/paywallPlans.ts`, `usePaywallStore.ts` eligibility check), so word it as "14-day free trial on Pro Yearly" and note that Apple and Google set eligibility. Pro Monthly has no trial. This replaces "guaranteed free trial" in section 6 for the yearly plan only.
 - Still true: email import has a monthly allowance; flight data coverage varies; no named-provider guarantees.
+
+## 2026-12-08: Pro Yearly trial shortened to 3 days
+
+- **Free trial:** the owner is changing the Pro Yearly free trial from 14 days to 3 days in App Store Connect and Play Console (2026-12-08). Word it as "3-day free trial on Pro Yearly". Eligibility rules are unchanged (Apple and Google decide), and Pro Monthly still has no trial. This replaces the 14-day wording in the 2026-11-04 section above.

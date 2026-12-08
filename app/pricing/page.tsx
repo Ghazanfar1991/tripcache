@@ -86,13 +86,13 @@ const plans: Plan[] = [
     name: "Pro Yearly",
     price: "$49.99",
     cadence: "/year",
-    description: "Every Pro feature at the lowest price. Try it free for 14 days before you pay anything.",
-    label: "14-day free trial",
+    description: "Every Pro feature at the lowest price. Try it free for 3 days before you pay anything.",
+    label: "3-day free trial",
     badge: "Save 30%",
     tone: "violet",
     features: proFeatures,
-    meta: "14 days free, then $49.99 a year on Google Play or $50.00 on the App Store: about $4.17 a month. Cancel before the trial ends and you won't be charged.",
-    cta: "Start 14-day free trial",
+    meta: "3 days free, then $49.99 a year on Google Play or $50.00 on the App Store: about $4.17 a month. Cancel before the trial ends and you won't be charged.",
+    cta: "Start 3-day free trial",
   },
   {
     name: "Lifetime",
@@ -140,12 +140,12 @@ const reasons = [
 ]
 
 const PRICE_SUMMARY =
-  "TripCache Basic is free. TripCache Pro costs $5.99 a month, or $49.99 a year on Google Play and $50.00 on the App Store, and the yearly plan starts with a 14-day free trial. TripCache Lifetime is a one-time $99.99 purchase with no subscription (US prices, December 2026)."
+  "TripCache Basic is free. TripCache Pro costs $5.99 a month, or $49.99 a year on Google Play and $50.00 on the App Store, and the yearly plan starts with a 3-day free trial. TripCache Lifetime is a one-time $99.99 purchase with no subscription (US prices, December 2026)."
 
 /** Basic vs Pro. `true` renders a check ("Included"), `false` a dash ("Not included"); strings show as written. */
 const comparisonRows: PlanRow[] = [
   { label: "Price", basic: "Free", lifetime: "$99.99 once", pro: "$5.99 a month, or $49.99 a year (Google Play) / $50.00 a year (App Store)" },
-  { label: "Free trial", basic: "Not needed", lifetime: "No", pro: "14 days on Pro Yearly" },
+  { label: "Free trial", basic: "Not needed", lifetime: "No", pro: "3 days on Pro Yearly" },
   { label: "Active trips (upcoming and in progress; past trips don't count)", basic: "Up to 3", lifetime: "Unlimited", pro: "Unlimited" },
   { label: "Trips with flights, stays, rental cars, trains, buses, parking, events, restaurants, tours and meetings", basic: true, lifetime: true, pro: true },
   { label: "Cancellation-deadline reminders (7 days, 2 days, 1 day or on the day)", basic: true, lifetime: true, pro: true },
@@ -177,7 +177,7 @@ const pricingFaqs = [
   {
     question: "What does TripCache Pro add?",
     answer:
-      "Pro connects TripCache to AI assistants such as Claude and ChatGPT, turns forwarded booking emails, PDFs, tickets and screenshots into trips (with a monthly allowance), fills in flights from the flight number, and adds live flight tracking and alerts on supported flights with Live Activity, Dynamic Island, notifications and widgets. It costs $5.99 a month, or $49.99 a year on Google Play and $50.00 on the App Store, and the yearly plan starts with a 14-day free trial (US prices, November 2026).",
+      "Pro connects TripCache to AI assistants such as Claude and ChatGPT, turns forwarded booking emails, PDFs, tickets and screenshots into trips (with a monthly allowance), fills in flights from the flight number, and adds live flight tracking and alerts on supported flights with Live Activity, Dynamic Island, notifications and widgets. It costs $5.99 a month, or $49.99 a year on Google Play and $50.00 on the App Store, and the yearly plan starts with a 3-day free trial (US prices, November 2026).",
   },
   {
     question: "What is TripCache Lifetime?",
@@ -187,7 +187,7 @@ const pricingFaqs = [
   {
     question: "Lifetime or Pro: which should I choose?",
     answer:
-      "Choose Lifetime if you take a few trips a year and would rather pay once. Choose Pro if you travel often and want 30 imports and 12 live-tracked flight legs a month and flight-number autofill. Pro Yearly starts with a 14-day free trial, so you can try the full set first.",
+      "Choose Lifetime if you take a few trips a year and would rather pay once. Choose Pro if you travel often and want 30 imports and 12 live-tracked flight legs a month and flight-number autofill. Pro Yearly starts with a 3-day free trial, so you can try the full set first.",
   },
   {
     question: "I already pay for Pro. What happens if I buy Lifetime?",
@@ -207,7 +207,7 @@ const pricingFaqs = [
   {
     question: "Is there a free trial of TripCache Pro?",
     answer:
-      "Yes. Pro Yearly starts with a 14-day free trial, so you can use every Pro feature before you pay. If you cancel in your App Store or Google Play subscriptions before the trial ends, you aren't charged; otherwise the yearly price is billed when it ends. Trial eligibility follows Apple and Google rules, usually once per account. Pro Monthly has no trial.",
+      "Yes. Pro Yearly starts with a 3-day free trial, so you can use every Pro feature before you pay. If you cancel in your App Store or Google Play subscriptions before the trial ends, you aren't charged; otherwise the yearly price is billed when it ends. Trial eligibility follows Apple and Google rules, usually once per account. Pro Monthly has no trial.",
   },
   {
     question: "Can I use TripCache with ChatGPT or Claude?",
@@ -282,13 +282,13 @@ export default function PricingPage() {
           lede={
             <p>
               Basic is free for up to 3 active trips. Pro adds booking import, live flight alerts and AI assistant
-              access for $5.99 a month or $49.99 a year, with a 14-day free trial. Lifetime gives you the same kind of
+              access for $5.99 a month or $49.99 a year, with a 3-day free trial. Lifetime gives you the same kind of
               features with monthly allowances for one payment of $99.99, no subscription.
             </p>
           }
         >
           <ul className="flex flex-wrap justify-center gap-2.5">
-            {["Basic is free forever", "14-day free trial on Pro Yearly", "Lifetime: pay once, no subscription"].map((item) => (
+            {["Basic is free forever", "3-day free trial on Pro Yearly", "Lifetime: pay once, no subscription"].map((item) => (
               <li
                 key={item}
                 className="inline-flex items-center gap-2 rounded-full border border-tc-line bg-white/80 py-1.5 pl-2 pr-3.5 text-[13.5px] font-medium text-tc-ink-2"
@@ -399,7 +399,7 @@ export default function PricingPage() {
             <div className="mx-auto mt-9 max-w-[70ch] space-y-2 text-center text-[13.5px] leading-6 text-tc-mute">
               <p className="tabular-nums">
                 Yearly savings: 12 months at $5.99 is $71.88. Pro Yearly is $49.99 on Google Play and $50.00 on the App
-                Store, about 30% less, after a 14-day free trial. Trial eligibility follows App Store and Google Play
+                Store, about 30% less, after a 3-day free trial. Trial eligibility follows App Store and Google Play
                 rules. Lifetime is a single $99.99 payment for the life of the TripCache service, with monthly allowances that
                 reset on the 1st (UTC); your store shows the price in your currency. US store prices as of December 2026.
               </p>
@@ -469,7 +469,7 @@ export default function PricingPage() {
                   TripCache pricing questions
                 </h2>
                 <p className="mt-5 max-w-[46ch] text-pretty text-[17px] leading-8 text-tc-ink-2">
-                  Not sure which plan fits? Start the 14-day trial on Pro Yearly, pay once for Lifetime, or ask us about
+                  Not sure which plan fits? Start the 3-day trial on Pro Yearly, pay once for Lifetime, or ask us about
                   email import, live flight alerts, or connecting your AI assistant.
                 </p>
                 <div className="mt-8 flex flex-col gap-3 min-[480px]:flex-row">

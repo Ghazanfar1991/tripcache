@@ -85,7 +85,7 @@ const mobileApplicationSchema = {
   url: SITE_URL,
   image: `${SITE_URL}/app-icon-violet-indigo.webp`,
   description:
-    "TripCache is a post-booking travel organizer for iPhone and Android. The free Basic plan includes cancellation-deadline and check-in reminders, boarding-pass scanning, a document vault, expenses and CSV or PDF export. TripCache Pro adds AI assistant access for Claude and ChatGPT, booking-email and screenshot import, flight-number autofill and live flight-status alerts on supported flights; Pro Yearly starts with a 14-day free trial. TripCache Lifetime is a one-time purchase with unlimited trips, AI assistant access, and a monthly allowance of booking imports and live-tracked flights.",
+    "TripCache is a post-booking travel organizer for iPhone and Android. The free Basic plan includes cancellation-deadline and check-in reminders, boarding-pass scanning, a document vault, expenses and CSV or PDF export. TripCache Pro adds AI assistant access for Claude and ChatGPT, booking-email and screenshot import, flight-number autofill and live flight-status alerts on supported flights; Pro Yearly starts with a 3-day free trial. TripCache Lifetime is a one-time purchase with unlimited trips, AI assistant access, and a monthly allowance of booking imports and live-tracked flights.",
   downloadUrl: [IOS_STORE_URL, ANDROID_STORE_URL],
   inLanguage: "en",
   featureList: [
@@ -140,17 +140,17 @@ const mobileApplicationSchema = {
     {
       "@type": "Offer",
       name: "TripCache Pro Yearly (Google Play)",
-      description: `Yearly subscription bought through Google Play, starting with a 14-day free trial for eligible new subscribers. ${proFeatureSummary}`,
+      description: `Yearly subscription bought through Google Play, starting with a 3-day free trial for eligible new subscribers. ${proFeatureSummary}`,
       price: "49.99",
       priceCurrency: "USD",
       eligibleRegion: US_REGION,
       priceSpecification: [
         {
           "@type": "UnitPriceSpecification",
-          name: "14-day free trial",
+          name: "3-day free trial",
           price: "0",
           priceCurrency: "USD",
-          billingDuration: "P14D",
+          billingDuration: "P3D",
         },
         {
           "@type": "UnitPriceSpecification",
@@ -164,17 +164,17 @@ const mobileApplicationSchema = {
     {
       "@type": "Offer",
       name: "TripCache Pro Yearly (App Store)",
-      description: `Yearly subscription bought through the App Store, starting with a 14-day free trial for eligible new subscribers. ${proFeatureSummary}`,
+      description: `Yearly subscription bought through the App Store, starting with a 3-day free trial for eligible new subscribers. ${proFeatureSummary}`,
       price: "50.00",
       priceCurrency: "USD",
       eligibleRegion: US_REGION,
       priceSpecification: [
         {
           "@type": "UnitPriceSpecification",
-          name: "14-day free trial",
+          name: "3-day free trial",
           price: "0",
           priceCurrency: "USD",
-          billingDuration: "P14D",
+          billingDuration: "P3D",
         },
         {
           "@type": "UnitPriceSpecification",
