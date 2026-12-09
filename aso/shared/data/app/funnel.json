@@ -1,6 +1,6 @@
 {
   "source": "GA4 Data API",
-  "generatedAt": "2026-12-08T20:03:25.422Z",
+  "generatedAt": "2026-12-09T23:05:55.439Z",
   "reportingWindow": "28daysAgo through 3daysAgo",
   "steps": [
     {
@@ -15,7 +15,7 @@
         {
           "dimensions": {
             "eventName": "first_open",
-            "platform": "Android"
+            "platform": "iOS"
           },
           "metrics": {
             "eventCount": 31,
@@ -25,7 +25,7 @@
         {
           "dimensions": {
             "eventName": "first_open",
-            "platform": "iOS"
+            "platform": "Android"
           },
           "metrics": {
             "eventCount": 30,
@@ -74,8 +74,8 @@
         "draft_approved"
       ],
       "measured": true,
-      "eventCount": 13,
-      "activeUsers": 11,
+      "eventCount": 12,
+      "activeUsers": 10,
       "byPlatform": [
         {
           "dimensions": {
@@ -83,8 +83,8 @@
             "platform": "iOS"
           },
           "metrics": {
-            "eventCount": 13,
-            "activeUsers": 11
+            "eventCount": 12,
+            "activeUsers": 10
           }
         }
       ]

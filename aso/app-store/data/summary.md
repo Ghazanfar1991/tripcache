@@ -1,40 +1,40 @@
-# App Store summary — 2026-12-09
+# App Store summary — 2026-12-10
 
-Generated 2026-12-08T20:03:26.126Z by `npm run aso:feed`.
+Generated 2026-12-09T23:05:56.183Z by `npm run aso:feed`.
 
 ## Downloads, last 28 reported days (App Store Connect)
 
-- First-time downloads: 34 · redownloads 2 · updates 9
-- Latest report: 2026-12-07
+- First-time downloads: 34 · redownloads 2 · updates 7
+- Latest report: 2026-12-08
 
 ## Quality (store ranking factor)
 
 - Crash-free users: 100.00% (dashboard baseline 2026-07-19–2026-08-17)
-- Automated 30 days: 3 fatal/ANR events on 2 installs across 1 issues
+- Automated 30 days: 2 fatal/ANR events on 2 installs across 1 issues
 
 ## In-app funnel (GA4)
 
-- installProxy: 30 users
+- installProxy: 31 users
 - signUp: not instrumented
 - onboardingComplete: 19 users
-- activation: 11 users
+- activation: 10 users
 - paywallView: 15 users
 - trialStart: not instrumented
 - purchase: not instrumented
 
 ## Where new users come from (GA4 first-user source)
 
-- (direct) / (none): 26 new users
+- (direct) / (none): 27 new users
 - Apple / search: 4 new users
 
 ## Revenue (RevenueCat, AUD, both platforms combined)
 
-- MRR A$58.2867480564 · active subscriptions 7 · active trials 1 · new customers (28d) 56
+- MRR A$50.0533894364 · active subscriptions 6 · active trials 1 · new customers (28d) 57
 
 ## Data sources
 
-- app-store-connect: **SUCCESS** (fresh) — 34 official App Store first-time downloads in the latest 28 reported days; latest report 2026-12-07.
-- google-play: **SUCCESS** (fresh) — 24 official Play user installs in the latest 28 reported days.
+- app-store-connect: **SUCCESS** (fresh) — 34 official App Store first-time downloads in the latest 28 reported days; latest report 2026-12-08.
+- google-play: **SUCCESS** (fresh) — 22 official Play user installs in the latest 28 reported days.
 - revenuecat: **SUCCESS** (fresh) — Automated through RevenueCat API v2 with charts/metrics read-only access.
 - firebase-crashlytics: **SUCCESS** (fresh) — Automated raw fatal/ANR event collection from the Firebase Crashlytics BigQuery export; official dashboard baseline retained for crash-free percentages.
 - ga4-app: **SUCCESS** (fresh) — GA4 in-app events, screens, acquisition and funnel.

@@ -1,11 +1,12 @@
 {
   "source": "Search Console URL Inspection API",
-  "generatedAt": "2026-12-08T20:02:26.971Z",
+  "generatedAt": "2026-12-09T23:04:54.187Z",
   "sitemapUrls": 68,
-  "indexed": 68,
+  "indexed": 67,
   "notIndexed": 0,
   "byCoverageState": {
-    "Submitted and indexed": 68
+    "Submitted and indexed": 67,
+    "INSPECTION_ERROR: 500": 1
   },
   "issues": [
     {
@@ -42,6 +43,12 @@
     }
   ],
   "pages": [
+    {
+      "path": "/alternatives/tripcase",
+      "verdict": null,
+      "coverageState": "INSPECTION_ERROR: 500",
+      "indexed": null
+    },
     {
       "path": "/",
       "verdict": "PASS",
@@ -197,7 +204,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-27T00:49:55Z",
+      "lastCrawlTime": "2026-12-04T21:32:46Z",
       "googleCanonical": "https://trip-cache.com/ai-agents/gemini",
       "userCanonical": "https://trip-cache.com/ai-agents/gemini",
       "robotsTxtState": "ALLOWED",
@@ -281,7 +288,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-27T05:01:37Z",
+      "lastCrawlTime": "2026-12-04T22:47:46Z",
       "googleCanonical": "https://trip-cache.com/ai-agents/mcp",
       "userCanonical": "https://trip-cache.com/ai-agents/mcp",
       "robotsTxtState": "ALLOWED",
@@ -424,34 +431,6 @@
       },
       "firstSeenAt": "2026-11-02T17:38:16.031Z",
       "indexedSince": "2026-11-03T15:41:47.624Z"
-    },
-    {
-      "path": "/alternatives/tripcase",
-      "verdict": "PASS",
-      "coverageState": "Submitted and indexed",
-      "indexed": true,
-      "lastCrawlTime": "2026-12-05T00:02:46Z",
-      "googleCanonical": "https://trip-cache.com/alternatives/tripcase",
-      "userCanonical": "https://trip-cache.com/alternatives/tripcase",
-      "robotsTxtState": "ALLOWED",
-      "pageFetchState": "SUCCESSFUL",
-      "indexingState": "INDEXING_ALLOWED",
-      "crawledAs": "MOBILE",
-      "referringUrls": [
-        "/ai-agents/claude",
-        "/about"
-      ],
-      "richResults": {
-        "verdict": "PASS",
-        "items": [
-          {
-            "type": "Breadcrumbs",
-            "issues": []
-          }
-        ]
-      },
-      "firstSeenAt": "2026-10-04T17:05:05.490Z",
-      "indexedSince": "2026-10-04T17:05:05.490Z"
     },
     {
       "path": "/alternatives/tripit",
@@ -1533,7 +1512,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-26T20:19:09Z",
+      "lastCrawlTime": "2026-12-04T16:08:48Z",
       "googleCanonical": "https://trip-cache.com/privacy",
       "userCanonical": "https://trip-cache.com/privacy",
       "robotsTxtState": "ALLOWED",

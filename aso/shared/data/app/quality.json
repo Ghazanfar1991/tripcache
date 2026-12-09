@@ -1,6 +1,6 @@
 {
   "source": "Firebase Crashlytics dashboard and BigQuery export",
-  "generatedAt": "2026-12-08T20:03:22.166Z",
+  "generatedAt": "2026-12-09T23:05:50.920Z",
   "officialDashboardBaseline": {
     "period": {
       "startDate": "2026-07-19",
@@ -50,14 +50,20 @@
     {
       "platform": "ANDROID",
       "table": "app_tripcache_ANDROID",
-      "fatalOrAnrEvents": 3,
-      "impactedInstallations": 2,
-      "fatalOrAnrIssues": 1,
+      "fatalOrAnrEvents": 5,
+      "impactedInstallations": 4,
+      "fatalOrAnrIssues": 2,
       "topIssues": [
         {
           "issueId": "951757a123c3bbe9542453cf8634abd8",
           "errorType": "FATAL",
           "events": 3,
+          "impactedInstallations": 2
+        },
+        {
+          "issueId": "d7fb6a1d806283c6032d1d0ad5aaa51b",
+          "errorType": "FATAL",
+          "events": 2,
           "impactedInstallations": 2
         }
       ]
@@ -65,14 +71,14 @@
     {
       "platform": "IOS",
       "table": "app_tripcache_IOS",
-      "fatalOrAnrEvents": 3,
+      "fatalOrAnrEvents": 2,
       "impactedInstallations": 2,
       "fatalOrAnrIssues": 1,
       "topIssues": [
         {
           "issueId": "32baba923ea5a5a7e9c57a37cb1b2b2a",
           "errorType": "FATAL",
-          "events": 3,
+          "events": 2,
           "impactedInstallations": 2
         }
       ]
