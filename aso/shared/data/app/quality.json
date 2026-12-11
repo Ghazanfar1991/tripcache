@@ -1,6 +1,6 @@
 {
   "source": "Firebase Crashlytics dashboard and BigQuery export",
-  "generatedAt": "2026-12-09T23:05:50.920Z",
+  "generatedAt": "2026-12-11T01:02:43.735Z",
   "officialDashboardBaseline": {
     "period": {
       "startDate": "2026-07-19",
@@ -50,7 +50,7 @@
     {
       "platform": "ANDROID",
       "table": "app_tripcache_ANDROID",
-      "fatalOrAnrEvents": 5,
+      "fatalOrAnrEvents": 6,
       "impactedInstallations": 4,
       "fatalOrAnrIssues": 2,
       "topIssues": [
@@ -63,7 +63,7 @@
         {
           "issueId": "d7fb6a1d806283c6032d1d0ad5aaa51b",
           "errorType": "FATAL",
-          "events": 2,
+          "events": 3,
           "impactedInstallations": 2
         }
       ]

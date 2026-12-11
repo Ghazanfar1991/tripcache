@@ -1,12 +1,11 @@
 {
   "source": "Search Console URL Inspection API",
-  "generatedAt": "2026-12-09T23:04:54.187Z",
+  "generatedAt": "2026-12-11T01:01:33.274Z",
   "sitemapUrls": 68,
-  "indexed": 67,
+  "indexed": 68,
   "notIndexed": 0,
   "byCoverageState": {
-    "Submitted and indexed": 67,
-    "INSPECTION_ERROR: 500": 1
+    "Submitted and indexed": 68
   },
   "issues": [
     {
@@ -43,12 +42,6 @@
     }
   ],
   "pages": [
-    {
-      "path": "/alternatives/tripcase",
-      "verdict": null,
-      "coverageState": "INSPECTION_ERROR: 500",
-      "indexed": null
-    },
     {
       "path": "/",
       "verdict": "PASS",
@@ -307,7 +300,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-28T15:38:47Z",
+      "lastCrawlTime": "2026-11-29T00:11:01Z",
       "googleCanonical": "https://trip-cache.com/ai-agents/muse",
       "userCanonical": "https://trip-cache.com/ai-agents/muse",
       "robotsTxtState": "ALLOWED",
@@ -431,6 +424,34 @@
       },
       "firstSeenAt": "2026-11-02T17:38:16.031Z",
       "indexedSince": "2026-11-03T15:41:47.624Z"
+    },
+    {
+      "path": "/alternatives/tripcase",
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "indexed": true,
+      "lastCrawlTime": "2026-12-05T00:02:46Z",
+      "googleCanonical": "https://trip-cache.com/alternatives/tripcase",
+      "userCanonical": "https://trip-cache.com/alternatives/tripcase",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "referringUrls": [
+        "/ai-agents/claude",
+        "/about"
+      ],
+      "richResults": {
+        "verdict": "PASS",
+        "items": [
+          {
+            "type": "Breadcrumbs",
+            "issues": []
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-11T00:56:53.718Z",
+      "indexedSince": "2026-12-11T00:56:53.719Z"
     },
     {
       "path": "/alternatives/tripit",
@@ -1428,7 +1449,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-28T21:07:56Z",
+      "lastCrawlTime": "2026-12-04T16:21:18Z",
       "googleCanonical": "https://trip-cache.com/features/cancellation-reminders",
       "userCanonical": "https://trip-cache.com/features/cancellation-reminders",
       "robotsTxtState": "ALLOWED",

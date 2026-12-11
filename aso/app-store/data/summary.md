@@ -1,11 +1,11 @@
-# App Store summary — 2026-12-10
+# App Store summary — 2026-12-11
 
-Generated 2026-12-09T23:05:56.183Z by `npm run aso:feed`.
+Generated 2026-12-11T01:02:50.587Z by `npm run aso:feed`.
 
 ## Downloads, last 28 reported days (App Store Connect)
 
-- First-time downloads: 34 · redownloads 2 · updates 7
-- Latest report: 2026-12-08
+- First-time downloads: 33 · redownloads 3 · updates 7
+- Latest report: 2026-12-09
 
 ## Quality (store ranking factor)
 
@@ -14,26 +14,26 @@ Generated 2026-12-09T23:05:56.183Z by `npm run aso:feed`.
 
 ## In-app funnel (GA4)
 
-- installProxy: 31 users
+- installProxy: 34 users
 - signUp: not instrumented
 - onboardingComplete: 19 users
-- activation: 10 users
-- paywallView: 15 users
+- activation: 9 users
+- paywallView: 18 users
 - trialStart: not instrumented
 - purchase: not instrumented
 
 ## Where new users come from (GA4 first-user source)
 
-- (direct) / (none): 27 new users
-- Apple / search: 4 new users
+- (direct) / (none): 29 new users
+- Apple / search: 5 new users
 
 ## Revenue (RevenueCat, AUD, both platforms combined)
 
-- MRR A$50.0533894364 · active subscriptions 6 · active trials 1 · new customers (28d) 57
+- MRR A$50.0533894364 · active subscriptions 6 · active trials 1 · new customers (28d) 52
 
 ## Data sources
 
-- app-store-connect: **SUCCESS** (fresh) — 34 official App Store first-time downloads in the latest 28 reported days; latest report 2026-12-08.
+- app-store-connect: **SUCCESS** (fresh) — 33 official App Store first-time downloads in the latest 28 reported days; latest report 2026-12-09.
 - google-play: **SUCCESS** (fresh) — 22 official Play user installs in the latest 28 reported days.
 - revenuecat: **SUCCESS** (fresh) — Automated through RevenueCat API v2 with charts/metrics read-only access.
 - firebase-crashlytics: **SUCCESS** (fresh) — Automated raw fatal/ANR event collection from the Firebase Crashlytics BigQuery export; official dashboard baseline retained for crash-free percentages.
