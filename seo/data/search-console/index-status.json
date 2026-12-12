@@ -1,24 +1,13 @@
 {
   "source": "Search Console URL Inspection API",
-  "generatedAt": "2026-12-12T01:08:03.980Z",
+  "generatedAt": "2026-12-12T23:39:21.268Z",
   "sitemapUrls": 68,
   "indexed": 68,
   "notIndexed": 0,
   "byCoverageState": {
     "Submitted and indexed": 68
   },
-  "issues": [
-    {
-      "path": "/ai-agents/chatgpt",
-      "kind": "rich-result:Videos",
-      "detail": "WARNING: Invalid datetime value for \"uploadDate\""
-    },
-    {
-      "path": "/ai-agents/chatgpt",
-      "kind": "rich-result:Videos",
-      "detail": "WARNING: Datetime property \"uploadDate\" is missing a timezone"
-    }
-  ],
+  "issues": [],
   "sitemaps": [
     {
       "path": "https://trip-cache.com/sitemap.xml",
@@ -47,7 +36,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-12-11T13:39:06Z",
+      "lastCrawlTime": "2026-12-12T03:44:15Z",
       "googleCanonical": "https://trip-cache.com",
       "userCanonical": "https://trip-cache.com/",
       "robotsTxtState": "ALLOWED",
@@ -131,7 +120,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-22T04:18:01Z",
+      "lastCrawlTime": "2026-12-12T16:56:35Z",
       "googleCanonical": "https://trip-cache.com/ai-agents/chatgpt",
       "userCanonical": "https://trip-cache.com/ai-agents/chatgpt",
       "robotsTxtState": "ALLOWED",
@@ -151,10 +140,7 @@
           },
           {
             "type": "Videos",
-            "issues": [
-              "WARNING: Invalid datetime value for \"uploadDate\"",
-              "WARNING: Datetime property \"uploadDate\" is missing a timezone"
-            ]
+            "issues": []
           }
         ]
       },
@@ -487,7 +473,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-12-03T22:37:29Z",
+      "lastCrawlTime": "2026-12-12T09:26:34Z",
       "googleCanonical": "https://trip-cache.com/blog",
       "userCanonical": "https://trip-cache.com/blog",
       "robotsTxtState": "ALLOWED",
@@ -507,7 +493,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-21T20:48:01Z",
+      "lastCrawlTime": "2026-12-12T08:11:33Z",
       "googleCanonical": "https://trip-cache.com/blog/ai-travel-assistant-for-your-bookings",
       "userCanonical": "https://trip-cache.com/blog/ai-travel-assistant-for-your-bookings",
       "robotsTxtState": "ALLOWED",
@@ -889,7 +875,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-30T22:09:37Z",
+      "lastCrawlTime": "2026-12-08T03:56:04Z",
       "googleCanonical": "https://trip-cache.com/blog/flighty-vs-tripcache-2026",
       "userCanonical": "https://trip-cache.com/blog/flighty-vs-tripcache-2026",
       "robotsTxtState": "ALLOWED",
@@ -1457,7 +1443,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-12-04T16:21:18Z",
+      "lastCrawlTime": "2026-12-12T23:11:33Z",
       "googleCanonical": "https://trip-cache.com/features/cancellation-reminders",
       "userCanonical": "https://trip-cache.com/features/cancellation-reminders",
       "robotsTxtState": "ALLOWED",
