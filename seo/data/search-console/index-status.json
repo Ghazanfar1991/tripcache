@@ -1,6 +1,6 @@
 {
   "source": "Search Console URL Inspection API",
-  "generatedAt": "2026-12-11T01:01:33.274Z",
+  "generatedAt": "2026-12-12T01:08:03.980Z",
   "sitemapUrls": 68,
   "indexed": 68,
   "notIndexed": 0,
@@ -47,7 +47,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-12-07T20:51:46Z",
+      "lastCrawlTime": "2026-12-11T13:39:06Z",
       "googleCanonical": "https://trip-cache.com",
       "userCanonical": "https://trip-cache.com/",
       "robotsTxtState": "ALLOWED",
@@ -534,7 +534,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-08-17T03:02:38Z",
+      "lastCrawlTime": "2026-12-11T09:59:00Z",
       "googleCanonical": "https://trip-cache.com/blog/ai-travel-organizer-app-2026",
       "userCanonical": "https://trip-cache.com/blog/ai-travel-organizer-app-2026",
       "robotsTxtState": "ALLOWED",
@@ -544,7 +544,15 @@
       "referringUrls": [
         "/blog/tripit-vs-tripcache-comparison-2025"
       ],
-      "richResults": null,
+      "richResults": {
+        "verdict": "PASS",
+        "items": [
+          {
+            "type": "Breadcrumbs",
+            "issues": []
+          }
+        ]
+      },
       "firstSeenAt": "2026-10-04T17:05:18.270Z",
       "indexedSince": "2026-10-04T17:05:18.270Z"
     },
@@ -853,7 +861,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-10-18T22:15:53Z",
+      "lastCrawlTime": "2026-12-11T21:31:03Z",
       "googleCanonical": "https://trip-cache.com/blog/flight-time-zones-arrival-date",
       "userCanonical": "https://trip-cache.com/blog/flight-time-zones-arrival-date",
       "robotsTxtState": "ALLOWED",
@@ -935,7 +943,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-12-06T00:13:09Z",
+      "lastCrawlTime": "2026-12-11T21:19:28Z",
       "googleCanonical": "https://trip-cache.com/blog/hotel-cancellation-policies",
       "userCanonical": "https://trip-cache.com/blog/hotel-cancellation-policies",
       "robotsTxtState": "ALLOWED",
@@ -1672,7 +1680,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-12-06T21:28:10Z",
+      "lastCrawlTime": "2026-12-11T19:41:38Z",
       "googleCanonical": "https://trip-cache.com/tools/flight-arrival-time-calculator",
       "userCanonical": "https://trip-cache.com/tools/flight-arrival-time-calculator",
       "robotsTxtState": "ALLOWED",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T01:01:33.313Z",
+  "generatedAt": "2026-12-12T01:08:04.025Z",
   "propertyId": "514130776",
   "webStreamId": "15446445587",
   "measurementId": "G-JP6JKPVPVY",
@@ -14,8 +14,8 @@
         "platform": "web"
       },
       "metrics": {
-        "eventCount": 44,
-        "activeUsers": 39
+        "eventCount": 47,
+        "activeUsers": 41
       }
     },
     {
@@ -24,8 +24,8 @@
         "platform": "web"
       },
       "metrics": {
-        "eventCount": 29,
-        "activeUsers": 26
+        "eventCount": 31,
+        "activeUsers": 28
       }
     },
     {
@@ -34,8 +34,8 @@
         "platform": "web"
       },
       "metrics": {
-        "eventCount": 24,
-        "activeUsers": 23
+        "eventCount": 25,
+        "activeUsers": 24
       }
     },
     {
@@ -44,8 +44,8 @@
         "platform": "web"
       },
       "metrics": {
-        "eventCount": 4,
-        "activeUsers": 4
+        "eventCount": 3,
+        "activeUsers": 3
       }
     }
   ],
@@ -55,9 +55,9 @@
         "landingPage": "/tools/flight-arrival-time-calculator"
       },
       "metrics": {
-        "sessions": 281,
-        "activeUsers": 254,
-        "engagementRate": 0.708185053380783
+        "sessions": 308,
+        "activeUsers": 273,
+        "engagementRate": 0.711038961038961
       }
     },
     {
@@ -65,9 +65,9 @@
         "landingPage": "/tools/layover-calculator"
       },
       "metrics": {
-        "sessions": 266,
-        "activeUsers": 255,
-        "engagementRate": 0.7744360902255639
+        "sessions": 279,
+        "activeUsers": 267,
+        "engagementRate": 0.7741935483870968
       }
     },
     {
@@ -75,9 +75,9 @@
         "landingPage": "/blog/how-to-find-your-travel-history"
       },
       "metrics": {
-        "sessions": 167,
-        "activeUsers": 160,
-        "engagementRate": 0.5808383233532934
+        "sessions": 165,
+        "activeUsers": 158,
+        "engagementRate": 0.5818181818181818
       }
     },
     {
@@ -85,19 +85,9 @@
         "landingPage": "/blog/best-claude-connectors-for-travel"
       },
       "metrics": {
-        "sessions": 108,
-        "activeUsers": 106,
-        "engagementRate": 0.6111111111111112
-      }
-    },
-    {
-      "dimensions": {
-        "landingPage": "/tools/jet-lag-calculator"
-      },
-      "metrics": {
-        "sessions": 106,
-        "activeUsers": 103,
-        "engagementRate": 0.7452830188679245
+        "sessions": 115,
+        "activeUsers": 113,
+        "engagementRate": 0.6086956521739131
       }
     },
     {
@@ -105,19 +95,19 @@
         "landingPage": "(not set)"
       },
       "metrics": {
-        "sessions": 105,
-        "activeUsers": 65,
+        "sessions": 110,
+        "activeUsers": 69,
         "engagementRate": 0
       }
     },
     {
       "dimensions": {
-        "landingPage": "/blog/tripcase-shutdown-what-now"
+        "landingPage": "/tools/jet-lag-calculator"
       },
       "metrics": {
-        "sessions": 59,
-        "activeUsers": 47,
-        "engagementRate": 0.3389830508474576
+        "sessions": 108,
+        "activeUsers": 105,
+        "engagementRate": 0.7407407407407407
       }
     },
     {
@@ -125,9 +115,19 @@
         "landingPage": "/"
       },
       "metrics": {
-        "sessions": 53,
-        "activeUsers": 47,
-        "engagementRate": 0.6037735849056604
+        "sessions": 59,
+        "activeUsers": 52,
+        "engagementRate": 0.5932203389830508
+      }
+    },
+    {
+      "dimensions": {
+        "landingPage": "/blog/tripcase-shutdown-what-now"
+      },
+      "metrics": {
+        "sessions": 54,
+        "activeUsers": 43,
+        "engagementRate": 0.35185185185185186
       }
     },
     {
@@ -135,9 +135,9 @@
         "landingPage": "/blog/hotel-cancellation-policies"
       },
       "metrics": {
-        "sessions": 48,
-        "activeUsers": 46,
-        "engagementRate": 0.16666666666666666
+        "sessions": 51,
+        "activeUsers": 49,
+        "engagementRate": 0.17647058823529413
       }
     },
     {
@@ -145,9 +145,9 @@
         "landingPage": "/blog/does-tripit-work-with-claude-chatgpt"
       },
       "metrics": {
-        "sessions": 27,
-        "activeUsers": 24,
-        "engagementRate": 0.5925925925925926
+        "sessions": 29,
+        "activeUsers": 26,
+        "engagementRate": 0.6206896551724138
       }
     },
     {
@@ -172,22 +172,12 @@
     },
     {
       "dimensions": {
-        "landingPage": "/blog/best-tripit-alternatives-2026"
-      },
-      "metrics": {
-        "sessions": 16,
-        "activeUsers": 16,
-        "engagementRate": 0.375
-      }
-    },
-    {
-      "dimensions": {
         "landingPage": "/blog/best-travel-apps-2025"
       },
       "metrics": {
-        "sessions": 15,
-        "activeUsers": 13,
-        "engagementRate": 0.26666666666666666
+        "sessions": 16,
+        "activeUsers": 14,
+        "engagementRate": 0.3125
       }
     },
     {
@@ -195,9 +185,19 @@
         "landingPage": "/blog/tripit-vs-tripcache-comparison-2025"
       },
       "metrics": {
-        "sessions": 15,
-        "activeUsers": 12,
-        "engagementRate": 0.06666666666666667
+        "sessions": 16,
+        "activeUsers": 13,
+        "engagementRate": 0.0625
+      }
+    },
+    {
+      "dimensions": {
+        "landingPage": "/blog/best-tripit-alternatives-2026"
+      },
+      "metrics": {
+        "sessions": 14,
+        "activeUsers": 14,
+        "engagementRate": 0.42857142857142855
       }
     },
     {
@@ -222,6 +222,16 @@
     },
     {
       "dimensions": {
+        "landingPage": "/features/cancellation-reminders"
+      },
+      "metrics": {
+        "sessions": 8,
+        "activeUsers": 4,
+        "engagementRate": 0
+      }
+    },
+    {
+      "dimensions": {
         "landingPage": "/blog/ai-travel-assistant-for-your-bookings"
       },
       "metrics": {
@@ -238,16 +248,6 @@
         "sessions": 7,
         "activeUsers": 7,
         "engagementRate": 0.14285714285714285
-      }
-    },
-    {
-      "dimensions": {
-        "landingPage": "/features/cancellation-reminders"
-      },
-      "metrics": {
-        "sessions": 7,
-        "activeUsers": 3,
-        "engagementRate": 0
       }
     },
     {
@@ -302,7 +302,7 @@
     },
     {
       "dimensions": {
-        "landingPage": "/blog/travel-itinerary-template-2026"
+        "landingPage": "/blog/wanderlog-vs-tripit"
       },
       "metrics": {
         "sessions": 5,
@@ -328,6 +328,16 @@
         "sessions": 5,
         "activeUsers": 2,
         "engagementRate": 0.8
+      }
+    },
+    {
+      "dimensions": {
+        "landingPage": "/templates/travel-itinerary-google-sheets"
+      },
+      "metrics": {
+        "sessions": 5,
+        "activeUsers": 5,
+        "engagementRate": 0.6
       }
     },
     {
@@ -362,27 +372,17 @@
     },
     {
       "dimensions": {
-        "landingPage": "/blog/save-travel-documents-offline"
+        "landingPage": "/blog/travel-itinerary-template-2026"
       },
       "metrics": {
         "sessions": 4,
         "activeUsers": 4,
-        "engagementRate": 0
+        "engagementRate": 0.25
       }
     },
     {
       "dimensions": {
-        "landingPage": "/blog/wanderlog-vs-tripit"
-      },
-      "metrics": {
-        "sessions": 4,
-        "activeUsers": 4,
-        "engagementRate": 0
-      }
-    },
-    {
-      "dimensions": {
-        "landingPage": "/pricing"
+        "landingPage": "/templates/travel-itinerary-google-docs"
       },
       "metrics": {
         "sessions": 4,
@@ -402,17 +402,37 @@
     },
     {
       "dimensions": {
-        "landingPage": "/blog/ask-siri-about-your-flight"
+        "landingPage": "/blog/save-travel-documents-offline"
       },
       "metrics": {
         "sessions": 3,
         "activeUsers": 3,
-        "engagementRate": 0.3333333333333333
+        "engagementRate": 0
       }
     },
     {
       "dimensions": {
         "landingPage": "/blog/what-is-a-travel-itinerary"
+      },
+      "metrics": {
+        "sessions": 3,
+        "activeUsers": 3,
+        "engagementRate": 0.6666666666666666
+      }
+    },
+    {
+      "dimensions": {
+        "landingPage": "/features/email-to-itinerary"
+      },
+      "metrics": {
+        "sessions": 3,
+        "activeUsers": 3,
+        "engagementRate": 0
+      }
+    },
+    {
+      "dimensions": {
+        "landingPage": "/pricing"
       },
       "metrics": {
         "sessions": 3,
@@ -432,17 +452,17 @@
     },
     {
       "dimensions": {
-        "landingPage": "/templates/travel-itinerary-google-docs"
+        "landingPage": "/alternatives/tripcase"
       },
       "metrics": {
-        "sessions": 3,
-        "activeUsers": 3,
-        "engagementRate": 0.3333333333333333
+        "sessions": 2,
+        "activeUsers": 2,
+        "engagementRate": 0.5
       }
     },
     {
       "dimensions": {
-        "landingPage": "/alternatives/tripcase"
+        "landingPage": "/blog/ask-siri-about-your-flight"
       },
       "metrics": {
         "sessions": 2,
@@ -458,16 +478,6 @@
         "sessions": 2,
         "activeUsers": 2,
         "engagementRate": 0
-      }
-    },
-    {
-      "dimensions": {
-        "landingPage": "/templates/travel-itinerary-google-sheets"
-      },
-      "metrics": {
-        "sessions": 2,
-        "activeUsers": 2,
-        "engagementRate": 0.5
       }
     },
     {
@@ -552,6 +562,16 @@
     },
     {
       "dimensions": {
+        "landingPage": "/blog/flighty-vs-tripcache-2026"
+      },
+      "metrics": {
+        "sessions": 1,
+        "activeUsers": 1,
+        "engagementRate": 0
+      }
+    },
+    {
+      "dimensions": {
         "landingPage": "/blog/hotel-cancellation-reminder-app-2026"
       },
       "metrics": {
@@ -592,16 +612,6 @@
     },
     {
       "dimensions": {
-        "landingPage": "/features/email-to-itinerary"
-      },
-      "metrics": {
-        "sessions": 1,
-        "activeUsers": 1,
-        "engagementRate": 0
-      }
-    },
-    {
-      "dimensions": {
         "landingPage": "/tools"
       },
       "metrics": {
@@ -619,8 +629,8 @@
         "platform": "web"
       },
       "metrics": {
-        "sessions": 258,
-        "activeUsers": 247
+        "sessions": 271,
+        "activeUsers": 259
       }
     },
     {
@@ -630,8 +640,8 @@
         "platform": "web"
       },
       "metrics": {
-        "sessions": 231,
-        "activeUsers": 209
+        "sessions": 255,
+        "activeUsers": 227
       }
     },
     {
@@ -652,8 +662,8 @@
         "platform": "web"
       },
       "metrics": {
-        "sessions": 99,
-        "activeUsers": 97
+        "sessions": 104,
+        "activeUsers": 102
       }
     },
     {
@@ -663,8 +673,8 @@
         "platform": "web"
       },
       "metrics": {
-        "sessions": 99,
-        "activeUsers": 97
+        "sessions": 100,
+        "activeUsers": 98
       }
     },
     {
@@ -674,8 +684,8 @@
         "platform": "web"
       },
       "metrics": {
-        "sessions": 88,
-        "activeUsers": 55
+        "sessions": 94,
+        "activeUsers": 59
       }
     },
     {
@@ -686,7 +696,7 @@
       },
       "metrics": {
         "sessions": 50,
-        "activeUsers": 45
+        "activeUsers": 44
       }
     },
     {
@@ -696,8 +706,8 @@
         "platform": "web"
       },
       "metrics": {
-        "sessions": 40,
-        "activeUsers": 33
+        "sessions": 38,
+        "activeUsers": 32
       }
     },
     {
@@ -713,19 +723,19 @@
     },
     {
       "dimensions": {
-        "sessionSourceMedium": "(direct) / (none)",
-        "landingPagePlusQueryString": "/blog/how-to-find-your-travel-history",
+        "sessionSourceMedium": "google / organic",
+        "landingPagePlusQueryString": "/",
         "platform": "web"
       },
       "metrics": {
-        "sessions": 26,
-        "activeUsers": 25
+        "sessions": 28,
+        "activeUsers": 27
       }
     },
     {
       "dimensions": {
-        "sessionSourceMedium": "google / organic",
-        "landingPagePlusQueryString": "/",
+        "sessionSourceMedium": "(direct) / (none)",
+        "landingPagePlusQueryString": "/blog/how-to-find-your-travel-history",
         "platform": "web"
       },
       "metrics": {
@@ -740,19 +750,8 @@
         "platform": "web"
       },
       "metrics": {
-        "sessions": 23,
-        "activeUsers": 20
-      }
-    },
-    {
-      "dimensions": {
-        "sessionSourceMedium": "(direct) / (none)",
-        "landingPagePlusQueryString": "/",
-        "platform": "web"
-      },
-      "metrics": {
-        "sessions": 15,
-        "activeUsers": 15
+        "sessions": 24,
+        "activeUsers": 21
       }
     },
     {
@@ -762,19 +761,19 @@
         "platform": "web"
       },
       "metrics": {
-        "sessions": 15,
-        "activeUsers": 15
+        "sessions": 18,
+        "activeUsers": 18
       }
     },
     {
       "dimensions": {
         "sessionSourceMedium": "(direct) / (none)",
-        "landingPagePlusQueryString": "/blog/tripcase-shutdown-what-now",
+        "landingPagePlusQueryString": "/",
         "platform": "web"
       },
       "metrics": {
-        "sessions": 12,
-        "activeUsers": 11
+        "sessions": 17,
+        "activeUsers": 17
       }
     },
     {
@@ -791,6 +790,17 @@
     {
       "dimensions": {
         "sessionSourceMedium": "(direct) / (none)",
+        "landingPagePlusQueryString": "/blog/tripit-vs-tripcache-comparison-2025",
+        "platform": "web"
+      },
+      "metrics": {
+        "sessions": 11,
+        "activeUsers": 11
+      }
+    },
+    {
+      "dimensions": {
+        "sessionSourceMedium": "(direct) / (none)",
         "landingPagePlusQueryString": "/blog/iphone-duo-travel-apps",
         "platform": "web"
       },
@@ -802,12 +812,12 @@
     {
       "dimensions": {
         "sessionSourceMedium": "(direct) / (none)",
-        "landingPagePlusQueryString": "/blog/tripit-vs-tripcache-comparison-2025",
+        "landingPagePlusQueryString": "/blog/tripcase-shutdown-what-now",
         "platform": "web"
       },
       "metrics": {
         "sessions": 10,
-        "activeUsers": 10
+        "activeUsers": 9
       }
     },
     {
@@ -834,35 +844,46 @@
     },
     {
       "dimensions": {
-        "sessionSourceMedium": "(direct) / (none)",
-        "landingPagePlusQueryString": "/blog/best-tripit-alternatives-2026",
-        "platform": "web"
-      },
-      "metrics": {
-        "sessions": 8,
-        "activeUsers": 8
-      }
-    },
-    {
-      "dimensions": {
-        "sessionSourceMedium": "google / organic",
-        "landingPagePlusQueryString": "/blog/best-tripit-alternatives-2026",
-        "platform": "web"
-      },
-      "metrics": {
-        "sessions": 8,
-        "activeUsers": 8
-      }
-    },
-    {
-      "dimensions": {
         "sessionSourceMedium": "google / organic",
         "landingPagePlusQueryString": "/blog/best-travel-apps-2025",
         "platform": "web"
       },
       "metrics": {
+        "sessions": 8,
+        "activeUsers": 6
+      }
+    },
+    {
+      "dimensions": {
+        "sessionSourceMedium": "google / organic",
+        "landingPagePlusQueryString": "/blog/best-tripit-alternatives-2026",
+        "platform": "web"
+      },
+      "metrics": {
+        "sessions": 8,
+        "activeUsers": 8
+      }
+    },
+    {
+      "dimensions": {
+        "sessionSourceMedium": "(direct) / (none)",
+        "landingPagePlusQueryString": "/blog/best-claude-connectors-for-travel",
+        "platform": "web"
+      },
+      "metrics": {
         "sessions": 7,
-        "activeUsers": 5
+        "activeUsers": 7
+      }
+    },
+    {
+      "dimensions": {
+        "sessionSourceMedium": "vercel.com / referral",
+        "landingPagePlusQueryString": "/",
+        "platform": "web"
+      },
+      "metrics": {
+        "sessions": 7,
+        "activeUsers": 1
       }
     },
     {
@@ -879,7 +900,7 @@
     {
       "dimensions": {
         "sessionSourceMedium": "(direct) / (none)",
-        "landingPagePlusQueryString": "/blog/sync-travel-itinerary-to-calendar",
+        "landingPagePlusQueryString": "/blog/best-tripit-alternatives-2026",
         "platform": "web"
       },
       "metrics": {
@@ -889,13 +910,13 @@
     },
     {
       "dimensions": {
-        "sessionSourceMedium": "bing / organic",
-        "landingPagePlusQueryString": "/blog/tripcase-shutdown-what-now",
+        "sessionSourceMedium": "(direct) / (none)",
+        "landingPagePlusQueryString": "/blog/sync-travel-itinerary-to-calendar",
         "platform": "web"
       },
       "metrics": {
         "sessions": 6,
-        "activeUsers": 2
+        "activeUsers": 6
       }
     },
     {
@@ -922,30 +943,8 @@
     },
     {
       "dimensions": {
-        "sessionSourceMedium": "vercel.com / referral",
-        "landingPagePlusQueryString": "/",
-        "platform": "web"
-      },
-      "metrics": {
-        "sessions": 6,
-        "activeUsers": 1
-      }
-    },
-    {
-      "dimensions": {
         "sessionSourceMedium": "(direct) / (none)",
         "landingPagePlusQueryString": "/blog/ai-travel-assistant-for-your-bookings",
-        "platform": "web"
-      },
-      "metrics": {
-        "sessions": 5,
-        "activeUsers": 5
-      }
-    },
-    {
-      "dimensions": {
-        "sessionSourceMedium": "(direct) / (none)",
-        "landingPagePlusQueryString": "/blog/best-claude-connectors-for-travel",
         "platform": "web"
       },
       "metrics": {
@@ -967,12 +966,34 @@
     {
       "dimensions": {
         "sessionSourceMedium": "(direct) / (none)",
+        "landingPagePlusQueryString": "/blog/wanderlog-vs-tripit",
+        "platform": "web"
+      },
+      "metrics": {
+        "sessions": 5,
+        "activeUsers": 5
+      }
+    },
+    {
+      "dimensions": {
+        "sessionSourceMedium": "(direct) / (none)",
         "landingPagePlusQueryString": "/shared/80fa392529b244c5bd8abd0246ccdc92",
         "platform": "web"
       },
       "metrics": {
         "sessions": 5,
         "activeUsers": 2
+      }
+    },
+    {
+      "dimensions": {
+        "sessionSourceMedium": "bing / organic",
+        "landingPagePlusQueryString": "/blog/tripcase-shutdown-what-now",
+        "platform": "web"
+      },
+      "metrics": {
+        "sessions": 5,
+        "activeUsers": 1
       }
     },
     {
@@ -1022,50 +1043,6 @@
     {
       "dimensions": {
         "sessionSourceMedium": "(direct) / (none)",
-        "landingPagePlusQueryString": "/blog/save-travel-documents-offline",
-        "platform": "web"
-      },
-      "metrics": {
-        "sessions": 4,
-        "activeUsers": 4
-      }
-    },
-    {
-      "dimensions": {
-        "sessionSourceMedium": "(direct) / (none)",
-        "landingPagePlusQueryString": "/blog/travel-itinerary-template-2026",
-        "platform": "web"
-      },
-      "metrics": {
-        "sessions": 4,
-        "activeUsers": 4
-      }
-    },
-    {
-      "dimensions": {
-        "sessionSourceMedium": "(direct) / (none)",
-        "landingPagePlusQueryString": "/blog/wanderlog-vs-tripit",
-        "platform": "web"
-      },
-      "metrics": {
-        "sessions": 4,
-        "activeUsers": 4
-      }
-    },
-    {
-      "dimensions": {
-        "sessionSourceMedium": "(direct) / (none)",
-        "landingPagePlusQueryString": "/pricing",
-        "platform": "web"
-      },
-      "metrics": {
-        "sessions": 4,
-        "activeUsers": 4
-      }
-    },
-    {
-      "dimensions": {
-        "sessionSourceMedium": "(direct) / (none)",
         "landingPagePlusQueryString": "/tools/hotel-cancellation-deadline-calculator",
         "platform": "web"
       },
@@ -1076,13 +1053,13 @@
     },
     {
       "dimensions": {
-        "sessionSourceMedium": "bing / organic",
-        "landingPagePlusQueryString": "(not set)",
+        "sessionSourceMedium": "(direct) / (none)",
+        "landingPagePlusQueryString": "/tools/jet-lag-calculator",
         "platform": "web"
       },
       "metrics": {
         "sessions": 4,
-        "activeUsers": 2
+        "activeUsers": 4
       }
     },
     {
@@ -1127,6 +1104,28 @@
       "metrics": {
         "sessions": 4,
         "activeUsers": 1
+      }
+    },
+    {
+      "dimensions": {
+        "sessionSourceMedium": "chatgpt.com / ai-assistant",
+        "landingPagePlusQueryString": "/templates/travel-itinerary-google-docs",
+        "platform": "web"
+      },
+      "metrics": {
+        "sessions": 4,
+        "activeUsers": 4
+      }
+    },
+    {
+      "dimensions": {
+        "sessionSourceMedium": "chatgpt.com / ai-assistant",
+        "landingPagePlusQueryString": "/templates/travel-itinerary-google-sheets",
+        "platform": "web"
+      },
+      "metrics": {
+        "sessions": 4,
+        "activeUsers": 4
       }
     },
     {
@@ -1187,7 +1186,40 @@
     {
       "dimensions": {
         "sessionSourceMedium": "(direct) / (none)",
-        "landingPagePlusQueryString": "/tools/jet-lag-calculator",
+        "landingPagePlusQueryString": "/blog/save-travel-documents-offline",
+        "platform": "web"
+      },
+      "metrics": {
+        "sessions": 3,
+        "activeUsers": 3
+      }
+    },
+    {
+      "dimensions": {
+        "sessionSourceMedium": "(direct) / (none)",
+        "landingPagePlusQueryString": "/blog/travel-itinerary-template-2026",
+        "platform": "web"
+      },
+      "metrics": {
+        "sessions": 3,
+        "activeUsers": 3
+      }
+    },
+    {
+      "dimensions": {
+        "sessionSourceMedium": "(direct) / (none)",
+        "landingPagePlusQueryString": "/features/cancellation-reminders",
+        "platform": "web"
+      },
+      "metrics": {
+        "sessions": 3,
+        "activeUsers": 3
+      }
+    },
+    {
+      "dimensions": {
+        "sessionSourceMedium": "(direct) / (none)",
+        "landingPagePlusQueryString": "/pricing",
         "platform": "web"
       },
       "metrics": {
@@ -1208,13 +1240,13 @@
     },
     {
       "dimensions": {
-        "sessionSourceMedium": "chatgpt.com / ai-assistant",
-        "landingPagePlusQueryString": "/templates/travel-itinerary-google-docs",
+        "sessionSourceMedium": "bing / organic",
+        "landingPagePlusQueryString": "(not set)",
         "platform": "web"
       },
       "metrics": {
         "sessions": 3,
-        "activeUsers": 3
+        "activeUsers": 2
       }
     },
     {
@@ -1241,8 +1273,8 @@
     },
     {
       "dimensions": {
-        "sessionSourceMedium": "perplexity / (not set)",
-        "landingPagePlusQueryString": "/blog/how-to-find-your-travel-history",
+        "sessionSourceMedium": "google / organic",
+        "landingPagePlusQueryString": "/blog/how-to-find-your-travel-history?googsrc=ai-uk",
         "platform": "web"
       },
       "metrics": {
@@ -1252,13 +1284,24 @@
     },
     {
       "dimensions": {
-        "sessionSourceMedium": "(direct) / (none)",
-        "landingPagePlusQueryString": "/blog/ask-siri-about-your-flight",
+        "sessionSourceMedium": "google / organic",
+        "landingPagePlusQueryString": "/tools/flight-arrival-time-calculator?googsrc=ai-uk",
         "platform": "web"
       },
       "metrics": {
-        "sessions": 2,
+        "sessions": 3,
         "activeUsers": 2
+      }
+    },
+    {
+      "dimensions": {
+        "sessionSourceMedium": "perplexity / (not set)",
+        "landingPagePlusQueryString": "/blog/how-to-find-your-travel-history",
+        "platform": "web"
+      },
+      "metrics": {
+        "sessions": 3,
+        "activeUsers": 3
       }
     },
     {
@@ -1298,17 +1341,6 @@
       "dimensions": {
         "sessionSourceMedium": "(direct) / (none)",
         "landingPagePlusQueryString": "/features",
-        "platform": "web"
-      },
-      "metrics": {
-        "sessions": 2,
-        "activeUsers": 2
-      }
-    },
-    {
-      "dimensions": {
-        "sessionSourceMedium": "(direct) / (none)",
-        "landingPagePlusQueryString": "/features/cancellation-reminders",
         "platform": "web"
       },
       "metrics": {
@@ -1362,17 +1394,6 @@
     },
     {
       "dimensions": {
-        "sessionSourceMedium": "chatgpt.com / ai-assistant",
-        "landingPagePlusQueryString": "/templates/travel-itinerary-google-sheets",
-        "platform": "web"
-      },
-      "metrics": {
-        "sessions": 2,
-        "activeUsers": 2
-      }
-    },
-    {
-      "dimensions": {
         "sessionSourceMedium": "gemini.google.com / ai-assistant",
         "landingPagePlusQueryString": "/blog/how-to-find-your-travel-history",
         "platform": "web"
@@ -1407,7 +1428,7 @@
     {
       "dimensions": {
         "sessionSourceMedium": "google / organic",
-        "landingPagePlusQueryString": "/blog/how-to-find-your-travel-history?googsrc=ai-uk",
+        "landingPagePlusQueryString": "/features/email-to-itinerary",
         "platform": "web"
       },
       "metrics": {
@@ -1495,6 +1516,17 @@
     {
       "dimensions": {
         "sessionSourceMedium": "(direct) / (none)",
+        "landingPagePlusQueryString": "/blog/ask-siri-about-your-flight",
+        "platform": "web"
+      },
+      "metrics": {
+        "sessions": 1,
+        "activeUsers": 1
+      }
+    },
+    {
+      "dimensions": {
+        "sessionSourceMedium": "(direct) / (none)",
         "landingPagePlusQueryString": "/blog/business-travel-expense-reporting-app-2026",
         "platform": "web"
       },
@@ -1517,6 +1549,17 @@
     {
       "dimensions": {
         "sessionSourceMedium": "(direct) / (none)",
+        "landingPagePlusQueryString": "/blog/flighty-vs-tripcache-2026",
+        "platform": "web"
+      },
+      "metrics": {
+        "sessions": 1,
+        "activeUsers": 1
+      }
+    },
+    {
+      "dimensions": {
+        "sessionSourceMedium": "(direct) / (none)",
         "landingPagePlusQueryString": "/blog/trip-expense-management-app-2026",
         "platform": "web"
       },
@@ -1529,6 +1572,17 @@
       "dimensions": {
         "sessionSourceMedium": "(direct) / (none)",
         "landingPagePlusQueryString": "/features/business-travel-expenses",
+        "platform": "web"
+      },
+      "metrics": {
+        "sessions": 1,
+        "activeUsers": 1
+      }
+    },
+    {
+      "dimensions": {
+        "sessionSourceMedium": "(direct) / (none)",
+        "landingPagePlusQueryString": "/features/email-to-itinerary",
         "platform": "web"
       },
       "metrics": {
@@ -1770,17 +1824,6 @@
     {
       "dimensions": {
         "sessionSourceMedium": "facebook.com / referral",
-        "landingPagePlusQueryString": "/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR5MLfqQ2xW1eMhNvkilJ5RnFwsvLv-SJDnM0SV-AewWMUIN21_osUdE8PwqUQ_aem_jASzPJJzInz1Oum-FViJ4A",
-        "platform": "web"
-      },
-      "metrics": {
-        "sessions": 1,
-        "activeUsers": 1
-      }
-    },
-    {
-      "dimensions": {
-        "sessionSourceMedium": "facebook.com / referral",
         "landingPagePlusQueryString": "/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgVmZGlkFlEvvPIGQZYgtK2FyApgksY8edmNErVzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEfsvdcZ02whTPWeRy9Dc-8jCs8rAQpa6LqyKQ7P7-PyrIWx1_Fqlm__fGCWFU_aem_cflVBLih1UOs0wQu7IGAwA",
         "platform": "web"
       },
@@ -1968,7 +2011,18 @@
     {
       "dimensions": {
         "sessionSourceMedium": "google / organic",
-        "landingPagePlusQueryString": "/features/email-to-itinerary",
+        "landingPagePlusQueryString": "/templates/travel-itinerary-google-sheets",
+        "platform": "web"
+      },
+      "metrics": {
+        "sessions": 1,
+        "activeUsers": 1
+      }
+    },
+    {
+      "dimensions": {
+        "sessionSourceMedium": "kagi.com / referral",
+        "landingPagePlusQueryString": "/blog/does-tripit-work-with-claude-chatgpt",
         "platform": "web"
       },
       "metrics": {
@@ -1991,17 +2045,6 @@
       "dimensions": {
         "sessionSourceMedium": "mokka.corp.google.com / referral",
         "landingPagePlusQueryString": "/privacy",
-        "platform": "web"
-      },
-      "metrics": {
-        "sessions": 1,
-        "activeUsers": 1
-      }
-    },
-    {
-      "dimensions": {
-        "sessionSourceMedium": "search.brave.com / referral",
-        "landingPagePlusQueryString": "/blog/how-to-find-your-travel-history",
         "platform": "web"
       },
       "metrics": {
@@ -2046,16 +2089,27 @@
   "storeIntent": {
     "measurable": true,
     "status": "MEASURED",
-    "landingUsers": 1247,
-    "landingSessions": 1453,
-    "storeIntentUsers": 64,
-    "storeIntentEvents": 73,
-    "rate": 0.05132317562149158,
+    "landingUsers": 1296,
+    "landingSessions": 1516,
+    "storeIntentUsers": 68,
+    "storeIntentEvents": 78,
+    "rate": 0.05246913580246913,
     "eventNames": [
       "app_store_click",
       "play_store_click"
     ],
     "byPage": [
+      {
+        "dimensions": {
+          "eventName": "app_store_click",
+          "pagePathPlusQueryString": "/",
+          "platform": "web"
+        },
+        "metrics": {
+          "eventCount": 13,
+          "activeUsers": 10
+        }
+      },
       {
         "dimensions": {
           "eventName": "app_store_click",
@@ -2065,17 +2119,6 @@
         "metrics": {
           "eventCount": 13,
           "activeUsers": 12
-        }
-      },
-      {
-        "dimensions": {
-          "eventName": "app_store_click",
-          "pagePathPlusQueryString": "/",
-          "platform": "web"
-        },
-        "metrics": {
-          "eventCount": 11,
-          "activeUsers": 9
         }
       },
       {
@@ -2107,8 +2150,30 @@
           "platform": "web"
         },
         "metrics": {
-          "eventCount": 5,
-          "activeUsers": 5
+          "eventCount": 6,
+          "activeUsers": 6
+        }
+      },
+      {
+        "dimensions": {
+          "eventName": "app_store_click",
+          "pagePathPlusQueryString": "/tools/jet-lag-calculator",
+          "platform": "web"
+        },
+        "metrics": {
+          "eventCount": 4,
+          "activeUsers": 4
+        }
+      },
+      {
+        "dimensions": {
+          "eventName": "play_store_click",
+          "pagePathPlusQueryString": "/tools/layover-calculator",
+          "platform": "web"
+        },
+        "metrics": {
+          "eventCount": 4,
+          "activeUsers": 4
         }
       },
       {
@@ -2124,30 +2189,8 @@
       },
       {
         "dimensions": {
-          "eventName": "app_store_click",
-          "pagePathPlusQueryString": "/tools/jet-lag-calculator",
-          "platform": "web"
-        },
-        "metrics": {
-          "eventCount": 3,
-          "activeUsers": 3
-        }
-      },
-      {
-        "dimensions": {
           "eventName": "play_store_click",
           "pagePathPlusQueryString": "/tools/jet-lag-calculator",
-          "platform": "web"
-        },
-        "metrics": {
-          "eventCount": 3,
-          "activeUsers": 3
-        }
-      },
-      {
-        "dimensions": {
-          "eventName": "play_store_click",
-          "pagePathPlusQueryString": "/tools/layover-calculator",
           "platform": "web"
         },
         "metrics": {
@@ -2337,8 +2380,8 @@
   "aiAssistantReferrals": {
     "measurable": true,
     "status": "MEASURED",
-    "sessions": 30,
-    "activeUsers": 25,
+    "sessions": 33,
+    "activeUsers": 28,
     "landingPages": [
       {
         "dimensions": {
@@ -2380,8 +2423,19 @@
           "platform": "web"
         },
         "metrics": {
-          "sessions": 3,
-          "activeUsers": 3
+          "sessions": 4,
+          "activeUsers": 4
+        }
+      },
+      {
+        "dimensions": {
+          "sessionSourceMedium": "chatgpt.com / ai-assistant",
+          "landingPagePlusQueryString": "/templates/travel-itinerary-google-sheets",
+          "platform": "web"
+        },
+        "metrics": {
+          "sessions": 4,
+          "activeUsers": 4
         }
       },
       {
@@ -2399,17 +2453,6 @@
         "dimensions": {
           "sessionSourceMedium": "chatgpt.com / ai-assistant",
           "landingPagePlusQueryString": "/blog/best-travel-apps-2025",
-          "platform": "web"
-        },
-        "metrics": {
-          "sessions": 2,
-          "activeUsers": 2
-        }
-      },
-      {
-        "dimensions": {
-          "sessionSourceMedium": "chatgpt.com / ai-assistant",
-          "landingPagePlusQueryString": "/templates/travel-itinerary-google-sheets",
           "platform": "web"
         },
         "metrics": {
