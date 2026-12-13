@@ -1,11 +1,11 @@
-# App Store summary — 2026-12-13
+# App Store summary — 2026-12-14
 
-Generated 2026-12-12T23:40:13.047Z by `npm run aso:feed`.
+Generated 2026-12-13T23:29:36.291Z by `npm run aso:feed`.
 
 ## Downloads, last 28 reported days (App Store Connect)
 
-- First-time downloads: 39 · redownloads 3 · updates 2
-- Latest report: 2026-12-11
+- First-time downloads: 40 · redownloads 2 · updates 2
+- Latest report: 2026-12-12
 
 ## Quality (store ranking factor)
 
@@ -14,27 +14,27 @@ Generated 2026-12-12T23:40:13.047Z by `npm run aso:feed`.
 
 ## In-app funnel (GA4)
 
-- installProxy: 37 users
+- installProxy: 38 users
 - signUp: not instrumented
-- onboardingComplete: 22 users
+- onboardingComplete: 23 users
 - activation: 10 users
-- paywallView: 18 users
+- paywallView: 19 users
 - trialStart: not instrumented
 - purchase: not instrumented
 
 ## Where new users come from (GA4 first-user source)
 
-- (direct) / (none): 31 new users
+- (direct) / (none): 32 new users
 - Apple / search: 6 new users
 
 ## Revenue (RevenueCat, AUD, both platforms combined)
 
-- MRR A$50.0533894364 · active subscriptions 6 · active trials 1 · new customers (28d) 57
+- MRR A$50.0533894364 · active subscriptions 6 · active trials 1 · new customers (28d) 58
 
 ## Data sources
 
-- app-store-connect: **SUCCESS** (fresh) — 39 official App Store first-time downloads in the latest 28 reported days; latest report 2026-12-11.
-- google-play: **SUCCESS** (fresh) — 26 official Play user installs in the latest 28 reported days.
+- app-store-connect: **SUCCESS** (fresh) — 40 official App Store first-time downloads in the latest 28 reported days; latest report 2026-12-12.
+- google-play: **SUCCESS** (fresh) — 27 official Play user installs in the latest 28 reported days.
 - revenuecat: **SUCCESS** (fresh) — Automated through RevenueCat API v2 with charts/metrics read-only access.
 - firebase-crashlytics: **SUCCESS** (fresh) — Automated raw fatal/ANR event collection from the Firebase Crashlytics BigQuery export; official dashboard baseline retained for crash-free percentages.
 - ga4-app: **SUCCESS** (fresh) — GA4 in-app events, screens, acquisition and funnel.
