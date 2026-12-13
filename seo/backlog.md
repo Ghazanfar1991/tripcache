@@ -52,7 +52,7 @@ Targets come from `keywords.csv` (one owner page per cluster, with a `winnabilit
 - [x] **Instagram confirmed by the owner** and linked in the footer, on /about and in llms.txt — **done 2026-10-05**.
 - [ ] Add any real X, LinkedIn or YouTube profiles to the footer and `sameAs` when they exist.
 - [ ] **Re-check Tripsy's price** in older posts: "$39.99/yr in the US App Store" vs $59/yr on tripsy.app.
-- [ ] **Homepage meta description** still implies email import is free; make it say Pro or lead with the free features.
+- [x] **Homepage meta description** still implies email import is free; make it say Pro or lead with the free features. — **done** (now leads with the free features and says Pro adds email import; shortened 2026-12-07)
 - [ ] **Indexing gate (R6).** For each page in the nightly "not indexed" list, decide: improve, merge into its cluster owner (with a redirect), or remove.
 - [ ] **Stray URLs** with impressions (`/blog/best-travel-5d5d2b`, `/blog/best-travel-id-2025`): find the source; redirect if they resolve.
 
@@ -70,7 +70,7 @@ New pages only while the indexing gate is green. One or two a week, each logged.
 - [x] **By 2026-11-30: `/compare/wanderlog-vs-tripit`.** — **done 2026-10-05** (published as /blog/wanderlog-vs-tripit, PR #39)
   - 4,400 average (realistically 500–2,400), KD 22, eight weak slots.
   - A three-way comparison with TripCache. Include Wanderlog pricing and reviews as sections; those searches are one-month spikes and don't justify their own page.
-- [ ] `/alternatives/app-in-the-air`: 590, KD 12, five weak slots; a shut-down app, same play as TripCase.
+- [x] `/alternatives/app-in-the-air`: 590, KD 12, five weak slots; a shut-down app, same play as TripCase. — **done 2026-11-01**
 - [ ] `/business-travel`: "business travel app" 260 (KD 17; an Authority Score 18 site at #4), "corporate travel app" 140, "best business travel apps" 110.
 
 ## Phase 3 — Templates and scale (2026-12 → 2027-03; templates live before the summer peak)
@@ -80,10 +80,18 @@ New pages only while the indexing gate is green. One or two a week, each logged.
   - Add an Excel (.xlsx) version: "travel itinerary template excel" 1,300, KD 25, and an Authority Score 26 blog is #1.
   - Link the Docs and Sheets pages. "travel itinerary template" has 90,500 searches and is rising; keep the year-stamped URL (R4).
 - [ ] `/templates/travel-expense-report` and "travel expense report" on `/features/business-travel-expenses` (320, KD 17; template 260, KD 24)
-- [ ] `/blog/what-is-a-travel-itinerary`: 1,600 (KD 36; an Authority Score 11 site at #5), rising
-- [ ] `/blog/find-itinerary-without-confirmation-email`: 720 US + 480 UK, KD 44
-- [ ] `/guides/car-rental-cancellation-policies` (Enterprise 2,400, Hertz 1,300): only if the hotel hub ranks
+- [x] `/blog/what-is-a-travel-itinerary`: 1,600 (KD 36; an Authority Score 11 site at #5), rising — **done 2026-12-07**
+- [x] `/blog/find-itinerary-without-confirmation-email`: 720 US + 480 UK, KD 44 — **done 2026-12-14** (PR pending)
+- [x] `/guides/car-rental-cancellation-policies` (Enterprise 2,400, Hertz 1,300): only if the hotel hub ranks — **done 2026-12-14** as `/blog/car-rental-cancellation-policies` (the hotel hub earns 12.7K impressions a month; PR pending)
+- [x] `/blog/how-early-to-get-to-the-airport` (8,100, KD 35, plus five variants of 3,600–6,600) and `/blog/what-happens-if-you-miss-your-flight` (3,600, KD 21) — **done 2026-12-14** (PR pending)
 - [x] Market the smaller unmarketed features on `/features`: boarding-pass scanning, free check-in reminders, multi-currency trip budgets ("trip budget app" 140), trip countdown (110), Android flight widget. These searches are too small for their own pages. — **done 2026-10-05** (PR #40 put all 13 features, labelled Free or Pro, on /features)
+
+## Next (from the 2026-12-14 review)
+
+- [ ] **After 2027-01-07** (R9 window of the 2026-12-07 changes closes): CTR work on "i94 travel history" (2,854 impressions, 0.2% CTR, `/blog/how-to-find-your-travel-history`), "wanderlog vs tripit" (2,012 impressions, 0 clicks) and "wanderlog cost" (770 impressions, position 4.9, `/blog/wanderlog-vs-tripit`).
+- [ ] **2027-01-15:** score the four 2026-12-14 guides. If the airport post climbs, add sibling answers in the same cluster (carry-on rules, connection times).
+- [ ] **More single-job tools.** The three calculators doubled or tripled clicks in two weeks; they are the site's biggest source of growth.
+- [ ] **Search Console:** request indexing for the four 2026-12-14 URLs after merge.
 
 ## Answer engines and agents (ongoing)
 

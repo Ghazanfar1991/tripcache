@@ -9,7 +9,7 @@ export const metadata: BlogFrontmatter = {
   description:
     "Ask Siri for your flight time, gate, baggage belt, hotel or rental car with TripCache. Every phrase, why you say the app's name, and free Shortcuts.",
   date: "2026-10-29",
-  updatedAt: "2026-11-01",
+  updatedAt: "2026-12-14",
   author: "TripCache Editorial Team",
   readTime: "7 min read",
   category: "Guide",
@@ -79,6 +79,8 @@ Siri matches the flight by destination city, airport code, flight number or airl
 - "Ask TripCache what gate I'm at."
 
 If the airline hasn't announced the gate, Siri says so: "The gate for QF 9401 to Melbourne isn't announced yet."
+
+The gate deadline is usually 15 to 45 minutes before departure, depending on the airline and route. [How early to get to the airport](/blog/how-early-to-get-to-the-airport) lists the check-in, bag and gate cutoffs, and [what happens if you miss your flight](/blog/what-happens-if-you-miss-your-flight) covers what to do if you don't make it.
 
 ### Baggage belt after landing
 

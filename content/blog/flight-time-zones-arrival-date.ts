@@ -9,6 +9,7 @@ export const metadata: BlogFrontmatter = {
   description:
     "Check flight time zones, +1 arrival dates, midnight departures, and calendar settings with a worked example and a practical itinerary checklist.",
   date: "2026-10-05",
+  updatedAt: "2026-12-14",
   author: "TripCache Editorial Team",
   readTime: "7 min read",
   category: "Travel Planning",
@@ -118,6 +119,8 @@ Work forward from the confirmed local arrival date. This check catches the conse
 Keep the flight confirmation and revised messages together so you can see which version is current. The [offline travel document checklist](/blog/save-travel-documents-offline) explains how to make those records available when your phone has no connection.
 
 ## Your Final Date-and-Time Check
+
+For the outbound trip, the same local-time logic decides when to leave home. [How early to get to the airport](/blog/how-early-to-get-to-the-airport) works back from your departure time through the airline's check-in, bag and gate deadlines.
 
 Before departure, read each flight entry aloud in this form: “Leave this airport on this date at this local time; arrive at that airport on that date at that local time.” Then compare the first hotel night and transfer with the arrival entry.
 

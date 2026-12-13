@@ -9,7 +9,7 @@ export const metadata: BlogFrontmatter = {
   description:
     "Track rental car pickup details, free-cancellation deadlines, prepaid rates, receipts, and travel expense records with a reminder workflow.",
   date: "2026-05-18",
-  updatedAt: "2026-10-05",
+  updatedAt: "2026-12-14",
   author: "TripCache Editorial Team",
   readTime: "8 min read",
   category: "Guide",
@@ -58,6 +58,8 @@ Add these details to TripCache:
 - Receipt or rental agreement.
 
 ## Reminder Timing for Rental Cars
+
+The deadline itself comes from your booking terms, and it differs a lot between pay-later and prepaid rates. Our [car rental cancellation policies guide](/blog/car-rental-cancellation-policies) compares Enterprise, Hertz, Avis, Sixt and the booking sites.
 
 TripCache can remind you seven days, two days, or one day before the cancellation deadline, or on the day. Set reminders based on trip risk:
 

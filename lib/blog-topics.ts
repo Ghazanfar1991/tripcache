@@ -14,6 +14,7 @@ export const blogTopics: BlogTopic[] = [
     description: "Bring bookings together, understand flight dates, and start with a useful trip template.",
     slugs: [
       "what-is-a-travel-itinerary",
+      "find-itinerary-without-confirmation-email",
       "flight-time-zones-arrival-date",
       "travel-itinerary-template-2026",
       "travel-booking-organizer-app-2026",
@@ -27,6 +28,7 @@ export const blogTopics: BlogTopic[] = [
     description: "Check refundable-booking cutoffs and plan reminders for hotels, rental cars, and tickets.",
     slugs: [
       "hotel-cancellation-policies",
+      "car-rental-cancellation-policies",
       "hotel-cancellation-reminder-app-2026",
       "rental-car-cancellation-reminder-app-2026",
     ],
@@ -35,9 +37,11 @@ export const blogTopics: BlogTopic[] = [
   {
     id: "travel-documents",
     title: "Get your documents ready",
-    description: "Keep the files you need within reach and check what will work without a connection.",
+    description: "Keep the files you need within reach, know when to leave for the airport, and what to do if a flight goes wrong.",
     slugs: [
       "save-travel-documents-offline",
+      "how-early-to-get-to-the-airport",
+      "what-happens-if-you-miss-your-flight",
       "how-to-find-your-travel-history",
       "best-travel-document-organizer-app-2026",
       "organize-travel-confirmation-emails-2026",

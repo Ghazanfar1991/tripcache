@@ -88,6 +88,7 @@ export const featurePages: SeoLandingPage[] = [
     internalLinks: [
       { href: "/features/cancellation-reminders", label: "Cancellation reminders" },
       { href: "/blog/organize-travel-confirmation-emails-2026", label: "Confirmation email guide" },
+      { href: "/blog/find-itinerary-without-confirmation-email", label: "Find a lost booking" },
       { href: "/blog/sync-travel-itinerary-to-calendar", label: "Sync trips to your calendar" },
     ],
     resourceCta: {
@@ -166,6 +167,7 @@ export const featurePages: SeoLandingPage[] = [
       { href: "/tools/hotel-cancellation-deadline-calculator", label: "Deadline calculator" },
       { href: "/blog/hotel-cancellation-reminder-app-2026", label: "Hotel reminder guide" },
       { href: "/blog/hotel-cancellation-policies", label: "Hotel cancellation policies" },
+      { href: "/blog/car-rental-cancellation-policies", label: "Car rental cancellation policies" },
     ],
     resourceCta: {
       href: "/tools/hotel-cancellation-deadline-calculator",

@@ -9,6 +9,7 @@ export const metadata: BlogFrontmatter = {
   description:
     "Save travel documents offline on iPhone and Android, check which tickets need a wallet or app, and test your files in airplane mode before departure.",
   date: "2026-10-05",
+  updatedAt: "2026-12-14",
   author: "TripCache Editorial Team",
   readTime: "7 min read",
   category: "Travel Tips",
@@ -122,6 +123,8 @@ Offline access still depends on having a working device. Keep a small backup of 
 Keep sensitive document copies out of public links and broadly shared trip folders. Give each person the information they need for their part of the journey. The [travel privacy checklist](/blog/privacy-and-security) explains what to review before putting personal documents in a travel service.
 
 You can organize the trip using [TripCache's post-booking workflow](/) or another system that fits your needs. Run the same offline check on the actual files and device you intend to carry; do not assume that a document attachment or a cloud backup guarantees offline access.
+
+On the day of the flight, the airline's check-in and bag-drop cutoffs set the latest time you can arrive; [how early to get to the airport](/blog/how-early-to-get-to-the-airport) lists them by airline and airport.
 
 Once the documents open, the accepted tickets are ready, and the arrival details are current, keep that checked set easy to find. Recheck after a material booking change and before each journey that depends on newly issued tickets.
 `
