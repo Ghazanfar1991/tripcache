@@ -76,3 +76,13 @@ Generated 2026-10-29 with the OpenAI image tool via Codex (`codex-imagegen` skil
 | `public/blog-media/blog-cover-missed-flight.webp` | Cover: a blank boarding-pass card on an empty gate seat, a paper plane taking off in the distance and a dotted arrow to a second plane at the next gate | Same as above |
 | `public/blog-media/blog-cover-car-rental-cancellation-policies.webp` | Cover: a small rental car with a key and blank tag beside a desk calendar with one day circled and an alarm clock | Same as above |
 | `public/blog-media/blog-cover-find-itinerary-without-email.webp` | Cover: a magnifying glass over a stack of envelopes revealing an itinerary card, with a trail of map pins to an open travel folder | Same as above |
+
+## 2026-12-14 additions (passenger rights)
+
+| File | Concept / source | How |
+| --- | --- | --- |
+| `public/blog-media/blog-cover-lost-luggage.webp` | Cover: an empty baggage carousel with a blank luggage tag under a magnifying glass, and a dotted path from a small suitcase to a service desk with a bell | OpenAI image generation via Codex (`codex-imagegen` skill, default model), 1536×1024 PNG center-cropped to 1200×630 WebP; missed-flight and airport covers as style references |
+| `public/blog-media/blog-cover-flight-cancelled-rights.webp` | Cover: a departure board with one row turned coral, a paper plane on the ground with a dotted line to a plane in the air, a shield with a tick and a stack of receipts | Same as above; missed-flight and car-rental covers as style references |
+| `public/blog-media/flight-cancelled-deadlines.svg` | Diagram: what to do after a cancellation and the refund and claim deadlines (US, EU, UK, Canada) | Drawn as SVG by hand from the sourced facts in the post; no generated imagery |
+| `public/blog-media/lost-luggage-deadlines.svg` | Diagram: report before leaving the baggage hall, then the 7-day, 21-day and 2-year deadlines | Same as above |
+| `public/blog-media/lost-luggage-what-to-get.svg` | Diagram: file reference and bag tag number formats (example values) and a checklist for the baggage desk | Same as above; example values only (WorldTracer file reference and IATA bag tag formats) |

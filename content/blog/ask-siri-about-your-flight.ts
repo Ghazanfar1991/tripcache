@@ -90,6 +90,8 @@ After landing, the card switches to the arrival view: "TK 1 has landed in London
 
 ![Siri answering that TK 1 has landed in London and the bags are on belt 7, with a card showing baggage belt 7, terminal 2 and the local time](/blog-media/siri-baggage-belt-card.webp 506x330 "After landing, the card shows the baggage belt, terminal and local time.")
 
+If your bag doesn't come out on that belt, report it before you leave the baggage hall: [what to do when your luggage is lost](/blog/lost-luggage-what-to-do) has the steps and deadlines.
+
 ### Hotel, rental car and the rest of the trip
 
 - "Where am I staying in TripCache?"

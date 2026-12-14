@@ -121,7 +121,7 @@ TripCache keeps the details you need on the morning of the flight in one screen:
 
 ## If you do run late
 
-Call or message your airline as soon as you know you'll miss a cutoff. Many will move you to a later flight, sometimes for a fee, if you contact them before departure. Don't simply fail to show up: Delta and United, among others, may then cancel the rest of your booking, including the return. [What happens if you miss your flight](/blog/what-happens-if-you-miss-your-flight) explains your options step by step.
+Call or message your airline as soon as you know you'll miss a cutoff. Many will move you to a later flight, sometimes for a fee, if you contact them before departure. Don't simply fail to show up: Delta and United, among others, may then cancel the rest of your booking, including the return. [What happens if you miss your flight](/blog/what-happens-if-you-miss-your-flight) explains your options step by step, and if the airline cancels the flight, see [your rights when a flight is cancelled](/blog/flight-cancelled-what-are-my-rights).
 
 ## Conclusion
 

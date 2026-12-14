@@ -90,7 +90,7 @@ It depends on which 24 hours you mean:
 
 ## What happens if you don't cancel
 
-A rental you don't pick up and don't cancel is a **no-show**. For prepaid bookings, Hertz, Avis, Budget, Thrifty and Sixt keep the whole payment, while Enterprise and Alamo charge a $100 fee and refund the rest. For pay-later bookings, several companies charge the card you booked with: Avis $75 and Alamo $50, while Hertz and Sixt say a no-show fee may apply. A two-minute cancellation is always cheaper.
+A rental you don't pick up and don't cancel is a **no-show**. For prepaid bookings, Hertz, Avis, Budget, Thrifty and Sixt keep the whole payment, while Enterprise and Alamo charge a $100 fee and refund the rest. For pay-later bookings, several companies charge the card you booked with: Avis $75 and Alamo $50, while Hertz and Sixt say a no-show fee may apply. A two-minute cancellation is always cheaper. If your flight is cancelled, change or cancel the car before pickup, then see [your rights when a flight is cancelled](/blog/flight-cancelled-what-are-my-rights).
 
 ## How to avoid paying a cancellation fee
 
