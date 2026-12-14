@@ -27,7 +27,7 @@ export const metadata: BlogFrontmatter = {
 
 export const body = String.raw`# What Happens If You Miss Your Flight? What to Do, Fees and Your Rights
 
-**Quick answer:** if you miss a flight through your own lateness, the airline doesn't have to hold the plane or rebook you for free. Many will put you on a later flight or on standby, sometimes for a fee or a fare difference, **if you contact them straight away**. If you simply don't show up, the airline can cancel the rest of your booking, including your return flight, and on a basic or non-refundable fare you may lose the ticket's value. If the **airline** caused you to miss it, for example a delayed first flight on the same booking, it rebooks you at no extra cost, and in the EU and UK you may be owed compensation.
+**Quick answer:** if you miss a flight through your own lateness, the airline doesn't have to hold the plane or rebook you for free. Many will put you on a later flight or on standby, sometimes for a fee or a fare difference, **if you contact them straight away**. If you simply don't show up, the airline can cancel the rest of your booking, including your return flight, and on a basic or non-refundable fare you may lose the ticket's value. If the **airline** caused you to miss it, for example a delayed first flight on the same booking, it rebooks you at no extra cost, and on flights covered by EU or UK rules you may be owed compensation.
 
 ## What to do the moment you know you'll miss it
 
@@ -76,7 +76,13 @@ Here, who caused the delay and how you booked matter more than anything else.
 
 ## Compensation in the EU and the UK
 
-If you reach your **final destination** 3 or more hours late because of something the airline controls, EU and UK rules set fixed compensation. A missed connection counts if both flights are on one booking.
+These rules only cover some flights, so check yours first:
+
+- **EU rules (EU261)** cover flights that leave an EU airport, on any airline, and flights into the EU on an EU airline. Iceland, Norway and Switzerland apply them too.
+- **UK rules (UK261)** cover flights that leave a UK airport, on any airline, and flights into the UK on a UK airline. They also cover flights into the UK on an EU airline when the flight comes from outside the EU.
+- **Not covered:** a US domestic trip, or a flight into the EU or the UK on an airline from elsewhere, for example a US airline flying New York to Paris. There, the airline's own conditions of carriage and the US rules above apply.
+
+On a covered flight, if you reach your **final destination** 3 or more hours late because of something the airline controls, EU and UK rules set fixed compensation. A missed connection counts if both flights are on one booking.
 
 | Flight distance | EU (EU261) | UK (UK261) |
 |---|---|---|
@@ -102,7 +108,7 @@ TripCache handles the reminders for you. On the free Basic plan it alerts you 48
 
 ## Conclusion
 
-If you're going to miss a flight, contact the airline before it leaves: that keeps your return flight safe and gives you the best chance of a free or cheap seat on a later one. If the airline caused the miss on a single booking, it owes you a new flight, and in the EU or UK possibly compensation. If you booked separate tickets or a basic fare, the risk is yours, so build in time.
+If you're going to miss a flight, contact the airline before it leaves: that keeps your return flight safe and gives you the best chance of a free or cheap seat on a later one. If the airline caused the miss on a single booking, it owes you a new flight, and on flights covered by EU or UK rules possibly compensation. If you booked separate tickets or a basic fare, the risk is yours, so build in time.
 
 To get check-in reminders and keep every flight's details in one place, [download TripCache](/download).
 `
@@ -131,7 +137,7 @@ export const faq: BlogFaq[] = [
   {
     question: "Can I get compensation if I miss my flight?",
     answer:
-      "Not if you missed it yourself. EU and UK rules pay compensation of up to 600 euros or 520 pounds only when the airline is responsible and you reach your final destination 3 or more hours late, including after a missed connection on a single booking.",
+      "Not if you missed it yourself. On flights the EU and UK rules cover, such as flights leaving an EU or UK airport, they pay compensation of up to 600 euros or 520 pounds only when the airline is responsible and you reach your final destination 3 or more hours late, including after a missed connection on a single booking.",
   },
   {
     question: "Can I still use my ticket if I miss my flight?",
