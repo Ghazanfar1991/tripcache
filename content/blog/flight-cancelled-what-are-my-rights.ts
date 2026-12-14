@@ -65,7 +65,7 @@ export const body = String.raw`# Flight Cancelled? Your Rights and What to Do, S
 
 ## United States: refunds, not compensation
 
-**Refunds.** Since October 2024, US airlines must refund you automatically when your flight is cancelled or significantly changed and you turn down, or aren't offered, another flight. A **significant change** means leaving more than 3 hours earlier or arriving more than 3 hours later on a domestic flight (6 hours on an international one), a different airport, more connections, or a lower class of service.
+**Refunds.** Since October 2024, US airlines must refund you automatically when your flight is cancelled or significantly changed and you turn down, or aren't offered, another flight. A **significant change** means leaving 3 hours or more earlier or arriving 3 hours or more later on a domestic flight (6 hours or more on an international one), a different airport, more connections, or a lower class of service.
 
 - The refund covers **any fare**, including basic economy and non-refundable tickets.
 - It's due within **7 business days** if you paid by card, and **20 calendar days** otherwise.
@@ -130,7 +130,12 @@ Canada's Air Passenger Protection Regulations depend on the cause:
 - **Within its control but needed for safety:** rebooking or a refund, no compensation.
 - **Outside its control** (weather, for example): rebooking or a refund only.
 
-**Rebooking.** A large airline must rebook you on its own or a partner's flight leaving within 9 hours. If it can't, it must put you on any airline's flight within 48 hours. If that doesn't suit you, you can take a refund, paid to your original payment method within 30 days.
+**Rebooking.** The rule depends on the cause too:
+
+- **Within the airline's control** (safety included): a large airline must rebook you on its own or a partner's flight leaving within 9 hours. If it can't, it must put you on any airline's flight within 48 hours.
+- **Outside its control:** a large airline must rebook you on its own or a partner's flight leaving within 48 hours. Only if it can't do that can you ask for a refund or a flight on another airline.
+
+When the airline caused it and the new flight doesn't suit you, you can take a refund instead. Refunds go to your original payment method within 30 days.
 
 **Compensation** depends on how late you reach your destination:
 
