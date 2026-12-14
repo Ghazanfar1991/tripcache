@@ -9,7 +9,7 @@ export const metadata: BlogFrontmatter = {
   description:
     "Use a travel booking organizer app to keep flights, hotels, rental cars, activities, tickets, documents, notes, and reminders in one itinerary.",
   date: "2026-05-18",
-  updatedAt: "2026-10-05",
+  updatedAt: "2026-12-14",
   author: "TripCache Editorial Team",
   readTime: "10 min read",
   category: "Guide",
@@ -60,7 +60,7 @@ Email makes you answer the same questions again and again:
 - Which document has the ticket QR code?
 - What time is the cancellation deadline?
 
-TripCache solves this by turning bookings into structured trip items. Instead of searching for the right email, you open the trip and see the bookings in context.
+TripCache solves this by turning bookings into structured trip items. Instead of searching for the right email, you open the trip and see the bookings in context. If a confirmation has already gone missing, [how to find your itinerary without the confirmation email](/blog/find-itinerary-without-confirmation-email) covers the lookups for Expedia, Booking.com and the main airlines.
 
 ## A Better Workflow for Every Trip
 

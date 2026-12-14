@@ -67,3 +67,22 @@ Generated 2026-10-29 with the OpenAI image tool via Codex (`codex-imagegen` skil
 | --- | --- | --- |
 | `public/blog-media/blog-cover-what-is-a-travel-itinerary.webp` | Cover: a folded paper timeline with a plane, hotel key, train, map pin and suitcase placed along it in order | OpenAI image generation via Codex (`codex-imagegen` skill, default model), 1536×1024 PNG cropped to 1200×630 WebP; Wanderlog-vs-TripIt and Claude-connectors covers as style references |
 | `public/blog-media/blog-cover-chatgpt-travel-apps.webp` | Cover: a speech bubble with square tiles (plane, bed, cutlery, ticket) docked in slots and a suitcase tile arriving | Same as above; Claude-connectors and connect-ChatGPT/Claude covers as style references |
+
+## 2026-12-14 additions
+
+| File | Concept / source | How |
+| --- | --- | --- |
+| `public/blog-media/blog-cover-how-early-to-get-to-the-airport.webp` | Cover: a suitcase with a clock face at the start of a winding path past a bag-drop counter, a security arch and a gate door to a waiting plane | OpenAI image generation via Codex (`codex-imagegen` skill, default model), 1536×1024 PNG center-cropped to 1200×630 WebP; what-is-a-travel-itinerary and hotel-cancellation covers as style references |
+| `public/blog-media/blog-cover-missed-flight.webp` | Cover: a blank boarding-pass card on an empty gate seat, a paper plane taking off in the distance and a dotted arrow to a second plane at the next gate | Same as above |
+| `public/blog-media/blog-cover-car-rental-cancellation-policies.webp` | Cover: a small rental car with a key and blank tag beside a desk calendar with one day circled and an alarm clock | Same as above |
+| `public/blog-media/blog-cover-find-itinerary-without-email.webp` | Cover: a magnifying glass over a stack of envelopes revealing an itinerary card, with a trail of map pins to an open travel folder | Same as above |
+
+## 2026-12-14 additions (passenger rights)
+
+| File | Concept / source | How |
+| --- | --- | --- |
+| `public/blog-media/blog-cover-lost-luggage.webp` | Cover: an empty baggage carousel with a blank luggage tag under a magnifying glass, and a dotted path from a small suitcase to a service desk with a bell | OpenAI image generation via Codex (`codex-imagegen` skill, default model), 1536×1024 PNG center-cropped to 1200×630 WebP; missed-flight and airport covers as style references |
+| `public/blog-media/blog-cover-flight-cancelled-rights.webp` | Cover: a departure board with one row turned coral, a paper plane on the ground with a dotted line to a plane in the air, a shield with a tick and a stack of receipts | Same as above; missed-flight and car-rental covers as style references |
+| `public/blog-media/flight-cancelled-deadlines.svg` | Diagram: what to do after a cancellation and the refund and claim deadlines (US, EU, UK, Canada) | Drawn as SVG by hand from the sourced facts in the post; no generated imagery |
+| `public/blog-media/lost-luggage-deadlines.svg` | Diagram: report before leaving the baggage hall, then the 7-day, 21-day and 2-year deadlines | Same as above |
+| `public/blog-media/lost-luggage-what-to-get.svg` | Diagram: file reference and bag tag number formats (example values) and a checklist for the baggage desk | Same as above; example values only (WorldTracer file reference and IATA bag tag formats) |

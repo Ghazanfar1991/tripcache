@@ -9,7 +9,7 @@ export const metadata: BlogFrontmatter = {
   description:
     "Ask Siri for your flight time, gate, baggage belt, hotel or rental car with TripCache. Every phrase, why you say the app's name, and free Shortcuts.",
   date: "2026-10-29",
-  updatedAt: "2026-11-01",
+  updatedAt: "2026-12-14",
   author: "TripCache Editorial Team",
   readTime: "7 min read",
   category: "Guide",
@@ -80,6 +80,8 @@ Siri matches the flight by destination city, airport code, flight number or airl
 
 If the airline hasn't announced the gate, Siri says so: "The gate for QF 9401 to Melbourne isn't announced yet."
 
+The gate deadline is usually 15 to 45 minutes before departure, depending on the airline and route. [How early to get to the airport](/blog/how-early-to-get-to-the-airport) lists the check-in, bag and gate cutoffs, and [what happens if you miss your flight](/blog/what-happens-if-you-miss-your-flight) covers what to do if you don't make it.
+
 ### Baggage belt after landing
 
 - "Where are my bags in TripCache?"
@@ -87,6 +89,8 @@ If the airline hasn't announced the gate, Siri says so: "The gate for QF 9401 to
 After landing, the card switches to the arrival view: "TK 1 has landed in London. Your bags are on belt 7."
 
 ![Siri answering that TK 1 has landed in London and the bags are on belt 7, with a card showing baggage belt 7, terminal 2 and the local time](/blog-media/siri-baggage-belt-card.webp 506x330 "After landing, the card shows the baggage belt, terminal and local time.")
+
+If your bag doesn't come out on that belt, report it before you leave the baggage hall: [what to do when your luggage is lost](/blog/lost-luggage-what-to-do) has the steps and deadlines.
 
 ### Hotel, rental car and the rest of the trip
 

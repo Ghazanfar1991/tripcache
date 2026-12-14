@@ -34,10 +34,22 @@ import * as TripitClaudeChatgpt from "@/content/blog/does-tripit-work-with-claud
 import * as BestClaudeTravelConnectors from "@/content/blog/best-claude-connectors-for-travel"
 import * as WhatIsTravelItinerary from "@/content/blog/what-is-a-travel-itinerary"
 import * as BestChatgptTravelApps from "@/content/blog/best-chatgpt-apps-for-travel"
+import * as LostLuggage from "@/content/blog/lost-luggage-what-to-do"
+import * as FlightCancelledRights from "@/content/blog/flight-cancelled-what-are-my-rights"
+import * as HowEarlyAirport from "@/content/blog/how-early-to-get-to-the-airport"
+import * as MissedFlight from "@/content/blog/what-happens-if-you-miss-your-flight"
+import * as CarRentalCancellationPolicies from "@/content/blog/car-rental-cancellation-policies"
+import * as FindItineraryWithoutEmail from "@/content/blog/find-itinerary-without-confirmation-email"
 
 type BlogPostModule = { metadata: BlogFrontmatter; body: string; faq?: BlogFaq[] }
 
 const rawPosts: BlogPostModule[] = [
+  LostLuggage,
+  FlightCancelledRights,
+  HowEarlyAirport,
+  MissedFlight,
+  CarRentalCancellationPolicies,
+  FindItineraryWithoutEmail,
   BestChatgptTravelApps,
   WhatIsTravelItinerary,
   BestClaudeTravelConnectors,
