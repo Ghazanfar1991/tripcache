@@ -37,11 +37,13 @@ export const blogTopics: BlogTopic[] = [
   {
     id: "travel-documents",
     title: "Get your documents ready",
-    description: "Keep the files you need within reach, know when to leave for the airport, and what to do if a flight goes wrong.",
+    description: "Keep the files you need within reach, know when to leave for the airport, and what to do if a flight is cancelled or a bag goes missing.",
     slugs: [
       "save-travel-documents-offline",
       "how-early-to-get-to-the-airport",
       "what-happens-if-you-miss-your-flight",
+      "flight-cancelled-what-are-my-rights",
+      "lost-luggage-what-to-do",
       "how-to-find-your-travel-history",
       "best-travel-document-organizer-app-2026",
       "organize-travel-confirmation-emails-2026",

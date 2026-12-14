@@ -11,7 +11,7 @@ export function renderMarkdown(markdown: string, options: RenderMarkdownOptions 
   const lines = markdown.replace(/\r\n/g, "\n").split("\n")
   const elements: ReactNode[] = []
   let keyIndex = 0
-  let listBuffer: { ordered: boolean; items: string[] } | null = null
+  let listBuffer: { ordered: boolean; items: string[]; start?: number } | null = null
   let quoteBuffer: string[] = []
   let tableBuffer: string[] = []
   let codeBuffer: string[] | null = null
@@ -32,7 +32,7 @@ export function renderMarkdown(markdown: string, options: RenderMarkdownOptions 
 
     elements.push(
       listBuffer.ordered ? (
-        <ol key={nextKey()} className="mb-7 list-decimal space-y-2.5 ps-6 marker:font-semibold marker:text-tc-violet marker:tabular-nums">
+        <ol key={nextKey()} start={listBuffer.start && listBuffer.start !== 1 ? listBuffer.start : undefined} className="mb-7 list-decimal space-y-2.5 ps-6 marker:font-semibold marker:text-tc-violet marker:tabular-nums">
           {items}
         </ol>
       ) : (
@@ -44,13 +44,31 @@ export function renderMarkdown(markdown: string, options: RenderMarkdownOptions 
     listBuffer = null
   }
 
+  // "> [!WARNING]" and "> [!TIP]" as the first quote line turn the callout amber or green;
+  // a plain ">" quote keeps the violet note style.
+  const CALLOUT_TONES = {
+    note: "border-[#e4dcff] bg-[#f7f5ff] shadow-[0_1px_2px_rgba(14,14,14,0.03),0_24px_48px_-36px_rgba(45,27,87,0.35)]",
+    warning:
+      "border-[#fcd9b6] border-l-[6px] border-l-[#e8590c] bg-[#fff7ed] shadow-[0_1px_2px_rgba(14,14,14,0.03),0_24px_48px_-36px_rgba(181,71,8,0.35)]",
+    tip: "border-[#b7ebcf] border-l-[6px] border-l-[#12b76a] bg-[#f0fbf5] shadow-[0_1px_2px_rgba(14,14,14,0.03),0_24px_48px_-36px_rgba(18,120,80,0.3)]",
+  } as const
+
   const flushQuote = () => {
     if (!quoteBuffer.length) return
+    let tone: keyof typeof CALLOUT_TONES = "note"
+    const marker = quoteBuffer[0].match(/^\[!(WARNING|TIP)\]\s*/i)
+    if (marker) {
+      tone = marker[1].toLowerCase() as "warning" | "tip"
+      // Text after the marker is the callout's title: "> [!WARNING] Report it now".
+      const title = quoteBuffer[0].slice(marker[0].length).trim()
+      if (title) quoteBuffer[0] = title.startsWith("**") ? title : `**${title}**`
+      else quoteBuffer.shift()
+    }
     const html = quoteBuffer.map((line) => formatInline(line)).join("<br />")
     elements.push(
       <blockquote
         key={nextKey()}
-        className="relative my-9 min-w-0 overflow-hidden break-words rounded-[22px] border border-[#e4dcff] bg-[#f7f5ff] px-6 py-5 text-[16px] leading-[1.8] text-tc-ink-2 shadow-[0_1px_2px_rgba(14,14,14,0.03),0_24px_48px_-36px_rgba(45,27,87,0.35)] [overflow-wrap:anywhere] sm:px-7 sm:py-6 sm:text-[17px] [&>strong:first-child]:mb-1 [&>strong:first-child]:inline-block [&>strong:first-child]:font-tc-display [&>strong:first-child]:text-[19px] [&>strong:first-child]:font-semibold [&>strong:first-child]:tracking-[-0.01em] [&>strong:first-child]:text-tc-ink"
+        className={`relative my-9 min-w-0 overflow-hidden break-words rounded-[22px] border px-6 py-5 text-[16px] leading-[1.8] text-tc-ink-2 [overflow-wrap:anywhere] sm:px-7 sm:py-6 sm:text-[17px] [&>strong:first-child]:mb-1 [&>strong:first-child]:inline-block [&>strong:first-child]:font-tc-display [&>strong:first-child]:text-[19px] [&>strong:first-child]:font-semibold [&>strong:first-child]:tracking-[-0.01em] [&>strong:first-child]:text-tc-ink ${CALLOUT_TONES[tone]}`}
         dangerouslySetInnerHTML={{ __html: html }}
       />,
     )
@@ -292,7 +310,8 @@ export function renderMarkdown(markdown: string, options: RenderMarkdownOptions 
       flushQuote()
       if (!listBuffer || !listBuffer.ordered) {
         flushList()
-        listBuffer = { ordered: true, items: [] }
+        // A list that starts at 7 keeps counting from 7 (steps split by a heading).
+        listBuffer = { ordered: true, items: [], start: Number(trimmed.match(/^\d+/)?.[0] ?? 1) }
       }
       listBuffer.items.push(trimmed.replace(/^\d+\.\s+/, ""))
       continue
@@ -321,7 +340,10 @@ export function renderMarkdown(markdown: string, options: RenderMarkdownOptions 
             height={height ? Number(height) : undefined}
             loading="lazy"
             decoding="async"
-            className="mx-auto h-auto max-h-[760px] w-auto max-w-full rounded-[18px] border border-tc-line bg-tc-mist object-contain"
+            className={`mx-auto h-auto w-auto max-w-full rounded-[18px] border border-tc-line bg-tc-mist object-contain ${
+              // Tall SVG diagrams keep their full size; the height cap is for phone screenshots.
+              src.endsWith(".svg") ? "" : "max-h-[760px]"
+            }`}
           />
           {caption ? (
             <figcaption

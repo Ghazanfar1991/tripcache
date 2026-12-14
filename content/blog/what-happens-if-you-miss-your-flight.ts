@@ -72,7 +72,7 @@ Here, who caused the delay and how you booked matter more than anything else.
 
 **On separate tickets (a self-transfer).** The second airline has no obligation to you. The UK Civil Aviation Authority says that if you booked the flights separately, you don't have a statutory right to care, compensation or onward transport. Leave a big gap between separate tickets: the [layover calculator](/tools/layover-calculator) gives a rough estimate of the time a connection needs.
 
-**Refunds instead of rebooking.** Under the DOT's refund rule, if a US flight is cancelled or significantly changed (arriving 3 or more hours late on a domestic flight, or 6 or more on an international one) and you don't accept a rebooking or other offer, you're owed a refund to your original payment method. You're not entitled to a refund if you accept the rebooked flight.
+**Refunds instead of rebooking.** Under the DOT's refund rule, if a US flight is cancelled or significantly changed (arriving 3 or more hours late on a domestic flight, or 6 or more on an international one) and you don't accept a rebooking or other offer, you're owed a refund to your original payment method. You're not entitled to a refund if you accept the rebooked flight. If the airline cancelled your flight outright, see [your rights when a flight is cancelled](/blog/flight-cancelled-what-are-my-rights).
 
 ## Compensation in the EU and the UK
 

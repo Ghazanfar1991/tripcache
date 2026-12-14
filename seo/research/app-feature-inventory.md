@@ -134,3 +134,5 @@ Source: `trip-cache-app` at `a136e4a` (2 Nov 2026). The app paywall copy (`compo
 ## 2026-12-14: Basic has an active-trip limit again
 
 - **Trips on Basic:** the 2026-11-30 plan rollout (`trip-cache-app`, `supabase/migrations/20261130010000_plan_rollout_v1.sql`) adds a per-tier `active_trips` limit, read from server config and enforced when `trip_mode` is `enforce` (`components/AddTripModal.tsx`). The site has said "up to 3 active trips at a time (past trips don't count)" on Basic since PR #62, and Lifetime and Pro have unlimited trips. This replaces "unlimited trips and bookings" for Basic in the 2026-11-04 section. If the owner changes the free limit in config, change `/pricing`, `app/layout.tsx` and the template pages with it.
+
+- **Live flight alerts include cancellations (Pro).** `supabase/functions/_shared/flight-tracking.ts` sends "has been cancelled", "may be cancelled" and "has been diverted" status alerts with no time window (added 2026-10-17, `a22ed17`). Pages may say Pro alerts cover cancellations.
