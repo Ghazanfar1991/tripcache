@@ -1,13 +1,20 @@
 {
   "source": "Search Console URL Inspection API",
-  "generatedAt": "2026-12-13T23:28:40.390Z",
-  "sitemapUrls": 68,
-  "indexed": 68,
-  "notIndexed": 0,
+  "generatedAt": "2026-12-15T04:24:11.740Z",
+  "sitemapUrls": 74,
+  "indexed": 73,
+  "notIndexed": 1,
   "byCoverageState": {
-    "Submitted and indexed": 68
+    "Submitted and indexed": 73,
+    "Crawled - currently not indexed": 1
   },
-  "issues": [],
+  "issues": [
+    {
+      "path": "/blog/what-happens-if-you-miss-your-flight",
+      "kind": "not-indexed",
+      "detail": "Crawled - currently not indexed"
+    }
+  ],
   "sitemaps": [
     {
       "path": "https://trip-cache.com/sitemap.xml",
@@ -31,6 +38,25 @@
     }
   ],
   "pages": [
+    {
+      "path": "/blog/what-happens-if-you-miss-your-flight",
+      "verdict": "NEUTRAL",
+      "coverageState": "Crawled - currently not indexed",
+      "indexed": false,
+      "lastCrawlTime": "2026-12-15T04:20:21Z",
+      "googleCanonical": null,
+      "userCanonical": null,
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "crawledAs": "MOBILE",
+      "referringUrls": [
+        "/blog/flight-cancelled-what-are-my-rights"
+      ],
+      "richResults": null,
+      "firstSeenAt": "2026-12-15T04:20:37.177Z",
+      "indexedSince": null
+    },
     {
       "path": "/",
       "verdict": "PASS",
@@ -152,7 +178,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-12-08T10:11:04Z",
+      "lastCrawlTime": "2026-12-12T15:04:04Z",
       "googleCanonical": "https://trip-cache.com/ai-agents/claude",
       "userCanonical": "https://trip-cache.com/ai-agents/claude",
       "robotsTxtState": "ALLOWED",
@@ -773,8 +799,8 @@
       "crawledAs": "MOBILE",
       "referringUrls": [
         "/blog/flighty-vs-tripcache-2026",
-        "/blog",
-        "/sitemap.xml"
+        "/sitemap.xml",
+        "/blog"
       ],
       "richResults": {
         "verdict": "PASS",
@@ -787,6 +813,33 @@
       },
       "firstSeenAt": "2026-10-04T17:06:38.035Z",
       "indexedSince": "2026-12-02T05:20:27.852Z"
+    },
+    {
+      "path": "/blog/car-rental-cancellation-policies",
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "indexed": true,
+      "lastCrawlTime": "2026-12-15T01:45:09Z",
+      "googleCanonical": "https://trip-cache.com/blog/car-rental-cancellation-policies",
+      "userCanonical": "https://trip-cache.com/blog/car-rental-cancellation-policies",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "referringUrls": [
+        "/blog/flight-cancelled-what-are-my-rights"
+      ],
+      "richResults": {
+        "verdict": "PASS",
+        "items": [
+          {
+            "type": "Breadcrumbs",
+            "issues": []
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-15T04:20:43.305Z",
+      "indexedSince": "2026-12-15T04:20:43.305Z"
     },
     {
       "path": "/blog/connect-chatgpt-claude-to-travel-app",
@@ -841,6 +894,60 @@
       },
       "firstSeenAt": "2026-11-02T17:39:25.913Z",
       "indexedSince": "2026-11-03T15:42:56.494Z"
+    },
+    {
+      "path": "/blog/find-itinerary-without-confirmation-email",
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "indexed": true,
+      "lastCrawlTime": "2026-12-15T02:06:13Z",
+      "googleCanonical": "https://trip-cache.com/blog/find-itinerary-without-confirmation-email",
+      "userCanonical": "https://trip-cache.com/blog/find-itinerary-without-confirmation-email",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "referringUrls": [
+        "/blog/lost-luggage-what-to-do"
+      ],
+      "richResults": {
+        "verdict": "PASS",
+        "items": [
+          {
+            "type": "Breadcrumbs",
+            "issues": []
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-15T04:20:49.430Z",
+      "indexedSince": "2026-12-15T04:20:49.430Z"
+    },
+    {
+      "path": "/blog/flight-cancelled-what-are-my-rights",
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "indexed": true,
+      "lastCrawlTime": "2026-12-15T01:55:41Z",
+      "googleCanonical": "https://trip-cache.com/blog/flight-cancelled-what-are-my-rights",
+      "userCanonical": "https://trip-cache.com/blog/flight-cancelled-what-are-my-rights",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "referringUrls": [
+        "/blog/what-happens-if-you-miss-your-flight"
+      ],
+      "richResults": {
+        "verdict": "PASS",
+        "items": [
+          {
+            "type": "Breadcrumbs",
+            "issues": []
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-15T04:20:24.879Z",
+      "indexedSince": "2026-12-15T04:20:24.879Z"
     },
     {
       "path": "/blog/flight-time-zones-arrival-date",
@@ -977,6 +1084,33 @@
       "indexedSince": "2026-10-04T17:05:24.672Z"
     },
     {
+      "path": "/blog/how-early-to-get-to-the-airport",
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "indexed": true,
+      "lastCrawlTime": "2026-12-15T01:34:37Z",
+      "googleCanonical": "https://trip-cache.com/blog/how-early-to-get-to-the-airport",
+      "userCanonical": "https://trip-cache.com/blog/how-early-to-get-to-the-airport",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "referringUrls": [
+        "/blog/what-happens-if-you-miss-your-flight"
+      ],
+      "richResults": {
+        "verdict": "PASS",
+        "items": [
+          {
+            "type": "Breadcrumbs",
+            "issues": []
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-15T04:20:30.982Z",
+      "indexedSince": "2026-12-15T04:20:30.982Z"
+    },
+    {
       "path": "/blog/how-to-find-your-travel-history",
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -1029,6 +1163,33 @@
       },
       "firstSeenAt": "2026-11-02T17:39:57.690Z",
       "indexedSince": "2026-11-03T15:43:27.818Z"
+    },
+    {
+      "path": "/blog/lost-luggage-what-to-do",
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "indexed": true,
+      "lastCrawlTime": "2026-12-15T01:24:05Z",
+      "googleCanonical": "https://trip-cache.com/blog/lost-luggage-what-to-do",
+      "userCanonical": "https://trip-cache.com/blog/lost-luggage-what-to-do",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "referringUrls": [
+        "/blog/flight-cancelled-what-are-my-rights"
+      ],
+      "richResults": {
+        "verdict": "PASS",
+        "items": [
+          {
+            "type": "Breadcrumbs",
+            "issues": []
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-15T04:20:18.752Z",
+      "indexedSince": "2026-12-15T04:20:18.753Z"
     },
     {
       "path": "/blog/organize-travel-confirmation-emails-2026",
@@ -1416,7 +1577,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-12-03T02:09:06Z",
+      "lastCrawlTime": "2026-12-07T07:01:44Z",
       "googleCanonical": "https://trip-cache.com/features/business-travel-expenses",
       "userCanonical": "https://trip-cache.com/features/business-travel-expenses",
       "robotsTxtState": "ALLOWED",
@@ -1470,7 +1631,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-12-04T19:53:49Z",
+      "lastCrawlTime": "2026-12-14T00:11:35Z",
       "googleCanonical": "https://trip-cache.com/features/email-to-itinerary",
       "userCanonical": "https://trip-cache.com/features/email-to-itinerary",
       "robotsTxtState": "ALLOWED",
@@ -1559,8 +1720,6 @@
       "referringUrls": [
         "/blog/what-is-a-travel-itinerary",
         "/ai-agents/hermes",
-        "/blog/tripcase-shutdown-what-now",
-        "/features/business-travel-expenses",
         "/vn/app/trip-cache-flight-tracker/id6758403056"
       ],
       "richResults": null,
@@ -1666,7 +1825,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-12-11T19:41:38Z",
+      "lastCrawlTime": "2026-12-14T02:41:34Z",
       "googleCanonical": "https://trip-cache.com/tools/flight-arrival-time-calculator",
       "userCanonical": "https://trip-cache.com/tools/flight-arrival-time-calculator",
       "robotsTxtState": "ALLOWED",
@@ -1723,7 +1882,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-12-08T11:26:04Z",
+      "lastCrawlTime": "2026-12-14T17:41:33Z",
       "googleCanonical": "https://trip-cache.com/tools/jet-lag-calculator",
       "userCanonical": "https://trip-cache.com/tools/jet-lag-calculator",
       "robotsTxtState": "ALLOWED",

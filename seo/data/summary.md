@@ -1,26 +1,27 @@
-# TripCache SEO summary — 2026-12-14
+# TripCache SEO summary — 2026-12-15
 
-Generated 2026-12-13T23:28:54.913Z by `npm run seo:feed`. Search Console data lags 3 days; period 2026-11-14 → 2026-12-11.
+Generated 2026-12-15T04:24:21.514Z by `npm run seo:feed`. Search Console data lags 3 days; period 2026-11-15 → 2026-12-12.
 
 ## Data sources
 
 - search-console: **SUCCESS** (fresh) — Search Console API via the repository-scoped short-lived Google token.
-- index-status: **SUCCESS** (fresh) — 68/68 sitemap URLs indexed.
-- ga4-web: **SUCCESS** (fresh) — Store intent 5.1% (70/1379 users, 28 days).
-- site-health: **SUCCESS** (fresh) — 68 sitemap URLs verified; 0 warnings.
+- index-status: **SUCCESS** (fresh) — 73/74 sitemap URLs indexed.
+- ga4-web: **SUCCESS** (fresh) — Store intent 4.8% (70/1449 users, 28 days).
+- site-health: **SUCCESS** (fresh) — 74 sitemap URLs verified; 0 warnings.
 
 ## Google Search, last 28 days
 
 | Clicks | Impressions | CTR | Avg position |
 | ---: | ---: | ---: | ---: |
-| 1208 (+311%) | 163487 (+247%) | 0.7% | 6.9 |
+| 1248 (+307%) | 168804 (+237%) | 0.7% | 6.8 |
 
 Change is versus the previous 28 days.
 
 ## Indexing
 
-68/68 sitemap URLs indexed (checked 2026-12-13).
+73/74 sitemap URLs indexed (checked 2026-12-15).
 
+- `/blog/what-happens-if-you-miss-your-flight` — Crawled - currently not indexed (last crawl 2026-12-15)
 
 Other Search Console issues (structured data, canonicals, fetch, robots, sitemap):
 
@@ -30,48 +31,48 @@ Other Search Console issues (structured data, canonicals, fetch, robots, sitemap
 
 | Page | Clicks | Impr | CTR | Pos | Store-click users |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| `/tools/layover-calculator` | 333 | 27110 | 1.2% | 5.2 | 17 |
-| `/tools/flight-arrival-time-calculator` | 312 | 64724 | 0.5% | 5.8 | 10 |
-| `/blog/how-to-find-your-travel-history` | 130 | 16921 | 0.8% | 8.4 | 4 |
-| `/tools/jet-lag-calculator` | 125 | 9290 | 1.3% | 6.3 | 8 |
-| `/blog/best-claude-connectors-for-travel` | 103 | 1946 | 5.3% | 5.3 | 2 |
-| `/blog/hotel-cancellation-policies` | 37 | 18927 | 0.2% | 7.8 | 0 |
-| `/` | 33 | 1201 | 2.7% | 13.3 | 14 |
-| `/blog/tripcase-shutdown-what-now` | 30 | 2924 | 1.0% | 8.4 | 1 |
-| `/blog/does-tripit-work-with-claude-chatgpt` | 17 | 500 | 3.4% | 4.6 | 2 |
-| `/tools/hotel-cancellation-deadline-calculator` | 13 | 952 | 1.4% | 5.7 | 1 |
-| `/ai-agents/claude` | 8 | 334 | 2.4% | 10.1 | 0 |
-| `/blog/best-travel-apps-2025` | 8 | 4182 | 0.2% | 10.5 | 0 |
-| `/blog/best-tripit-alternatives-2026` | 8 | 1205 | 0.7% | 16.5 | 1 |
-| `/blog/iphone-duo-travel-apps` | 8 | 252 | 3.2% | 5.7 | 0 |
-| `/ai-agents` | 6 | 274 | 2.2% | 9.6 | 3 |
-| `/tools/travel-checklist` | 6 | 195 | 3.1% | 8.4 | 1 |
-| `/blog/best-travel-document-organizer-app-2026` | 5 | 1036 | 0.5% | 7.7 | 2 |
-| `/features/email-to-itinerary` | 3 | 142 | 2.1% | 9.5 | 0 |
-| `/ai-agents/gemini` | 2 | 90 | 2.2% | 9.5 | 0 |
-| `/ai-agents/hermes` | 2 | 126 | 1.6% | 10.1 | 1 |
+| `/tools/layover-calculator` | 345 | 28166 | 1.2% | 5.2 | 17 |
+| `/tools/flight-arrival-time-calculator` | 331 | 68123 | 0.5% | 5.8 | 11 |
+| `/blog/how-to-find-your-travel-history` | 132 | 17019 | 0.8% | 8.3 | 3 |
+| `/tools/jet-lag-calculator` | 124 | 9518 | 1.3% | 6.3 | 8 |
+| `/blog/best-claude-connectors-for-travel` | 109 | 2032 | 5.4% | 5.3 | 2 |
+| `/blog/hotel-cancellation-policies` | 38 | 19776 | 0.2% | 7.8 | 0 |
+| `/` | 32 | 1208 | 2.6% | 13.2 | 14 |
+| `/blog/tripcase-shutdown-what-now` | 29 | 2901 | 1.0% | 8.5 | 1 |
+| `/blog/does-tripit-work-with-claude-chatgpt` | 18 | 526 | 3.4% | 4.5 | 2 |
+| `/tools/hotel-cancellation-deadline-calculator` | 14 | 984 | 1.4% | 5.7 | 1 |
+| `/blog/best-travel-apps-2025` | 8 | 3673 | 0.2% | 11.1 | 0 |
+| `/blog/best-tripit-alternatives-2026` | 8 | 1131 | 0.7% | 17.2 | 1 |
+| `/blog/iphone-duo-travel-apps` | 8 | 256 | 3.1% | 5.8 | 0 |
+| `/ai-agents/claude` | 7 | 328 | 2.1% | 10.1 | 0 |
+| `/ai-agents` | 6 | 273 | 2.2% | 9.6 | 3 |
+| `/tools/travel-checklist` | 6 | 186 | 3.2% | 8.5 | 1 |
+| `/blog/best-travel-document-organizer-app-2026` | 5 | 1039 | 0.5% | 7.6 | 2 |
+| `/features/email-to-itinerary` | 3 | 144 | 2.1% | 9.5 | 0 |
+| `/ai-agents/gemini` | 2 | 91 | 2.2% | 9.5 | 0 |
+| `/ai-agents/hermes` | 2 | 131 | 1.5% | 10.1 | 1 |
 
-Website store intent: 5.1% of 1379 visitors clicked an App Store/Play link (GA4, 28 days).
+Website store intent: 4.8% of 1449 visitors clicked an App Store/Play link (GA4, 28 days).
 
 ## Quick wins (position 4–20, weak CTR)
 
 | Query | Page | Impr | CTR | Pos |
 | --- | --- | ---: | ---: | ---: |
-| i94 travel history | `/blog/how-to-find-your-travel-history` | 2844 | 0.2% | 7.4 |
-| wanderlog vs tripit | `/blog/wanderlog-vs-tripit` | 1985 | 0.0% | 10.0 |
-| tripcase | `/blog/tripcase-shutdown-what-now` | 826 | 0.6% | 7.2 |
-| wanderlog cost | `/blog/wanderlog-vs-tripit` | 710 | 0.0% | 4.5 |
-| jet lag recovery calculator | `/tools/jet-lag-calculator` | 464 | 0.4% | 10.5 |
-| travel history | `/blog/how-to-find-your-travel-history` | 456 | 0.2% | 9.4 |
-| i-94 travel history | `/blog/how-to-find-your-travel-history` | 437 | 0.0% | 8.7 |
-| us travel history | `/blog/how-to-find-your-travel-history` | 418 | 0.2% | 8.7 |
-| tripcase app | `/blog/tripcase-shutdown-what-now` | 300 | 1.0% | 11.8 |
-| i 94 travel history | `/blog/how-to-find-your-travel-history` | 287 | 0.7% | 8.6 |
-| wanderlog pro cost | `/blog/wanderlog-vs-tripit` | 272 | 0.0% | 9.2 |
+| i94 travel history | `/blog/how-to-find-your-travel-history` | 2819 | 0.2% | 7.4 |
+| wanderlog vs tripit | `/blog/wanderlog-vs-tripit` | 1995 | 0.0% | 10.0 |
+| tripcase | `/blog/tripcase-shutdown-what-now` | 820 | 0.6% | 7.2 |
+| wanderlog cost | `/blog/wanderlog-vs-tripit` | 680 | 0.0% | 4.3 |
+| hotel cancellation policy | `/blog/hotel-cancellation-policies` | 506 | 0.0% | 19.8 |
+| jet lag recovery calculator | `/tools/jet-lag-calculator` | 454 | 0.4% | 10.5 |
+| travel history | `/blog/how-to-find-your-travel-history` | 442 | 0.2% | 9.1 |
+| i-94 travel history | `/blog/how-to-find-your-travel-history` | 439 | 0.0% | 8.7 |
+| us travel history | `/blog/how-to-find-your-travel-history` | 425 | 0.2% | 8.6 |
+| tripcase app | `/blog/tripcase-shutdown-what-now` | 303 | 1.0% | 11.9 |
+| i 94 travel history | `/blog/how-to-find-your-travel-history` | 288 | 0.7% | 8.7 |
+| wanderlog pro cost | `/blog/wanderlog-vs-tripit` | 284 | 0.0% | 9.2 |
 | a flight departs for beijing (aest) at 19:30 and takes 11 hours and 45 minutes. what time is it expected to arrive? | `/tools/flight-arrival-time-calculator` | 272 | 0.0% | 4.7 |
-| tripcase | `/` | 246 | 0.4% | 13.1 |
-| tripcase app | `/blog/tripcase-shutdown-what-now` | 209 | 0.0% | 7.2 |
-| tripcase app | `/blog/tripcase-shutdown-what-now` | 209 | 0.0% | 7.2 |
+| tripcase | `/` | 250 | 0.4% | 13.3 |
+| tripcase app | `/blog/tripcase-shutdown-what-now` | 212 | 0.0% | 7.2 |
 
 ## Target keywords (seo/keywords.csv: the 30 largest P1 keywords)
 
@@ -83,7 +84,7 @@ Website store intent: 5.1% of 1379 visitors clicked an App Store/Play link (GA4,
 | trip itinerary template | `/blog/travel-itinerary-template-2026` | 9900 | 0 | not ranking |
 | i-94 travel history | `/blog/how-to-find-your-travel-history` | 4400 | 0 | not ranking |
 | wanderlog vs tripit | `/blog/wanderlog-vs-tripit` | 4400 | 0 | not ranking |
-| flight time calculator | `/tools/flight-arrival-time-calculator` | 3600 | 163 | 9.7 |
+| flight time calculator | `/tools/flight-arrival-time-calculator` | 3600 | 168 | 9.6 |
 | best travel apps for planning | `/blog/best-travel-apps-2025` | 2900 | 0 | not ranking |
 | flight travel time estimator | `/tools/flight-arrival-time-calculator` | 2400 | 0 | not ranking |
 | google doc itinerary template | `/templates/travel-itinerary-google-docs` | 1900 | 0 | not ranking |
@@ -98,14 +99,14 @@ Website store intent: 5.1% of 1379 visitors clicked an App Store/Play link (GA4,
 | google docs itinerary template | `/templates/travel-itinerary-google-docs` | 1300 | 0 | not ranking |
 | travel itinerary template google sheets | `/templates/travel-itinerary-google-sheets` | 1300 | 0 | not ranking |
 | free travel itinerary template | `/blog/travel-itinerary-template-2026` | 1300 | 0 | not ranking |
-| tripcase | `/blog/tripcase-shutdown-what-now` | 1300 | 1087 | 10.2 |
+| tripcase | `/blog/tripcase-shutdown-what-now` | 1300 | 1086 | 10.2 |
 | best trip planning app | `/blog/best-travel-apps-2025` | 1000 | 0 | not ranking |
 | hotel cancellation policy | `/blog/hotel-cancellation-policies` | 1000 | 0 | not ranking |
 | itinerary template free | `/blog/travel-itinerary-template-2026` | 1000 | 0 | not ranking |
 | google docs travel itinerary template | `/templates/travel-itinerary-google-docs` | 880 | 0 | not ranking |
 | best travel app | `/blog/best-travel-apps-2025` | 720 | 0 | not ranking |
 | google sheets travel itinerary template | `/templates/travel-itinerary-google-sheets` | 720 | 0 | not ranking |
-| itinerary template google sheets | `/templates/travel-itinerary-google-sheets` | 720 | 0 | not ranking |
+| itinerary template google sheets | `/templates/travel-itinerary-google-sheets` | 720 | 9 | 6.9 |
 | travel itinerary template free | `/blog/travel-itinerary-template-2026` | 720 | 0 | not ranking |
 
 ## Changelog
@@ -131,6 +132,14 @@ Website store intent: 5.1% of 1379 visitors clicked an App Store/Play link (GA4,
 - Measuring: 2026-12-07-linked-both-new-template-pages-from — result due 2027-01-07
 - Measuring: 2026-12-07-added-a-one-click-make-a — result due 2027-01-07
 - Measuring: 2026-12-08-pro-yearly-free-trial-copy-changed — result due 2027-01-08
+- Measuring: 2026-12-15-new-guide-how-early-should-you — result due 2027-01-15
+- Measuring: 2026-12-15-new-guide-what-happens-if-you — result due 2027-01-15
+- Measuring: 2026-12-15-new-guide-car-rental-cancellation-policies — result due 2027-01-15
+- Measuring: 2026-12-15-new-guide-how-to-find-your — result due 2027-01-15
+- Measuring: 2026-12-15-one-contextual-sentence-each-linking-the — result due 2027-01-15
+- Measuring: 2026-12-16-new-guide-lost-luggage-what-to — result due 2027-01-16
+- Measuring: 2026-12-16-new-guide-flight-cancelled-your-rights — result due 2027-01-16
+- Measuring: 2026-12-16-one-contextual-sentence-each-linking-the — result due 2027-01-16
 - Needs a written lesson: 2026-10-05-plan-claims-match-app (worse)
 - Needs a written lesson: 2026-10-05-blog-plan-claim-fixes (no-clear-change)
 - Needs a written lesson: 2026-10-05-tripcase-consolidation (worse)
@@ -170,6 +179,17 @@ Website store intent: 5.1% of 1379 visitors clicked an App Store/Play link (GA4,
 - Needs a written lesson: 2026-10-16-shared-trip-airline-logos (site-wide)
 - Needs a written lesson: 2026-10-17-shared-flight-links (site-wide)
 - Needs a written lesson: 2026-10-29-new-oauth-consent-page-noindex-x (site-wide)
+- Needs a written lesson: 2026-10-29-home-three-new-sections-after-kept (worse)
+- Needs a written lesson: 2026-10-29-four-new-guides-for-the-october (launched)
+- Needs a written lesson: 2026-10-29-added-one-short-paragraph-each-linking (worse)
+- Needs a written lesson: 2026-10-29-blog-markdown-renderer-lib-markdown-tsx (site-wide)
+- Needs a written lesson: 2026-11-01-live-calendar-guide (launched)
+- Needs a written lesson: 2026-11-01-app-in-the (launched)
+- Needs a written lesson: 2026-11-01-merge-unindexed-duplicates (no-clear-change)
+- Needs a written lesson: 2026-11-01-android-gemini-facts (worse)
+- Needs a written lesson: 2026-11-01-internal-links-calendar (no-clear-change)
+- Needs a written lesson: 2026-11-01-home-meta-plan (worse)
+- Needs a written lesson: 2026-11-01-llms-calendar-android (site-wide)
 - Needs a written lesson: 2026-11-02-ai-agent-guides (launched)
 - Needs a written lesson: 2026-11-02-features-ai-agents-link (no-clear-change)
 - Needs a written lesson: 2026-11-02-ai-agents-keyword-targeting (better)
@@ -181,19 +201,8 @@ Website store intent: 5.1% of 1379 visitors clicked an App Store/Play link (GA4,
 - Needs a written lesson: 2026-11-04-kept-section-melbourne-sample (worse)
 - Needs a written lesson: 2026-11-04-pricing-page-and-homepage-plans-teaser (worse)
 - Needs a written lesson: 2026-11-04-site-wide-mobileapplication-json-ld-app (site-wide)
-- Planned: 2026-10-29-home-three-new-sections-after-kept — Home: three new sections after Kept: AI assistants (Pro connector, real TripCache cards in a chat demo answered by Claude and ChatGPT, an orbit of the eight agents with each agent's connect steps and Muse marked coming soon, Claude and ChatGPT walkthrough videos), Siri/Shortcuts/Spotlight (free; Siri answer + flight card demo, phrase list, Android shortcuts with Gemini coming) and iPhone Duo (one fold, close and tent sequence rendered in the iphone-duo fold study from simulator captures, with stills per screen). Anchors #ai-assistants, #siri, #iphone-duo. Hero visual (H1, lede and badges unchanged) alternates the inbox collage with En Route: an iPhone opens the flight in progress and turns to landscape (real Sydney to London capture in a procedural frame); on an iPhone Duo it plays the Duo tent video instead; one added screen-reader sentence describes it.
-- Planned: 2026-10-29-four-new-guides-for-the-october — Four new guides for the October 2026 features: connecting ChatGPT/Claude to TripCache via the MCP connector (Pro), which AI assistants can read bookings (Claude, ChatGPT, Gemini, Grok, Perplexity, Hermes, OpenClaw, Muse), every TripCache Siri phrase plus Shortcuts and Spotlight (free), and iPhone Duo travel apps with TripCache's two-page layouts. Each has steps, a FAQPage FAQ, real app screenshots (public/blog-media/) and screenshot covers. New blog topic 'Ask Siri, ChatGPT or Claude about your trip'.
-- Planned: 2026-10-29-added-one-short-paragraph-each-linking — Added one short paragraph each linking to the new guides: ai-travel-organizer → connect ChatGPT/Claude and AI assistants; flighty-vs-tripcache → iPhone Duo and Siri; best-travel-apps (Flighty section) → iPhone Duo. updatedAt set to 2026-10-29.
-- Planned: 2026-10-29-blog-markdown-renderer-lib-markdown-tsx — Blog Markdown renderer (lib/markdown.tsx) now renders a line holding only ![alt](/path WxH "caption") as a figure with a lazy-loaded, sized img and caption. No existing post contains image lines, so their output is unchanged. llms.txt and llms-full.txt gain AI assistants (Pro), Siri/Shortcuts/Spotlight (free) and iPhone Duo capabilities and the four new guides.
-- Planned: 2026-11-01-live-calendar-guide — New guide for the free live calendar (ICS subscription): live vs add once, what the feed contains and leaves out, setup for Apple Calendar, Google Calendar and Outlook, refresh times, link privacy. Three real app screenshots (cropped to exclude personal data) and a generated cover; FAQPage via the blog FAQ.
-- Planned: 2026-11-01-app-in-the — New alternatives page for former App in the Air users: shutdown dates (2024-09-19, export until 2024-10-19), what TripCache covers (free check-in reminders, travel history and CSV import of past flights, Pro flight alerts), how to move, FAQ. Generated cover.
-- Planned: 2026-11-01-merge-unindexed-duplicates — 308-redirected two never-indexed posts into their cluster owners: /blog/email-to-trip-automation -> /features/email-to-itinerary and /blog/free-cancellation-reminder-travel-bookings-2026 -> /features/cancellation-reminders. Removed the source files, repointed every internal link (12 posts, home data, both feature pages' related links), llms files and registry. Their keywords moved to the owners in keywords.csv.
-- Planned: 2026-11-01-android-gemini-facts — Siri guide Android section and FAQ, and the home Siri section's Android line: describe the three Android launcher shortcuts (next flight, current trip, add expense) and say plainly that Gemini can't call TripCache yet (Google early-access programme). Link to the live calendar guide.
-- Planned: 2026-11-01-internal-links-calendar — One contextual sentence each: flight time zones -> live calendar guide; Flighty vs TripCache verdict -> App in the Air page; ChatGPT/Claude guide conclusion -> live calendar guide. The new guide links to the unindexed flight-time-zones and itinerary-template posts.
-- Planned: 2026-11-01-home-meta-plan — Home meta/OG/Twitter descriptions now lead with the free features (cancellation and check-in reminders, documents, expenses, live calendar, Siri) and say email import and flight alerts are Pro.
-- Planned: 2026-11-01-llms-calendar-android — llms.txt and llms-full.txt: add the free live calendar and Android shortcuts as capabilities, remove 'sync calendars by subscription' from Not Supported, list the calendar guide and App in the Air page, drop the two redirected posts.
-- Planned: 2026-11-04-new-ai-agents-mcp-documentation-page — New /ai-agents/mcp documentation page (server URL https://trip-cache.com/mcp, OAuth, permissions, every tool with inputs and side effects, limits, errors, troubleshooting) and a live /support page (the /support → /about#support redirect is removed). Privacy policy rewritten with AI import processing, an AI Assistant Connections section (data returned, never returned, retention, revoke) and a full processor list; terms gain section 6 AI Assistant Connections. Footer links Support and MCP server. Connect link on /ai-agents pages moves to https://trip-cache.com/mcp.
+- Needs a written lesson: 2026-11-04-new-ai-agents-mcp-documentation-page (launched)
 
 ## Site health
 
-PASS — 0 failures, 0 warnings (https://trip-cache.com, 2026-12-13).
+PASS — 0 failures, 0 warnings (https://trip-cache.com, 2026-12-15).
