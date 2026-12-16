@@ -1,20 +1,13 @@
 {
   "source": "Search Console URL Inspection API",
-  "generatedAt": "2026-12-15T04:24:11.740Z",
+  "generatedAt": "2026-12-16T03:29:04.442Z",
   "sitemapUrls": 74,
-  "indexed": 73,
-  "notIndexed": 1,
+  "indexed": 74,
+  "notIndexed": 0,
   "byCoverageState": {
-    "Submitted and indexed": 73,
-    "Crawled - currently not indexed": 1
+    "Submitted and indexed": 74
   },
-  "issues": [
-    {
-      "path": "/blog/what-happens-if-you-miss-your-flight",
-      "kind": "not-indexed",
-      "detail": "Crawled - currently not indexed"
-    }
-  ],
+  "issues": [],
   "sitemaps": [
     {
       "path": "https://trip-cache.com/sitemap.xml",
@@ -39,30 +32,11 @@
   ],
   "pages": [
     {
-      "path": "/blog/what-happens-if-you-miss-your-flight",
-      "verdict": "NEUTRAL",
-      "coverageState": "Crawled - currently not indexed",
-      "indexed": false,
-      "lastCrawlTime": "2026-12-15T04:20:21Z",
-      "googleCanonical": null,
-      "userCanonical": null,
-      "robotsTxtState": "ALLOWED",
-      "pageFetchState": "SUCCESSFUL",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "crawledAs": "MOBILE",
-      "referringUrls": [
-        "/blog/flight-cancelled-what-are-my-rights"
-      ],
-      "richResults": null,
-      "firstSeenAt": "2026-12-15T04:20:37.177Z",
-      "indexedSince": null
-    },
-    {
       "path": "/",
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-12-12T03:44:15Z",
+      "lastCrawlTime": "2026-12-14T21:51:34Z",
       "googleCanonical": "https://trip-cache.com",
       "userCanonical": "https://trip-cache.com/",
       "robotsTxtState": "ALLOWED",
@@ -293,7 +267,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-12-04T22:47:46Z",
+      "lastCrawlTime": "2026-12-15T11:23:52Z",
       "googleCanonical": "https://trip-cache.com/ai-agents/mcp",
       "userCanonical": "https://trip-cache.com/ai-agents/mcp",
       "robotsTxtState": "ALLOWED",
@@ -395,7 +369,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-12-04T17:10:15Z",
+      "lastCrawlTime": "2026-12-15T08:16:23Z",
       "googleCanonical": "https://trip-cache.com/alternatives",
       "userCanonical": "https://trip-cache.com/alternatives",
       "robotsTxtState": "ALLOWED",
@@ -790,7 +764,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-11-30T22:11:37Z",
+      "lastCrawlTime": "2026-12-15T06:50:22Z",
       "googleCanonical": "https://trip-cache.com/blog/business-travel-management-guide-2026",
       "userCanonical": "https://trip-cache.com/blog/business-travel-management-guide-2026",
       "robotsTxtState": "ALLOWED",
@@ -1036,7 +1010,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-12-11T21:19:28Z",
+      "lastCrawlTime": "2026-12-15T13:19:27Z",
       "googleCanonical": "https://trip-cache.com/blog/hotel-cancellation-policies",
       "userCanonical": "https://trip-cache.com/blog/hotel-cancellation-policies",
       "robotsTxtState": "ALLOWED",
@@ -1196,7 +1170,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-12-04T15:42:46Z",
+      "lastCrawlTime": "2026-12-15T05:08:52Z",
       "googleCanonical": "https://trip-cache.com/blog/organize-travel-confirmation-emails-2026",
       "userCanonical": "https://trip-cache.com/blog/organize-travel-confirmation-emails-2026",
       "robotsTxtState": "ALLOWED",
@@ -1518,6 +1492,33 @@
       "indexedSince": "2026-10-05T16:40:19.073Z"
     },
     {
+      "path": "/blog/what-happens-if-you-miss-your-flight",
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "indexed": true,
+      "lastCrawlTime": "2026-12-15T05:00:38Z",
+      "googleCanonical": "https://trip-cache.com/blog/what-happens-if-you-miss-your-flight",
+      "userCanonical": "https://trip-cache.com/blog/what-happens-if-you-miss-your-flight",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "referringUrls": [
+        "/blog/flight-cancelled-what-are-my-rights"
+      ],
+      "richResults": {
+        "verdict": "PASS",
+        "items": [
+          {
+            "type": "Breadcrumbs",
+            "issues": []
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-15T04:20:37.177Z",
+      "indexedSince": "2026-12-16T03:25:22.122Z"
+    },
+    {
       "path": "/blog/what-is-a-travel-itinerary",
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
@@ -1688,7 +1689,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-12-04T16:08:48Z",
+      "lastCrawlTime": "2026-12-15T14:59:26Z",
       "googleCanonical": "https://trip-cache.com/privacy",
       "userCanonical": "https://trip-cache.com/privacy",
       "robotsTxtState": "ALLOWED",
@@ -1785,7 +1786,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-12-01T03:43:53Z",
+      "lastCrawlTime": "2026-12-15T09:22:29Z",
       "googleCanonical": "https://trip-cache.com/terms",
       "userCanonical": "https://trip-cache.com/terms",
       "robotsTxtState": "ALLOWED",
@@ -1937,7 +1938,7 @@
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "indexed": true,
-      "lastCrawlTime": "2026-12-07T04:30:44Z",
+      "lastCrawlTime": "2026-12-15T08:55:33Z",
       "googleCanonical": "https://trip-cache.com/tools/schengen-calculator",
       "userCanonical": "https://trip-cache.com/tools/schengen-calculator",
       "robotsTxtState": "ALLOWED",
