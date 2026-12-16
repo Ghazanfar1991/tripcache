@@ -1,6 +1,6 @@
 {
   "source": "Google Play Console Cloud Storage statistics export",
-  "generatedAt": "2026-12-16T03:29:50.427Z",
+  "generatedAt": "2026-12-16T18:42:00.622Z",
   "packageName": "app.tripcache",
   "reportingLagDays": "3-7",
   "filesProcessed": [
@@ -10,22 +10,14 @@
     "installs_app.tripcache_202609_country.csv"
   ],
   "totals28Days": {
-    "userInstalls": 28,
-    "userUninstalls": 21,
+    "userInstalls": 27,
+    "userUninstalls": 23,
     "deviceInstalls": 26,
     "deviceUninstalls": 0
   },
-  "latestReportedDate": "2026-12-11",
-  "latestInstalledAudience": 42,
+  "latestReportedDate": "2026-12-12",
+  "latestInstalledAudience": 39,
   "daily": [
-    {
-      "date": "2026-09-11",
-      "dailyUserInstalls": 0,
-      "dailyUserUninstalls": 0,
-      "dailyDeviceInstalls": 0,
-      "dailyDeviceUninstalls": 0,
-      "activeDeviceInstalls": 20
-    },
     {
       "date": "2026-09-12",
       "dailyUserInstalls": 2,
@@ -753,6 +745,14 @@
       "dailyDeviceInstalls": 1,
       "dailyDeviceUninstalls": 0,
       "activeDeviceInstalls": 42
+    },
+    {
+      "date": "2026-12-12",
+      "dailyUserInstalls": 2,
+      "dailyUserUninstalls": 3,
+      "dailyDeviceInstalls": 3,
+      "dailyDeviceUninstalls": 0,
+      "activeDeviceInstalls": 39
     }
   ],
   "countries": [
@@ -762,14 +762,14 @@
       "dailyUserUninstalls": 8
     },
     {
+      "country": "GB",
+      "dailyUserInstalls": 7,
+      "dailyUserUninstalls": 6
+    },
+    {
       "country": "AU",
       "dailyUserInstalls": 6,
       "dailyUserUninstalls": 7
-    },
-    {
-      "country": "GB",
-      "dailyUserInstalls": 6,
-      "dailyUserUninstalls": 5
     },
     {
       "country": "IN",
@@ -875,6 +875,11 @@
       "country": "NL",
       "dailyUserInstalls": 1,
       "dailyUserUninstalls": 1
+    },
+    {
+      "country": "TN",
+      "dailyUserInstalls": 1,
+      "dailyUserUninstalls": 2
     },
     {
       "country": "BM",

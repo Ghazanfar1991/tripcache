@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:30:06.767Z",
+  "generatedAt": "2026-12-16T18:42:15.312Z",
   "cohorts": [
     {
       "dimensions": {
@@ -7,8 +7,8 @@
         "platform": "web"
       },
       "metrics": {
-        "activeUsers": 1311,
-        "sessions": 1311
+        "activeUsers": 1368,
+        "sessions": 1367
       }
     },
     {
@@ -17,8 +17,18 @@
         "platform": "web"
       },
       "metrics": {
-        "activeUsers": 122,
-        "sessions": 152
+        "activeUsers": 125,
+        "sessions": 156
+      }
+    },
+    {
+      "dimensions": {
+        "newVsReturning": "new",
+        "platform": "iOS"
+      },
+      "metrics": {
+        "activeUsers": 41,
+        "sessions": 39
       }
     },
     {
@@ -27,18 +37,8 @@
         "platform": "Android"
       },
       "metrics": {
-        "activeUsers": 40,
-        "sessions": 35
-      }
-    },
-    {
-      "dimensions": {
-        "newVsReturning": "new",
-        "platform": "iOS"
-      },
-      "metrics": {
-        "activeUsers": 40,
-        "sessions": 38
+        "activeUsers": 36,
+        "sessions": 32
       }
     },
     {
@@ -47,8 +47,8 @@
         "platform": "iOS"
       },
       "metrics": {
-        "activeUsers": 19,
-        "sessions": 48
+        "activeUsers": 18,
+        "sessions": 46
       }
     },
     {
@@ -58,7 +58,7 @@
       },
       "metrics": {
         "activeUsers": 13,
-        "sessions": 83
+        "sessions": 80
       }
     },
     {
@@ -74,11 +74,21 @@
     {
       "dimensions": {
         "newVsReturning": "(not set)",
+        "platform": "iOS"
+      },
+      "metrics": {
+        "activeUsers": 0,
+        "sessions": 1
+      }
+    },
+    {
+      "dimensions": {
+        "newVsReturning": "(not set)",
         "platform": "web"
       },
       "metrics": {
         "activeUsers": 0,
-        "sessions": 74
+        "sessions": 71
       }
     }
   ]

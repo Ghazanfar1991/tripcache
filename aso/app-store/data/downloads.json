@@ -1,27 +1,20 @@
 {
   "source": "App Store Connect Sales and Trends Summary Sales Report",
-  "generatedAt": "2026-12-16T03:29:49.615Z",
+  "generatedAt": "2026-12-16T18:41:59.799Z",
   "appleId": "6758403056",
   "timezone": "America/Los_Angeles",
   "reportingLagDays": 1,
   "coveredDateRange": {
-    "startDate": "2026-11-17",
-    "endDate": "2026-12-14"
+    "startDate": "2026-11-18",
+    "endDate": "2026-12-15"
   },
-  "latestReportedDate": "2026-12-14",
+  "latestReportedDate": "2026-12-15",
   "totals28Days": {
-    "firstTimeDownloads": 40,
+    "firstTimeDownloads": 41,
     "redownloads": 2,
-    "updates": 1
+    "updates": 21
   },
   "daily": [
-    {
-      "date": "2026-11-11",
-      "reportAvailable": true,
-      "firstTimeDownloads": 4,
-      "redownloads": 0,
-      "updates": 0
-    },
     {
       "date": "2026-11-12",
       "reportAvailable": true,
@@ -255,6 +248,13 @@
     },
     {
       "date": "2026-12-15",
+      "reportAvailable": true,
+      "firstTimeDownloads": 2,
+      "redownloads": 0,
+      "updates": 20
+    },
+    {
+      "date": "2026-12-16",
       "reportAvailable": false,
       "firstTimeDownloads": 0,
       "redownloads": 0,
