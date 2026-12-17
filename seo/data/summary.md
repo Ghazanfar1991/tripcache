@@ -1,25 +1,25 @@
-# TripCache SEO summary — 2026-12-17
+# TripCache SEO summary — 2026-12-18
 
-Generated 2026-12-16T18:41:16.329Z by `npm run seo:feed`. Search Console data lags 3 days; period 2026-11-17 → 2026-12-14.
+Generated 2026-12-17T14:55:08.659Z by `npm run seo:feed`. Search Console data lags 3 days; period 2026-11-18 → 2026-12-15.
 
 ## Data sources
 
 - search-console: **SUCCESS** (fresh) — Search Console API via the repository-scoped short-lived Google token.
 - index-status: **SUCCESS** (fresh) — 74/74 sitemap URLs indexed.
-- ga4-web: **SUCCESS** (fresh) — Store intent 5.0% (77/1549 users, 28 days).
+- ga4-web: **SUCCESS** (fresh) — Store intent 4.7% (75/1611 users, 28 days).
 - site-health: **SUCCESS** (fresh) — 74 sitemap URLs verified; 0 warnings.
 
 ## Google Search, last 28 days
 
 | Clicks | Impressions | CTR | Avg position |
 | ---: | ---: | ---: | ---: |
-| 1373 (+303%) | 180793 (+216%) | 0.8% | 6.8 |
+| 1418 (+284%) | 187680 (+208%) | 0.8% | 6.8 |
 
 Change is versus the previous 28 days.
 
 ## Indexing
 
-74/74 sitemap URLs indexed (checked 2026-12-16).
+74/74 sitemap URLs indexed (checked 2026-12-17).
 
 
 Other Search Console issues (structured data, canonicals, fetch, robots, sitemap):
@@ -30,48 +30,48 @@ Other Search Console issues (structured data, canonicals, fetch, robots, sitemap
 
 | Page | Clicks | Impr | CTR | Pos | Store-click users |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| `/tools/flight-arrival-time-calculator` | 393 | 76225 | 0.5% | 5.7 | 15 |
-| `/tools/layover-calculator` | 370 | 30608 | 1.2% | 5.3 | 18 |
-| `/tools/jet-lag-calculator` | 131 | 9966 | 1.3% | 6.3 | 8 |
-| `/blog/how-to-find-your-travel-history` | 129 | 16822 | 0.8% | 8.4 | 3 |
-| `/blog/best-claude-connectors-for-travel` | 127 | 2204 | 5.8% | 5.1 | 2 |
-| `/blog/hotel-cancellation-policies` | 40 | 21015 | 0.2% | 7.7 | 0 |
-| `/` | 33 | 1277 | 2.6% | 12.6 | 14 |
-| `/blog/tripcase-shutdown-what-now` | 29 | 2928 | 1.0% | 8.6 | 1 |
-| `/blog/does-tripit-work-with-claude-chatgpt` | 25 | 590 | 4.2% | 4.6 | 3 |
-| `/tools/hotel-cancellation-deadline-calculator` | 18 | 1064 | 1.7% | 6.0 | 1 |
-| `/blog/best-travel-apps-2025` | 9 | 2978 | 0.3% | 12.6 | 1 |
-| `/blog/iphone-duo-travel-apps` | 9 | 258 | 3.5% | 5.7 | 1 |
-| `/blog/best-tripit-alternatives-2026` | 8 | 1044 | 0.8% | 18.5 | 1 |
-| `/ai-agents/claude` | 7 | 340 | 2.1% | 10.1 | 0 |
-| `/tools/travel-checklist` | 7 | 202 | 3.5% | 8.5 | 1 |
-| `/ai-agents` | 5 | 272 | 1.8% | 9.8 | 4 |
-| `/blog/best-travel-document-organizer-app-2026` | 5 | 1107 | 0.5% | 7.5 | 2 |
-| `/ai-agents/gemini` | 2 | 96 | 2.1% | 9.2 | 0 |
-| `/ai-agents/hermes` | 2 | 131 | 1.5% | 9.1 | 0 |
-| `/ai-agents/mcp` | 2 | 60 | 3.3% | 12.6 | 0 |
+| `/tools/flight-arrival-time-calculator` | 418 | 80628 | 0.5% | 5.7 | 15 |
+| `/tools/layover-calculator` | 380 | 32114 | 1.2% | 5.3 | 19 |
+| `/blog/best-claude-connectors-for-travel` | 137 | 2270 | 6.0% | 5.2 | 2 |
+| `/tools/jet-lag-calculator` | 130 | 10213 | 1.3% | 6.3 | 8 |
+| `/blog/how-to-find-your-travel-history` | 123 | 16559 | 0.7% | 8.4 | 2 |
+| `/blog/hotel-cancellation-policies` | 42 | 21562 | 0.2% | 7.7 | 0 |
+| `/` | 32 | 1291 | 2.5% | 12.6 | 13 |
+| `/blog/tripcase-shutdown-what-now` | 28 | 2960 | 0.9% | 8.7 | 1 |
+| `/blog/does-tripit-work-with-claude-chatgpt` | 26 | 615 | 4.2% | 4.5 | 3 |
+| `/tools/hotel-cancellation-deadline-calculator` | 18 | 1103 | 1.6% | 6.0 | 1 |
+| `/blog/iphone-duo-travel-apps` | 10 | 258 | 3.9% | 5.8 | 1 |
+| `/blog/best-travel-apps-2025` | 9 | 2774 | 0.3% | 13.7 | 1 |
+| `/blog/best-tripit-alternatives-2026` | 8 | 998 | 0.8% | 19.1 | 1 |
+| `/ai-agents/claude` | 7 | 328 | 2.1% | 10.4 | 0 |
+| `/tools/travel-checklist` | 6 | 206 | 2.9% | 8.4 | 1 |
+| `/ai-agents` | 5 | 280 | 1.8% | 10.9 | 4 |
+| `/blog/best-chatgpt-apps-for-travel` | 5 | 360 | 1.4% | 7.1 | 0 |
+| `/blog/best-travel-document-organizer-app-2026` | 5 | 1099 | 0.5% | 7.6 | 2 |
+| `/ai-agents/hermes` | 3 | 139 | 2.2% | 8.9 | 0 |
+| `/ai-agents/gemini` | 2 | 101 | 2.0% | 9.5 | 0 |
 
-Website store intent: 5.0% of 1549 visitors clicked an App Store/Play link (GA4, 28 days).
+Website store intent: 4.7% of 1611 visitors clicked an App Store/Play link (GA4, 28 days).
 
 ## Quick wins (position 4–20, weak CTR)
 
 | Query | Page | Impr | CTR | Pos |
 | --- | --- | ---: | ---: | ---: |
-| i94 travel history | `/blog/how-to-find-your-travel-history` | 2685 | 0.3% | 7.5 |
-| wanderlog vs tripit | `/blog/wanderlog-vs-tripit` | 2000 | 0.0% | 10.0 |
-| tripcase | `/blog/tripcase-shutdown-what-now` | 834 | 0.6% | 7.1 |
-| hotel cancellation policy | `/blog/hotel-cancellation-policies` | 500 | 0.0% | 19.0 |
-| jet lag recovery calculator | `/tools/jet-lag-calculator` | 459 | 0.4% | 10.4 |
-| us travel history | `/blog/how-to-find-your-travel-history` | 425 | 0.2% | 8.7 |
-| i-94 travel history | `/blog/how-to-find-your-travel-history` | 415 | 0.0% | 8.7 |
-| travel history | `/blog/how-to-find-your-travel-history` | 410 | 0.2% | 9.2 |
-| tripcase app | `/blog/tripcase-shutdown-what-now` | 305 | 1.0% | 12.0 |
-| i 94 travel history | `/blog/how-to-find-your-travel-history` | 284 | 0.7% | 8.7 |
-| wanderlog pro cost | `/blog/wanderlog-vs-tripit` | 283 | 0.0% | 9.2 |
-| tripcase | `/` | 251 | 0.4% | 12.8 |
-| a flight departs for beijing (aest) at 19:30 and takes 11 hours and 45 minutes. what time is it expected to arrive? | `/tools/flight-arrival-time-calculator` | 212 | 0.0% | 4.4 |
-| tripcase app | `/blog/tripcase-shutdown-what-now` | 211 | 0.0% | 7.2 |
-| tripcase app | `/blog/tripcase-shutdown-what-now` | 211 | 0.0% | 7.2 |
+| i94 travel history | `/blog/how-to-find-your-travel-history` | 2574 | 0.3% | 7.6 |
+| wanderlog vs tripit | `/blog/wanderlog-vs-tripit` | 1917 | 0.0% | 10.1 |
+| tripcase | `/blog/tripcase-shutdown-what-now` | 854 | 0.6% | 7.0 |
+| hotel cancellation policy | `/blog/hotel-cancellation-policies` | 503 | 0.0% | 19.0 |
+| jet lag recovery calculator | `/tools/jet-lag-calculator` | 461 | 0.4% | 10.5 |
+| us travel history | `/blog/how-to-find-your-travel-history` | 432 | 0.2% | 8.7 |
+| travel history | `/blog/how-to-find-your-travel-history` | 402 | 0.2% | 8.9 |
+| i-94 travel history | `/blog/how-to-find-your-travel-history` | 393 | 0.0% | 8.7 |
+| tripcase app | `/blog/tripcase-shutdown-what-now` | 302 | 1.0% | 12.6 |
+| i 94 travel history | `/blog/how-to-find-your-travel-history` | 278 | 0.7% | 8.7 |
+| wanderlog pro cost | `/blog/wanderlog-vs-tripit` | 278 | 0.0% | 9.3 |
+| tripcase | `/` | 257 | 0.4% | 12.6 |
+| tripcase app | `/blog/tripcase-shutdown-what-now` | 208 | 0.0% | 7.1 |
+| tripcase app | `/blog/tripcase-shutdown-what-now` | 208 | 0.0% | 7.1 |
+| tripcase app | `/blog/tripcase-shutdown-what-now` | 208 | 0.0% | 7.1 |
 
 ## Target keywords (seo/keywords.csv: the 30 largest P1 keywords)
 
@@ -83,7 +83,7 @@ Website store intent: 5.0% of 1549 visitors clicked an App Store/Play link (GA4,
 | trip itinerary template | `/blog/travel-itinerary-template-2026` | 9900 | 0 | not ranking |
 | i-94 travel history | `/blog/how-to-find-your-travel-history` | 4400 | 0 | not ranking |
 | wanderlog vs tripit | `/blog/wanderlog-vs-tripit` | 4400 | 0 | not ranking |
-| flight time calculator | `/tools/flight-arrival-time-calculator` | 3600 | 177 | 9.6 |
+| flight time calculator | `/tools/flight-arrival-time-calculator` | 3600 | 187 | 9.6 |
 | best travel apps for planning | `/blog/best-travel-apps-2025` | 2900 | 0 | not ranking |
 | flight travel time estimator | `/tools/flight-arrival-time-calculator` | 2400 | 0 | not ranking |
 | google doc itinerary template | `/templates/travel-itinerary-google-docs` | 1900 | 0 | not ranking |
@@ -98,7 +98,7 @@ Website store intent: 5.0% of 1549 visitors clicked an App Store/Play link (GA4,
 | google docs itinerary template | `/templates/travel-itinerary-google-docs` | 1300 | 0 | not ranking |
 | travel itinerary template google sheets | `/templates/travel-itinerary-google-sheets` | 1300 | 0 | not ranking |
 | free travel itinerary template | `/blog/travel-itinerary-template-2026` | 1300 | 0 | not ranking |
-| tripcase | `/blog/tripcase-shutdown-what-now` | 1300 | 1097 | 10.1 |
+| tripcase | `/blog/tripcase-shutdown-what-now` | 1300 | 1115 | 9.9 |
 | best trip planning app | `/blog/best-travel-apps-2025` | 1000 | 0 | not ranking |
 | hotel cancellation policy | `/blog/hotel-cancellation-policies` | 1000 | 0 | not ranking |
 | itinerary template free | `/blog/travel-itinerary-template-2026` | 1000 | 0 | not ranking |
@@ -204,4 +204,4 @@ Website store intent: 5.0% of 1549 visitors clicked an App Store/Play link (GA4,
 
 ## Site health
 
-PASS — 0 failures, 0 warnings (https://trip-cache.com, 2026-12-16).
+PASS — 0 failures, 0 warnings (https://trip-cache.com, 2026-12-17).

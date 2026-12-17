@@ -1,6 +1,6 @@
 {
   "source": "Google Play Console Cloud Storage statistics export",
-  "generatedAt": "2026-12-16T18:42:00.622Z",
+  "generatedAt": "2026-12-17T14:55:36.398Z",
   "packageName": "app.tripcache",
   "reportingLagDays": "3-7",
   "filesProcessed": [
@@ -10,22 +10,14 @@
     "installs_app.tripcache_202609_country.csv"
   ],
   "totals28Days": {
-    "userInstalls": 27,
-    "userUninstalls": 23,
-    "deviceInstalls": 26,
+    "userInstalls": 29,
+    "userUninstalls": 24,
+    "deviceInstalls": 28,
     "deviceUninstalls": 0
   },
-  "latestReportedDate": "2026-12-12",
+  "latestReportedDate": "2026-12-13",
   "latestInstalledAudience": 39,
   "daily": [
-    {
-      "date": "2026-09-12",
-      "dailyUserInstalls": 2,
-      "dailyUserUninstalls": 0,
-      "dailyDeviceInstalls": 1,
-      "dailyDeviceUninstalls": 0,
-      "activeDeviceInstalls": 24
-    },
     {
       "date": "2026-09-13",
       "dailyUserInstalls": 0,
@@ -753,6 +745,14 @@
       "dailyDeviceInstalls": 3,
       "dailyDeviceUninstalls": 0,
       "activeDeviceInstalls": 39
+    },
+    {
+      "date": "2026-12-13",
+      "dailyUserInstalls": 2,
+      "dailyUserUninstalls": 1,
+      "dailyDeviceInstalls": 2,
+      "dailyDeviceUninstalls": 0,
+      "activeDeviceInstalls": 39
     }
   ],
   "countries": [
@@ -777,6 +777,11 @@
       "dailyUserUninstalls": 4
     },
     {
+      "country": "PH",
+      "dailyUserInstalls": 4,
+      "dailyUserUninstalls": 3
+    },
+    {
       "country": "DE",
       "dailyUserInstalls": 3,
       "dailyUserUninstalls": 1
@@ -785,11 +790,6 @@
       "country": "ID",
       "dailyUserInstalls": 3,
       "dailyUserUninstalls": 4
-    },
-    {
-      "country": "PH",
-      "dailyUserInstalls": 3,
-      "dailyUserUninstalls": 2
     },
     {
       "country": "SE",
@@ -880,6 +880,11 @@
       "country": "TN",
       "dailyUserInstalls": 1,
       "dailyUserUninstalls": 2
+    },
+    {
+      "country": "HN",
+      "dailyUserInstalls": 1,
+      "dailyUserUninstalls": 0
     },
     {
       "country": "BM",
