@@ -1,17 +1,17 @@
-# Google Play summary — 2026-12-18
+# Google Play summary — 2026-12-19
 
-Generated 2026-12-17T14:55:53.950Z by `npm run aso:feed`.
+Generated 2026-12-18T14:40:48.129Z by `npm run aso:feed`.
 
 ## Installs, last 28 reported days (Play Console)
 
-- User installs: 29 · uninstalls 24 · installed audience 39
-- Latest report: 2026-12-13 (Play reports lag 3–7 days)
+- User installs: 29 · uninstalls 24 · installed audience 40
+- Latest report: 2026-12-14 (Play reports lag 3–7 days)
 - Top countries: US 11, GB 7, AU 6, IN 5, PH 4, DE 3, ID 3, SE 3
 
 ## Quality (store ranking factor)
 
 - Crash-free users: 89.29% (dashboard baseline 2026-07-19–2026-08-17)
-- Automated 30 days: 4 fatal/ANR events on 2 installs across 1 issues
+- Automated 30 days: 7 fatal/ANR events on 4 installs across 2 issues
 
 ## In-app funnel (GA4)
 
@@ -30,11 +30,11 @@ Generated 2026-12-17T14:55:53.950Z by `npm run aso:feed`.
 
 ## Revenue (RevenueCat, AUD, both platforms combined)
 
-- MRR A$50.0533894364 · active subscriptions 6 · active trials 1 · new customers (28d) 54
+- MRR A$50.0533894364 · active subscriptions 6 · active trials 1 · new customers (28d) 57
 
 ## Data sources
 
-- app-store-connect: **SUCCESS** (fresh) — 41 official App Store first-time downloads in the latest 28 reported days; latest report 2026-12-15.
+- app-store-connect: **SUCCESS** (fresh) — 45 official App Store first-time downloads in the latest 28 reported days; latest report 2026-12-16.
 - google-play: **SUCCESS** (fresh) — 29 official Play user installs in the latest 28 reported days.
 - revenuecat: **SUCCESS** (fresh) — Automated through RevenueCat API v2 with charts/metrics read-only access.
 - firebase-crashlytics: **SUCCESS** (fresh) — Automated raw fatal/ANR event collection from the Firebase Crashlytics BigQuery export; official dashboard baseline retained for crash-free percentages.
