@@ -1,6 +1,6 @@
-# Google Play summary — 2026-12-19
+# Google Play summary — 2026-12-20
 
-Generated 2026-12-18T14:40:48.129Z by `npm run aso:feed`.
+Generated 2026-12-19T13:53:06.694Z by `npm run aso:feed`.
 
 ## Installs, last 28 reported days (Play Console)
 
@@ -15,26 +15,26 @@ Generated 2026-12-18T14:40:48.129Z by `npm run aso:feed`.
 
 ## In-app funnel (GA4)
 
-- installProxy: 36 users
+- installProxy: 38 users
 - signUp: not instrumented
-- onboardingComplete: 12 users
-- activation: 0 users
-- paywallView: 8 users
+- onboardingComplete: 13 users
+- activation: 1 users
+- paywallView: 10 users
 - trialStart: not instrumented
 - purchase: not instrumented
 
 ## Where new users come from (GA4 first-user source)
 
-- (direct) / (none): 22 new users
-- google-play / organic: 14 new users
+- (direct) / (none): 23 new users
+- google-play / organic: 15 new users
 
 ## Revenue (RevenueCat, AUD, both platforms combined)
 
-- MRR A$50.0533894364 · active subscriptions 6 · active trials 1 · new customers (28d) 57
+- MRR A$60.0487471764 · active subscriptions 7 · active trials 1 · new customers (28d) 58
 
 ## Data sources
 
-- app-store-connect: **SUCCESS** (fresh) — 45 official App Store first-time downloads in the latest 28 reported days; latest report 2026-12-16.
+- app-store-connect: **SUCCESS** (fresh) — 47 official App Store first-time downloads in the latest 28 reported days; latest report 2026-12-17.
 - google-play: **SUCCESS** (fresh) — 29 official Play user installs in the latest 28 reported days.
 - revenuecat: **SUCCESS** (fresh) — Automated through RevenueCat API v2 with charts/metrics read-only access.
 - firebase-crashlytics: **SUCCESS** (fresh) — Automated raw fatal/ANR event collection from the Firebase Crashlytics BigQuery export; official dashboard baseline retained for crash-free percentages.
