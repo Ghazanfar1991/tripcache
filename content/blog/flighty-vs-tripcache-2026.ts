@@ -8,7 +8,7 @@ export const metadata: BlogFrontmatter = {
   description:
     "Compare Flighty and TripCache for flight alerts, itinerary import, cancellation reminders, documents, receipts, expenses, platforms, and current pricing.",
   date: "2026-03-12",
-  updatedAt: "2026-11-01",
+  updatedAt: "2026-12-22",
   author: "TripCache Editorial Team",
   readTime: "9 min read",
   category: "Comparison",
@@ -101,7 +101,7 @@ Keep the airline's official app or website accessible for final operational and 
 Flighty and TripCache use different feature bundles, so an annual price comparison by itself is misleading.
 
 - Flighty's official site currently lists Pro at $59.99 per year and offers the Pro experience on a first flight, with some import features excluded from that complimentary flight.
-- TripCache Basic is free and includes cancellation-deadline reminders, check-in reminders, documents, expenses, and CSV and PDF export. TripCache Pro costs $5.99 a month, or $49.99 a year on Google Play and $50.00 a year on the App Store, and adds email import, live flight-status alerts, and Live Activity and widgets. Check the current [TripCache pricing page](/pricing) or in-app store sheet before subscribing.
+- TripCache Basic is free and includes cancellation-deadline reminders, check-in reminders (timed for [when online check-in opens](/blog/when-does-online-check-in-open)), documents, expenses, and CSV and PDF export. TripCache Pro costs $5.99 a month, or $49.99 a year on Google Play and $50.00 a year on the App Store, and adds email import, live flight-status alerts, and Live Activity and widgets. Check the current [TripCache pricing page](/pricing) or in-app store sheet before subscribing.
 
 Value depends on the job. A traveler who wants early disruption context may find Flighty's specialist tools more valuable. A traveler who wants to organize refundable hotels, tickets, documents, and receipts may get more value from TripCache's broader workflow.
 

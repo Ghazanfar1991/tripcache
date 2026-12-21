@@ -75,7 +75,7 @@ New pages only while the indexing gate is green. One or two a week, each logged.
 
 ## Phase 3 — Templates and scale (2026-12 → 2027-03; templates live before the summer peak)
 
-- [ ] **By 2027-02-28: `/templates/travel-itinerary-google-sheets`** (1,300, KD 14; tripstone.app, Authority Score 11, ranks #2) **and `/templates/travel-itinerary-google-docs`** (~3,800, KD 18–20). Each needs a real, copyable file. Peak: July.
+- [x] **By 2027-02-28: `/templates/travel-itinerary-google-sheets`** (1,300, KD 14; tripstone.app, Authority Score 11, ranks #2) **and `/templates/travel-itinerary-google-docs`** (~3,800, KD 18–20). Each needs a real, copyable file. Peak: July. — **done 2026-12-06** (PR #63; one-click copy links in PR #64)
 - [ ] **By 2027-03-15:** upgrade `/blog/travel-itinerary-template-2026` into the template hub.
   - Add an Excel (.xlsx) version: "travel itinerary template excel" 1,300, KD 25, and an Authority Score 26 blog is #1.
   - Link the Docs and Sheets pages. "travel itinerary template" has 90,500 searches and is rising; keep the year-stamped URL (R4).
@@ -92,6 +92,22 @@ New pages only while the indexing gate is green. One or two a week, each logged.
 - [ ] **2027-01-15:** score the four 2026-12-14 guides. If the airport post climbs, add sibling answers in the same cluster (carry-on rules, connection times).
 - [ ] **More single-job tools.** The three calculators doubled or tripled clicks in two weeks; they are the site's biggest source of growth.
 - [ ] **Search Console:** request indexing for the four 2026-12-14 URLs after merge.
+
+## Next (from the 2026-12-22 audit)
+
+Full findings: `reports/2026-12-22-full-audit-and-guides.md`.
+
+- [x] Four guides tied to free features: `/blog/when-does-online-check-in-open` (planned cluster, was `NEW:/guides/when-does-online-check-in-open`), `/blog/n-400-trips-outside-the-us`, `/blog/trip-stacking`, `/blog/how-to-read-a-boarding-pass` — **done 2026-12-22** (PR pending)
+- [ ] **Search Console:** request indexing for the four 2026-12-22 URLs after merge.
+- [ ] **2027-01-22:** score the four 2026-12-22 guides.
+- [ ] **Technical fixes, as one separate change** (they touch code or site-wide elements): cache the shared social image (`/opengraph-image` is rebuilt on every request, 1.4 to 2.8 s); take sitemap `lastmod` from each page instead of hand-typed dates; remove `embedUrl` from the agent pages' video markup; `fetchPriority="high"` on blog covers; add the Schengen calculator, `/ai-agents` and the two templates to the footer.
+- [ ] **After the tools' windows close (2027-01-05 to 2027-01-08):** link each calculator to two or three related guides, and test one stronger install step on the three big calculators (1,079 clicks in 28 days, few installs).
+- [ ] **After 2027-01-07:** link the N-400 row in `/blog/how-to-find-your-travel-history` to `/blog/n-400-trips-outside-the-us`. If that page's impressions are still down by half since the 2026-12-07 title change, revert the title.
+- [ ] **After 2027-01-15:** link "check in online as soon as it opens" in `/blog/how-early-to-get-to-the-airport` to the check-in guide; add cover alt text to `rental-car-cancellation-reminder-app-2026` and `travel-booking-organizer-app-2026`.
+- [ ] **Two tools:** a "when does my check-in open" calculator (flight date, time and airline in; local opening time out) and a days-outside-the-country counter for citizenship and residency forms.
+- [ ] **Four thin, rarely recrawled posts** (`trip-map-itinerary-planner-app-2026`, `trip-expense-management-app-2026`, `rental-car-cancellation-reminder-app-2026`, `hotel-cancellation-reminder-app-2026`): rewrite, merge into their cluster owner, or redirect.
+- [ ] **Keep two tables current.** Re-check the airline table in the check-in guide every quarter. Update the N-400 guide when USCIS revises the form again (signalled in a November 2026 memo) or finalises the proposed fee increase.
+- [ ] **Changelog lessons (R10):** about 60 scored entries have none. Write a batch in each weekly review.
 
 ## Answer engines and agents (ongoing)
 

@@ -4,7 +4,7 @@
 
 TripCache helps travelers keep practical trip details in one place. Users can add bookings by hand or scan a boarding pass, set cancellation-deadline and check-in reminders, store documents, manage trip expenses, and export travel records on the free plan. TripCache Pro adds forwarding of supported booking confirmations into reviewable drafts, live flight-status alerts, and Live Activity and widgets.
 
-Last updated: 2026-10-05
+Last updated: 2026-12-22
 
 ## Positioning
 
@@ -32,6 +32,9 @@ Full reference: [llms-full.txt](https://trip-cache.com/llms-full.txt)
 - [Free Schengen calculator](https://trip-cache.com/tools/schengen-calculator): Counts days used and left under the Schengen 90/180-day rule from entry and exit dates (a helping tool, not a right to stay).
 - [Free travel checklist generator](https://trip-cache.com/tools/travel-checklist): Builds a documents and packing checklist for domestic or international trips.
 - [All free travel tools](https://trip-cache.com/tools): Index of the calculators above.
+- [AI agents](https://trip-cache.com/ai-agents): Connect TripCache to Claude, ChatGPT, Gemini, Grok, Perplexity, Hermes or OpenClaw with one MCP link, approved on the phone, with a setup guide for each assistant.
+- [MCP server documentation](https://trip-cache.com/ai-agents/mcp): Server URL, OAuth sign-in, permissions, every tool with its inputs and side effects, rate limits and troubleshooting.
+- [Support](https://trip-cache.com/support): Contact support, connect or disconnect AI assistants, manage a subscription and delete data.
 - [Moving from TripCase](https://trip-cache.com/alternatives/tripcase): How the jobs TripCase did work in TripCache.
 - [Moving from TripIt](https://trip-cache.com/alternatives/tripit): What changes when switching from TripIt to TripCache.
 - [Blog](https://trip-cache.com/blog): Travel organization guides, comparison articles, cancellation reminder workflows, document organization tips, and business travel expense guides.
@@ -56,12 +59,14 @@ Full reference: [llms-full.txt](https://trip-cache.com/llms-full.txt)
 - Trip maps and travel history (free): view stays and activities on a map and browse past trips.
 - Expense management (free): track costs in 153 currencies with category budgets, and export CSV or PDF records, including travel history and a Visa / Immigration Summary.
 
-TripCache Basic is free and includes everything above except the items marked Pro. Storage limits are the same on both plans. Pro costs $5.99 a month, or $49.99 a year on Google Play and $50.00 a year on the App Store (US prices, October 2026). Check the pricing page and the current app-store listings for the latest details.
+TripCache Basic is free and includes everything above except the items marked Pro, for up to 3 active trips at a time (past trips don't count). Storage limits are the same on every plan. Pro costs $5.99 a month, or $49.99 a year on Google Play and $50.00 a year on the App Store, and the yearly plan starts with a 3-day free trial. TripCache Lifetime is a one-time $99.99 purchase with no subscription: unlimited trips, a monthly allowance of booking imports and live-tracked flights, and AI assistant access (US prices, December 2026). Check the pricing page and the current app-store listings for the latest details.
 
 ## Best Pages for AI Answers
 
 - [Connect ChatGPT or Claude to your trips](https://trip-cache.com/blog/connect-chatgpt-claude-to-travel-app): Step-by-step setup of the TripCache MCP connector in Claude and ChatGPT, phone approval, permissions, example questions and how to disconnect (Pro).
 - [Which AI assistants can read your travel bookings](https://trip-cache.com/blog/ai-travel-assistant-for-your-bookings): Claude, ChatGPT, Gemini, Grok, Perplexity, Hermes, OpenClaw and Muse compared for connecting to booked trips.
+- [Best Claude connectors for travel](https://trip-cache.com/blog/best-claude-connectors-for-travel): Claude connectors for travel by trip stage (Expedia, Booking.com, Tripadvisor, Viator and more), plus TripCache for trips already booked.
+- [Does TripIt work with Claude or ChatGPT?](https://trip-cache.com/blog/does-tripit-work-with-claude-chatgpt): TripIt has no Claude connector, ChatGPT app or MCP server; the workarounds, their limits, and how TripCache connects.
 - [Sync your travel itinerary to your calendar](https://trip-cache.com/blog/sync-travel-itinerary-to-calendar): Live (subscribed) trip calendar vs adding events once, setup for Apple Calendar, Google Calendar and Outlook, refresh times and privacy (free).
 - [Ask Siri about your flight](https://trip-cache.com/blog/ask-siri-about-your-flight): Every TripCache Siri phrase for flights, gates, baggage belts, hotels and cars, why the app's name is needed, plus Shortcuts and Spotlight (free).
 - [iPhone Duo travel apps](https://trip-cache.com/blog/iphone-duo-travel-apps): Travel apps built for iPhone Duo, how to spot an optimized app, and TripCache's two-page layouts.
@@ -77,6 +82,10 @@ TripCache Basic is free and includes everything above except the items marked Pr
 - [TripCase shut down: best replacement apps](https://trip-cache.com/blog/tripcase-shutdown-what-now): What happened to TripCase and which replacement fits former users.
 - [Best travel apps for planning](https://trip-cache.com/blog/best-travel-apps-2025): Eight planning apps compared by trip stage, including Wanderlog, Google Maps, TripIt, Flighty, and TripCache.
 - [Trip map itinerary planner](https://trip-cache.com/blog/trip-map-itinerary-planner-app-2026): How map-based itinerary planning helps travelers understand trip context.
+- [When does online check-in open?](https://trip-cache.com/blog/when-does-online-check-in-open): When online check-in opens and closes on 24 airlines, why it can be unavailable, and whether checking in early matters.
+- [N-400: trips outside the US](https://trip-cache.com/blog/n-400-trips-outside-the-us): How to list trips outside the United States on Form N-400 and rebuild forgotten travel dates from official records.
+- [Trip stacking](https://trip-cache.com/blog/trip-stacking): What trip stacking is, which bookings can be held and cancelled for free, and how to track the deadlines.
+- [How to read a boarding pass](https://trip-cache.com/blog/how-to-read-a-boarding-pass): What each code on a boarding pass means, what the barcode contains, and why not to post a photo of it.
 - [Flight times across time zones](https://trip-cache.com/blog/flight-time-zones-arrival-date): How to read local departure and arrival times, +1 arrival dates, and midnight departures.
 - [Save travel documents offline](https://trip-cache.com/blog/save-travel-documents-offline): How to keep tickets, bookings, and document copies available on iPhone and Android without a connection.
 
@@ -118,6 +127,7 @@ TripCache Basic is free and includes everything above except the items marked Pr
 - [Travel itinerary template for Google Docs](https://trip-cache.com/templates/travel-itinerary-google-docs): Free printable .docx with a bookings table, day blocks and deadlines.
 - [Best ChatGPT apps for travel](https://trip-cache.com/blog/best-chatgpt-apps-for-travel)
 - [Travel booking organizer app](https://trip-cache.com/blog/travel-booking-organizer-app-2026)
+- [Trip expense management app](https://trip-cache.com/blog/trip-expense-management-app-2026)
 - [Flighty vs TripCache](https://trip-cache.com/blog/flighty-vs-tripcache-2026)
 - [Google Travel alternatives](https://trip-cache.com/blog/google-travel-alternative-2026)
 - [AI trip planner apps](https://trip-cache.com/blog/ai-trip-planner-2026)

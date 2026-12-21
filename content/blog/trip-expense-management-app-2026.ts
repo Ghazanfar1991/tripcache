@@ -14,6 +14,7 @@ export const metadata: BlogFrontmatter = {
   readTime: "9 min read",
   category: "Business Travel",
   image: "/blog-cover-trip-expense-management.webp",
+  imageAlt: "Travel receipts, a passport, cash, a card wallet and a calculator on a desk beside a spending chart, with an airport outside at dusk",
   keywords: [
     "trip expense management app",
     "travel expense management app",

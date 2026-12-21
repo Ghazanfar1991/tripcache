@@ -9,7 +9,7 @@ export const metadata: BlogFrontmatter = {
   description:
     "Travel apps built for iPhone Duo, how to spot an optimized app, and how TripCache splits trips, flights and documents across the fold without a jump.",
   date: "2026-10-29",
-  updatedAt: "2026-10-29",
+  updatedAt: "2026-12-22",
   author: "TripCache Editorial Team",
   readTime: "7 min read",
   category: "Guide",
@@ -90,7 +90,7 @@ Open the Duo and hold it in portrait, and TripCache stacks the same two pages: w
 
 ## Tips for using a foldable on a trip
 
-- **Boarding pass on the outer screen.** Scanners read it the same way, and you don't need to open the phone in a queue.
+- **Boarding pass on the outer screen.** Scanners read it the same way, and you don't need to open the phone in a queue. If the codes printed on it are a mystery, see [how to read a boarding pass](/blog/how-to-read-a-boarding-pass).
 - **Open it for the planning moments:** checking a hotel against its confirmation, reading a long itinerary, or comparing a trip map with the day's plans.
 - **Keep documents available offline.** A bigger screen doesn't help when there's no signal. See [how to save travel documents offline](/blog/save-travel-documents-offline).
 

@@ -9,7 +9,7 @@ export const metadata: BlogFrontmatter = {
   description:
     "Compare AI trip planners and AI travel organizers by workflow, inputs, outputs, limitations, privacy choices, and the point in a trip when each is useful.",
   date: "2026-03-20",
-  updatedAt: "2026-08-26",
+  updatedAt: "2026-12-22",
   author: "TripCache Editorial Team",
   readTime: "9 min read",
   category: "Guide",
@@ -131,7 +131,7 @@ An itinerary is a convenient view, not a replacement for the provider. Keep the 
 7. Record refundable booking deadlines.
 8. Recheck live status in the provider's official app before travel.
 
-For step-by-step import guidance, see [how email-to-itinerary automation works](/features/email-to-itinerary). For refundable stays, use the [hotel cancellation reminder workflow](/blog/hotel-cancellation-reminder-app-2026).
+For step-by-step import guidance, see [how email-to-itinerary automation works](/features/email-to-itinerary). For refundable stays, use the [hotel cancellation reminder workflow](/blog/hotel-cancellation-reminder-app-2026). If a planner leaves you holding two versions of the same trip, read [how trip stacking works](/blog/trip-stacking) before the first deadline arrives.
 
 ## Bottom Line
 

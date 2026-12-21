@@ -40,10 +40,18 @@ import * as HowEarlyAirport from "@/content/blog/how-early-to-get-to-the-airport
 import * as MissedFlight from "@/content/blog/what-happens-if-you-miss-your-flight"
 import * as CarRentalCancellationPolicies from "@/content/blog/car-rental-cancellation-policies"
 import * as FindItineraryWithoutEmail from "@/content/blog/find-itinerary-without-confirmation-email"
+import * as OnlineCheckInOpens from "@/content/blog/when-does-online-check-in-open"
+import * as N400Trips from "@/content/blog/n-400-trips-outside-the-us"
+import * as TripStacking from "@/content/blog/trip-stacking"
+import * as ReadBoardingPass from "@/content/blog/how-to-read-a-boarding-pass"
 
 type BlogPostModule = { metadata: BlogFrontmatter; body: string; faq?: BlogFaq[] }
 
 const rawPosts: BlogPostModule[] = [
+  OnlineCheckInOpens,
+  TripStacking,
+  ReadBoardingPass,
+  N400Trips,
   LostLuggage,
   FlightCancelledRights,
   HowEarlyAirport,
