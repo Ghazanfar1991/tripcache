@@ -27,6 +27,7 @@ Where things live:
 - **Feature / alternative landing pages:** `lib/seo-page-data.ts`, rendered by `app/features/[slug]` and `app/alternatives/[slug]`.
 - **Other pages:** `app/**/page.tsx`. **Sitemap:** `app/sitemap.ts`. **Redirects:** `next.config.mjs`.
 - **When the date changes,** update `updatedAt` on posts. Don't change a post's `date`.
+- **Any other page:** its sitemap date is in `lib/page-dates.json` (R15). After editing the page, run `npm run seo:dates -- update --only "/path" --date <expected production date>`; add `--keep-dates` instead when the edit didn't change what the page says. A new page needs an entry there with its `sources`.
 
 Use the installed SEO skills where they fit. Base the work on our data (Search Console queries for the page in `seo/data/search-console/keyword-map.json`, plus `seo/research/`), not generic advice:
 - **New article or big rewrite:** `searchfit-seo:content-brief` first, then `seo-article-writer-faq:seo-article-writer` or `searchfit-seo:create-content`. Run `seo-article-writer-faq:seo-article-audit` on the result.

@@ -1,10 +1,9 @@
-import "./secondary.css"
-
 import Image from "next/image"
 import { ArrowLeft, Compass } from "lucide-react"
 
 import { Footer } from "@/components/footer"
 import { ButtonLink, PageHero, SitePage } from "@/components/site/kit"
+import { scriptFont } from "@/components/site/script-font"
 
 export default function NotFound() {
   return (
@@ -22,7 +21,7 @@ export default function NotFound() {
               Route not found
             </span>
             <figcaption className="absolute inset-x-6 bottom-6 text-white">
-              <span className="block font-tc-script text-[44px] leading-[0.9] sm:text-[52px]">Trip to</span>
+              <span className={`${scriptFont.variable} block font-tc-script text-[44px] leading-[0.9] sm:text-[52px]`}>Trip to</span>
               <span className="mt-1 block font-tc-display text-[64px] font-semibold leading-none tracking-[-0.02em] [font-variant-numeric:tabular-nums] sm:text-[76px]">
                 404
               </span>

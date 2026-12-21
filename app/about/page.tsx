@@ -1,5 +1,3 @@
-import "../secondary.css"
-
 import type { Metadata } from "next"
 import Image from "next/image"
 import { ArrowLeft, CalendarClock, Check, FileSpreadsheet, Mail, MailCheck } from "lucide-react"

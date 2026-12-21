@@ -6,6 +6,7 @@ import Link from "next/link"
 import { Fragment, type ComponentProps, type ReactNode } from "react"
 import { Bloom } from "@/components/home/category"
 import { StoreBadges } from "@/components/home/store-badges"
+import { scriptFont } from "./script-font"
 
 export function cx(...parts: (string | false | null | undefined)[]) {
   return parts.filter(Boolean).join(" ")
@@ -64,7 +65,7 @@ export function PageHero({
       >
         <div className={cx(align === "center" && !aside ? "mx-auto max-w-[820px] text-center" : "max-w-[760px]")}>
           {breadcrumb}
-          {script ? <p className="font-tc-script text-[clamp(36px,4vw,52px)] leading-[0.9] text-tc-violet">{script}</p> : null}
+          {script ? <p className={`${scriptFont.variable} font-tc-script text-[clamp(36px,4vw,52px)] leading-[0.9] text-tc-violet`}>{script}</p> : null}
           <h1 className="text-balance font-tc-display text-[clamp(40px,5.2vw,72px)] font-semibold leading-[1.03] tracking-[-0.02em] text-tc-ink">
             {title}
           </h1>
@@ -285,7 +286,7 @@ export function CtaBand({
         <Bloom className="tc-drift -right-28 -top-32 size-[460px] opacity-50" color="#d82d7e" />
         <Bloom className="tc-drift-slow -bottom-40 -left-24 size-[420px] opacity-40" color="#6366f1" />
         <div className="relative mx-auto max-w-[720px]">
-          <p className="font-tc-script text-[clamp(34px,4vw,48px)] leading-none text-[#e4dcff]">Trip to</p>
+          <p className={`${scriptFont.variable} font-tc-script text-[clamp(34px,4vw,48px)] leading-none text-[#e4dcff]`}>Trip to</p>
           <h2 className="mt-2 text-balance font-tc-display text-[clamp(30px,4vw,50px)] font-semibold leading-[1.08] tracking-[-0.02em]">{title}</h2>
           <p className="mx-auto mt-4 max-w-[52ch] text-pretty text-[17px] leading-8 text-[#e4dcff]">{text}</p>
           <StoreBadges placement={placement} className="mt-8 justify-center" />

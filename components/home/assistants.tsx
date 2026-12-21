@@ -213,7 +213,7 @@ function ChatDemo() {
 
         <div className="flex items-center justify-between border-b border-tc-line px-5 py-3.5" aria-hidden="true">
           <p key={exchange.agent} className="tc-chat-in flex items-center gap-2.5 text-[14px] font-semibold text-tc-ink">
-            <AgentLogo id={exchange.agent} size={26} />
+            <AgentLogo lazy id={exchange.agent} size={26} />
             {agentName(exchange.agent)}
           </p>
           <span className="inline-flex items-center gap-2 rounded-full bg-tc-mist py-1 pl-1 pr-3 text-[12.5px] font-medium text-tc-ink-2">
@@ -332,7 +332,7 @@ function AgentOrbit() {
           <div className="absolute left-1/2 top-1/2 grid size-[27%] -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-[#5B35D2] shadow-[0_0_60px_-6px_rgba(139,92,255,0.8)]">
             <span className="tc-hub-ring absolute inset-0 rounded-full bg-[#8B5CFF]/30" aria-hidden="true" />
             <span key={selected} className="tc-orbit-pop relative">
-              <AgentLogo id={selected} size={64} className="scale-[0.8] sm:scale-100" />
+              <AgentLogo lazy id={selected} size={64} className="scale-[0.8] sm:scale-100" />
             </span>
           </div>
 
@@ -355,7 +355,7 @@ function AgentOrbit() {
                         on ? "scale-110 opacity-100 shadow-[0_0_26px_2px_rgba(183,155,255,0.55)]" : "opacity-55 group-hover:opacity-90"
                       }`}
                     >
-                      <AgentLogo id={item.id} size={48} className="scale-[0.82] sm:scale-100" />
+                      <AgentLogo lazy id={item.id} size={48} className="scale-[0.82] sm:scale-100" />
                     </span>
                     <span className={`whitespace-nowrap text-[11.5px] sm:text-[12.5px] ${on ? "font-semibold text-white" : "font-medium text-white/55"}`}>
                       {item.name}
@@ -382,7 +382,7 @@ function AgentOrbit() {
               }`}
             >
               <div className="flex items-center gap-3">
-                <AgentLogo id={item.id} size={30} />
+                <AgentLogo lazy id={item.id} size={30} />
                 <p className="flex-1 text-[16px] font-bold text-white">{item.soon ? `${item.name} is coming` : `Connect ${item.name}`}</p>
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-white/[0.08] px-2.5 py-1 text-[11.5px] font-semibold text-white/75">
                   <span className={`size-1.5 rounded-full ${item.soon ? "bg-white/40" : "bg-[#12b76a]"}`} />
@@ -447,7 +447,7 @@ function Walkthrough({ videos }: { videos: { key: AgentId; label: string; video:
                   item.key === current.key ? "bg-tc-violet text-white" : "text-tc-ink-2 hover:bg-tc-mist"
                 }`}
               >
-                <AgentLogo id={item.key} size={24} />
+                <AgentLogo lazy id={item.key} size={24} />
                 {item.label}
               </button>
             ))}

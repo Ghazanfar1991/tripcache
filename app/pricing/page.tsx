@@ -1,5 +1,3 @@
-import "../secondary.css"
-
 import Link from "next/link"
 import { ArrowRight, Bot, Check, MailCheck, Plane, ShieldCheck, Smartphone } from "lucide-react"
 

@@ -1,5 +1,3 @@
-import "../../secondary.css"
-
 import type { Metadata } from "next"
 import Link from "next/link"
 import { notFound } from "next/navigation"
@@ -75,7 +73,6 @@ function schemaFor(agent: AiAgentGuide, video?: { poster?: string; mp4?: string;
       duration: `PT${agent.video.seconds}S`,
       thumbnailUrl: video.poster ? `${SITE_URL}${video.poster}` : undefined,
       contentUrl: `${SITE_URL}${video.mp4 ?? video.webm}`,
-      embedUrl: url,
     })
   }
   graph.push({

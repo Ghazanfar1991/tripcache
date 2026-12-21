@@ -1,5 +1,3 @@
-import "../../secondary.css"
-
 import { Footer } from "@/components/footer"
 import { Calendar, Clock, ArrowLeft } from "lucide-react"
 import Link from "next/link"

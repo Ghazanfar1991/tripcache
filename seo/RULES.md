@@ -76,3 +76,6 @@ Read this before changing anything that search engines see. Every rule exists be
 - *Why:* in October 2026, `robots.txt` explicitly invited GPTBot, ClaudeBot and Claude-User, but Cloudflare's AI bot policy (Training: Disallow) returned 403 to them. That was about 12,000 refused AI-crawler requests in 7 days. The support email was also hidden from crawlers by Cloudflare's email obfuscation.
 - *Manual:* after any Cloudflare or robots change, check AI Crawl Control → Metrics → Status codes. 403s should only come from attack probes (`.env`, `/actuator`), not from named crawlers.
 
+**R15. Sitemap dates come from the pages, never from a typed date.** Blog posts use their `updatedAt`. Every other page's date lives in `lib/page-dates.json`, locked to a fingerprint of the page's source files. When a page changes, run `npm run seo:dates -- update` (`--keep-dates` if the edit didn't change what the page says).
+- *Why:* in December 2026 the sitemap still said 2026-10-05 for the home page, pricing, `/tools`, the flight time calculator and the six landing pages, all edited between 2026-11-01 and 2026-12-15. Google uses `lastmod` only while it is accurate.
+- *Enforced:* `check-repo.mjs` fails when a page's source files no longer match the fingerprint recorded with its date, and the build fails when a sitemap page has no entry.

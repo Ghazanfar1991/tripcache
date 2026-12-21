@@ -16,7 +16,7 @@ export function ArticleCover({ src, alt, children }: { src: string; alt: string;
   return (
     <div ref={ref} className="tc-cover relative h-full w-full overflow-hidden bg-[#1b1240]">
       <motion.div className="absolute inset-0" style={reduce ? undefined : { scale, y }}>
-        <Image src={src} alt={alt} fill preload sizes="(max-width: 1279px) 100vw, 1240px" className="object-cover" />
+        <Image src={src} alt={alt} fill preload fetchPriority="high" sizes="(max-width: 1279px) 100vw, 1240px" className="object-cover" />
       </motion.div>
       <span aria-hidden="true" className="tc-cover-grade absolute inset-0" />
       {children}

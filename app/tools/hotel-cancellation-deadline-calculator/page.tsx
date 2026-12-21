@@ -1,4 +1,3 @@
-import "../../secondary.css"
 import "../tools.css"
 
 import type { Metadata } from "next"

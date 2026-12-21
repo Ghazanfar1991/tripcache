@@ -3,7 +3,7 @@ import type { Metadata } from "next"
 import { Analytics } from "@vercel/analytics/next"
 import { SpeedInsights } from "@vercel/speed-insights/next"
 import Script from "next/script"
-import { Allura, Fraunces, Inter } from "next/font/google"
+import { Fraunces, Inter } from "next/font/google"
 import { Navigation } from "@/components/navigation"
 import { StoreLinkAnalytics } from "@/components/store-link-analytics"
 import "./globals.css"
@@ -200,10 +200,11 @@ const mobileApplicationSchema = {
 
 const toJsonLd = (schema: object) => JSON.stringify(schema).replace(/</g, "\\u003c")
 
-// The app's own type system: Fraunces display, Inter body, Allura for the "Trip to" script.
+// The app's own type system: Fraunces display and Inter body, preloaded on every route. The Allura "Trip to" script
+// is declared where it is drawn (components/home/script-font.ts, components/site/script-font.ts), so only the
+// home page, the one route that shows it in the first screen, preloads it.
 const fraunces = Fraunces({ subsets: ["latin"], variable: "--font-fraunces", axes: ["opsz", "SOFT"], display: "swap" })
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" })
-const allura = Allura({ subsets: ["latin"], weight: "400", variable: "--font-allura", display: "swap" })
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -298,7 +299,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" data-scroll-behavior="smooth" className={`light ${fraunces.variable} ${inter.variable} ${allura.variable}`} suppressHydrationWarning>
+    <html lang="en" data-scroll-behavior="smooth" className={`light ${fraunces.variable} ${inter.variable}`} suppressHydrationWarning>
       <head>
         <script
           id="organization-schema"

@@ -51,8 +51,11 @@ function OpenClawMark({ size }: { size: number }) {
   )
 }
 
-/** A rounded brand tile. `size` in px; the tile is decorative (name it in nearby text). */
-export function AgentLogo({ id, size, className = "" }: { id: AgentId; size: number; className?: string }) {
+/**
+ * A rounded brand tile. `size` in px; the tile is decorative (name it in nearby text).
+ * Pass `lazy` where the tile sits below the fold, so the one bitmap mark (Hermes) is not preloaded with the page.
+ */
+export function AgentLogo({ id, size, className = "", lazy = false }: { id: AgentId; size: number; className?: string; lazy?: boolean }) {
   const frame = `grid shrink-0 place-items-center overflow-hidden ${className}`
   const style = { width: size, height: size, borderRadius: size * 0.28 }
   const outline = "ring-1 ring-inset ring-black/[0.08]"
@@ -67,7 +70,7 @@ export function AgentLogo({ id, size, className = "" }: { id: AgentId; size: num
   if (id === "hermes") {
     return (
       <span aria-hidden="true" className={`${frame} ${outline} bg-white`} style={style}>
-        <img src="/agents/logos/hermes.webp" alt="" width={size * 0.9} height={size * 0.9} decoding="async" style={{ marginTop: size * 0.1 }} />
+        <img src="/agents/logos/hermes.webp" alt="" width={size * 0.9} height={size * 0.9} loading={lazy ? "lazy" : undefined} decoding="async" style={{ marginTop: size * 0.1 }} />
       </span>
     )
   }
