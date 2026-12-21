@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T14:06:28.386Z",
+  "generatedAt": "2026-12-21T17:34:51.791Z",
   "currency": "AUD",
   "reportingWindow": {
-    "startDate": "2026-09-22",
-    "endDate": "2026-12-21"
+    "startDate": "2026-09-23",
+    "endDate": "2026-12-22"
   },
   "charts": {
     "mrr": {
@@ -1361,6 +1361,18 @@
             ]
           },
           {
+            "display_name": "Flow",
+            "group_display_name": "default",
+            "id": "workflow_id",
+            "object": "chart_filter_option",
+            "options": [
+              {
+                "display_name": "Trip Cache Paywall",
+                "id": "wfd9098255470d4506"
+              }
+            ]
+          },
+          {
             "display_name": "Audience",
             "group_display_name": "default",
             "id": "audience_id",
@@ -1760,6 +1772,12 @@
             "group_display_name": "default",
             "id": "targeting_rule_id",
             "object": "chart_segment_option"
+          },
+          {
+            "display_name": "Flow",
+            "group_display_name": "default",
+            "id": "workflow_id",
+            "object": "chart_segment_option"
           }
         ],
         "user_selectors": {
@@ -1791,7 +1809,7 @@
         "display_name": "MRR",
         "display_type": "default",
         "documentation_link": "dashboard-and-metrics/charts/monthly-recurring-revenue-mrr-chart",
-        "end_date": 1797811200,
+        "end_date": 1797897600,
         "filtering_allowed": true,
         "last_computed_at": null,
         "measures": [
@@ -1810,10 +1828,10 @@
         "segmenting_allowed": true,
         "segments": null,
         "segments_limit": null,
-        "start_date": 1790035200,
+        "start_date": 1790121600,
         "summary": {
           "average": {
-            "MRR": 42.54
+            "MRR": 43
           }
         },
         "unsupported_params": null,
@@ -1821,12 +1839,6 @@
           "revenue_type": "revenue"
         },
         "values": [
-          {
-            "cohort": 1790035200,
-            "incomplete": false,
-            "measure": 0,
-            "value": 17.25
-          },
           {
             "cohort": 1790121600,
             "incomplete": false,
@@ -2357,12 +2369,18 @@
           },
           {
             "cohort": 1797724800,
-            "incomplete": true,
+            "incomplete": false,
             "measure": 0,
             "value": 59.32
           },
           {
             "cohort": 1797811200,
+            "incomplete": true,
+            "measure": 0,
+            "value": 59.32
+          },
+          {
+            "cohort": 1797897600,
             "incomplete": true,
             "measure": 0,
             "value": 59.32
@@ -3783,6 +3801,18 @@
             ]
           },
           {
+            "display_name": "Flow",
+            "group_display_name": "default",
+            "id": "workflow_id",
+            "object": "chart_filter_option",
+            "options": [
+              {
+                "display_name": "Trip Cache Paywall",
+                "id": "wfd9098255470d4506"
+              }
+            ]
+          },
+          {
             "display_name": "Audience",
             "group_display_name": "default",
             "id": "audience_id",
@@ -4190,6 +4220,12 @@
             "group_display_name": "default",
             "id": "transaction_type",
             "object": "chart_segment_option"
+          },
+          {
+            "display_name": "Flow",
+            "group_display_name": "default",
+            "id": "workflow_id",
+            "object": "chart_segment_option"
           }
         ],
         "user_selectors": {
@@ -4225,7 +4261,7 @@
         "display_name": "Revenue",
         "display_type": "default",
         "documentation_link": "dashboard-and-metrics/charts/revenue-chart",
-        "end_date": 1797811200,
+        "end_date": 1797897600,
         "filtering_allowed": true,
         "last_computed_at": null,
         "measures": [
@@ -4252,7 +4288,7 @@
         "segmenting_allowed": true,
         "segments": null,
         "segments_limit": null,
-        "start_date": 1790035200,
+        "start_date": 1790121600,
         "summary": {
           "average": {
             "Revenue": 1.69,
@@ -4268,18 +4304,6 @@
           "revenue_type": "revenue"
         },
         "values": [
-          {
-            "cohort": 1790035200,
-            "incomplete": false,
-            "measure": 0,
-            "value": 0
-          },
-          {
-            "cohort": 1790035200,
-            "incomplete": false,
-            "measure": 1,
-            "value": 0
-          },
           {
             "cohort": 1790121600,
             "incomplete": false,
@@ -5338,13 +5362,13 @@
           },
           {
             "cohort": 1797724800,
-            "incomplete": true,
+            "incomplete": false,
             "measure": 0,
             "value": -9.99
           },
           {
             "cohort": 1797724800,
-            "incomplete": true,
+            "incomplete": false,
             "measure": 1,
             "value": 0
           },
@@ -5356,6 +5380,18 @@
           },
           {
             "cohort": 1797811200,
+            "incomplete": true,
+            "measure": 1,
+            "value": 0
+          },
+          {
+            "cohort": 1797897600,
+            "incomplete": true,
+            "measure": 0,
+            "value": 0
+          },
+          {
+            "cohort": 1797897600,
             "incomplete": true,
             "measure": 1,
             "value": 0
@@ -6720,6 +6756,18 @@
             ]
           },
           {
+            "display_name": "Flow",
+            "group_display_name": "default",
+            "id": "workflow_id",
+            "object": "chart_filter_option",
+            "options": [
+              {
+                "display_name": "Trip Cache Paywall",
+                "id": "wfd9098255470d4506"
+              }
+            ]
+          },
+          {
             "display_name": "Audience",
             "group_display_name": "default",
             "id": "audience_id",
@@ -7119,6 +7167,12 @@
             "group_display_name": "default",
             "id": "targeting_rule_id",
             "object": "chart_segment_option"
+          },
+          {
+            "display_name": "Flow",
+            "group_display_name": "default",
+            "id": "workflow_id",
+            "object": "chart_segment_option"
           }
         ],
         "user_selectors": {}
@@ -7129,7 +7183,7 @@
         "display_name": "Active Subscriptions",
         "display_type": "default",
         "documentation_link": "dashboard-and-metrics/charts/active-subscriptions-chart",
-        "end_date": 1797811200,
+        "end_date": 1797897600,
         "filtering_allowed": true,
         "last_computed_at": null,
         "measures": [
@@ -7148,21 +7202,15 @@
         "segmenting_allowed": true,
         "segments": null,
         "segments_limit": null,
-        "start_date": 1790035200,
+        "start_date": 1790121600,
         "summary": {
           "average": {
-            "Actives": 5.11
+            "Actives": 5.16
           }
         },
         "unsupported_params": null,
         "user_selectors": {},
         "values": [
-          {
-            "cohort": 1790035200,
-            "incomplete": false,
-            "measure": 0,
-            "value": 2
-          },
           {
             "cohort": 1790121600,
             "incomplete": false,
@@ -7693,12 +7741,18 @@
           },
           {
             "cohort": 1797724800,
-            "incomplete": true,
+            "incomplete": false,
             "measure": 0,
             "value": 7
           },
           {
             "cohort": 1797811200,
+            "incomplete": true,
+            "measure": 0,
+            "value": 7
+          },
+          {
+            "cohort": 1797897600,
             "incomplete": true,
             "measure": 0,
             "value": 7
@@ -9031,6 +9085,18 @@
             ]
           },
           {
+            "display_name": "Flow",
+            "group_display_name": "default",
+            "id": "workflow_id",
+            "object": "chart_filter_option",
+            "options": [
+              {
+                "display_name": "Trip Cache Paywall",
+                "id": "wfd9098255470d4506"
+              }
+            ]
+          },
+          {
             "display_name": "Audience",
             "group_display_name": "default",
             "id": "audience_id",
@@ -9424,6 +9490,12 @@
             "group_display_name": "default",
             "id": "targeting_rule_id",
             "object": "chart_segment_option"
+          },
+          {
+            "display_name": "Flow",
+            "group_display_name": "default",
+            "id": "workflow_id",
+            "object": "chart_segment_option"
           }
         ],
         "user_selectors": {}
@@ -9434,7 +9506,7 @@
         "display_name": "Active Trials",
         "display_type": "default",
         "documentation_link": "dashboard-and-metrics/charts/active-trials-chart",
-        "end_date": 1797811200,
+        "end_date": 1797897600,
         "filtering_allowed": true,
         "last_computed_at": null,
         "measures": [
@@ -9453,21 +9525,15 @@
         "segmenting_allowed": true,
         "segments": null,
         "segments_limit": null,
-        "start_date": 1790035200,
+        "start_date": 1790121600,
         "summary": {
           "average": {
-            "Active Trials": 0.38
+            "Active Trials": 0.36
           }
         },
         "unsupported_params": null,
         "user_selectors": {},
         "values": [
-          {
-            "cohort": 1790035200,
-            "incomplete": false,
-            "measure": 0,
-            "value": 1
-          },
           {
             "cohort": 1790121600,
             "incomplete": false,
@@ -9998,7 +10064,7 @@
           },
           {
             "cohort": 1797724800,
-            "incomplete": true,
+            "incomplete": false,
             "measure": 0,
             "value": 1
           },
@@ -10006,7 +10072,13 @@
             "cohort": 1797811200,
             "incomplete": true,
             "measure": 0,
-            "value": 1
+            "value": 0
+          },
+          {
+            "cohort": 1797897600,
+            "incomplete": true,
+            "measure": 0,
+            "value": 0
           }
         ],
         "yaxis": "#",
@@ -11404,6 +11476,18 @@
             ]
           },
           {
+            "display_name": "Flow",
+            "group_display_name": "default",
+            "id": "workflow_id",
+            "object": "chart_filter_option",
+            "options": [
+              {
+                "display_name": "Trip Cache Paywall",
+                "id": "wfd9098255470d4506"
+              }
+            ]
+          },
+          {
             "display_name": "Audience",
             "group_display_name": "default",
             "id": "audience_id",
@@ -11805,6 +11889,12 @@
             "group_display_name": "default",
             "id": "targeting_rule_id",
             "object": "chart_segment_option"
+          },
+          {
+            "display_name": "Flow",
+            "group_display_name": "default",
+            "id": "workflow_id",
+            "object": "chart_segment_option"
           }
         ],
         "user_selectors": {
@@ -11973,11 +12063,11 @@
           },
           {
             "measure": 1,
-            "value": 5
+            "value": 4
           },
           {
             "measure": 2,
-            "value": 2
+            "value": 3
           },
           {
             "measure": 3,
@@ -11985,11 +12075,11 @@
           },
           {
             "measure": 4,
-            "value": 71.43
+            "value": 57.14
           },
           {
             "measure": 5,
-            "value": 28.57
+            "value": 42.86
           },
           {
             "measure": 6,

@@ -1,11 +1,11 @@
-# Google Play summary — 2026-12-21
+# Google Play summary — 2026-12-22
 
-Generated 2026-12-20T14:06:46.984Z by `npm run aso:feed`.
+Generated 2026-12-21T17:35:06.816Z by `npm run aso:feed`.
 
 ## Installs, last 28 reported days (Play Console)
 
-- User installs: 29 · uninstalls 24 · installed audience 40
-- Latest report: 2026-12-16 (Play reports lag 3–7 days)
+- User installs: 29 · uninstalls 23 · installed audience 38
+- Latest report: 2026-12-17 (Play reports lag 3–7 days)
 - Top countries: US 11, GB 7, AU 6, IN 5, PH 4, DE 3, ID 3, SE 3
 
 ## Quality (store ranking factor)
@@ -15,26 +15,26 @@ Generated 2026-12-20T14:06:46.984Z by `npm run aso:feed`.
 
 ## In-app funnel (GA4)
 
-- installProxy: 36 users
+- installProxy: 38 users
 - signUp: not instrumented
-- onboardingComplete: 13 users
-- activation: 1 users
-- paywallView: 10 users
+- onboardingComplete: 14 users
+- activation: 2 users
+- paywallView: 11 users
 - trialStart: not instrumented
 - purchase: not instrumented
 
 ## Where new users come from (GA4 first-user source)
 
-- (direct) / (none): 21 new users
+- (direct) / (none): 23 new users
 - google-play / organic: 15 new users
 
 ## Revenue (RevenueCat, AUD, both platforms combined)
 
-- MRR A$59.3215307464 · active subscriptions 7 · active trials 1 · new customers (28d) 58
+- MRR A$59.3215307464 · active subscriptions 7 · active trials 0 · new customers (28d) 59
 
 ## Data sources
 
-- app-store-connect: **SUCCESS** (fresh) — 48 official App Store first-time downloads in the latest 28 reported days; latest report 2026-12-18.
+- app-store-connect: **SUCCESS** (fresh) — 50 official App Store first-time downloads in the latest 28 reported days; latest report 2026-12-20.
 - google-play: **SUCCESS** (fresh) — 29 official Play user installs in the latest 28 reported days.
 - revenuecat: **SUCCESS** (fresh) — Automated through RevenueCat API v2 with charts/metrics read-only access.
 - firebase-crashlytics: **SUCCESS** (fresh) — Automated raw fatal/ANR event collection from the Firebase Crashlytics BigQuery export; official dashboard baseline retained for crash-free percentages.
