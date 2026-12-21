@@ -1,6 +1,13 @@
-import { readFile } from "node:fs/promises"
+import { readFileSync } from "node:fs"
 import { join } from "node:path"
 import { ImageResponse } from "next/og"
+
+// Read once when this module loads, never inside the handler. With Cache Components an awaited file read
+// during the request is uncached data, so /opengraph-image and /twitter-image were rendered again on every
+// hit (1.4 to 2.8 s each, always a cache miss). With nothing left to await, both are prerendered at build time.
+// Each path is written out in full so the bundler includes just these two files, not the whole project.
+const iconSource = `data:image/png;base64,${readFileSync(join(process.cwd(), "public/app-icon.png")).toString("base64")}`
+const screenshotSource = `data:image/png;base64,${readFileSync(join(process.cwd(), "public/app-screenshot-import-og.png")).toString("base64")}`
 
 export const socialImageAlt =
   "TripCache travel itinerary app for booking emails and cancellation deadlines"
@@ -10,14 +17,7 @@ export const socialImageSize = {
   height: 630,
 }
 
-export async function createSocialPreview() {
-  const [icon, screenshot] = await Promise.all([
-    readFile(join(process.cwd(), "public/app-icon.png")),
-    readFile(join(process.cwd(), "public/app-screenshot-import-og.png")),
-  ])
-  const iconSource = `data:image/png;base64,${icon.toString("base64")}`
-  const screenshotSource = `data:image/png;base64,${screenshot.toString("base64")}`
-
+export function createSocialPreview() {
   return new ImageResponse(
     (
       <div

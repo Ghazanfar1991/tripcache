@@ -1,5 +1,3 @@
-import "../../secondary.css"
-
 import type { Metadata } from "next"
 import Link from "next/link"
 import { notFound } from "next/navigation"
@@ -10,7 +8,8 @@ import { Footer } from "@/components/footer"
 import { AgentLogo } from "@/components/home/agent-logos"
 import { getAgentVideos } from "@/components/home/agent-videos"
 import { StoreBadges } from "@/components/home/store-badges"
-import { Breadcrumbs, Card, Container, CtaBand, PageHero, Pill, Section, SitePage, buttonClass } from "@/components/site/kit"
+import { CtaBand } from "@/components/site/cta-band"
+import { Breadcrumbs, Card, Container, PageHero, Pill, Section, SitePage, buttonClass } from "@/components/site/kit"
 import { FaqList } from "@/components/site/product-ui"
 import { AI_AGENT_GUIDES, EXAMPLE_QUESTIONS, READY_AGENT_GUIDES, getAiAgentGuide, type AiAgentGuide } from "@/lib/ai-agents"
 import { SITE_URL, createPageMetadata } from "@/lib/seo-metadata"
@@ -75,7 +74,6 @@ function schemaFor(agent: AiAgentGuide, video?: { poster?: string; mp4?: string;
       duration: `PT${agent.video.seconds}S`,
       thumbnailUrl: video.poster ? `${SITE_URL}${video.poster}` : undefined,
       contentUrl: `${SITE_URL}${video.mp4 ?? video.webm}`,
-      embedUrl: url,
     })
   }
   graph.push({

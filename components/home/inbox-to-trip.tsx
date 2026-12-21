@@ -192,7 +192,7 @@ function EmailCard({
             className={`relative grid shrink-0 place-items-center overflow-hidden rounded-full border border-tc-line bg-white ${layout.compact ? "size-8" : "size-10"}`}
           >
             {/* eslint-disable-next-line @next/next/no-img-element -- 2 KB airline mark from the app's own logo set (trip-cache-app/assets/airline-logos). */}
-            <img src="/airlines/QF-tail.png" alt="" width={46} height={60} className={layout.compact ? "h-[22px] w-auto" : "h-[27px] w-auto"} />
+            <img src="/airlines/QF-tail.png" alt="" width={46} height={60} loading="lazy" className={layout.compact ? "h-[22px] w-auto" : "h-[27px] w-auto"} />
           </span>
           <div className="min-w-0 flex-1">
             <p className={`flex items-center gap-1 truncate ${layout.compact ? "text-[12.5px]" : "text-[14px]"}`}>
@@ -222,7 +222,7 @@ function EmailCard({
         {layout.compact ? null : (
           <div className="flex items-center justify-between border-b border-tc-line pb-3">
             {/* eslint-disable-next-line @next/next/no-img-element -- airline wordmark from the app's logo set */}
-            <img src="/airlines/QF.png" alt="Qantas" width={300} height={150} className="-my-3 h-12 w-auto" />
+            <img src="/airlines/QF.png" alt="Qantas" width={300} height={150} loading="lazy" className="-my-3 h-12 w-auto" />
             <span className="text-[11px] font-semibold uppercase tracking-[0.12em] text-tc-mute">Booking confirmation</span>
           </div>
         )}
@@ -332,7 +332,7 @@ function Receiver({ progress, compact, iconRef }: { progress: MotionValue<number
             ))}
             <div ref={iconRef} className={`relative overflow-hidden rounded-[14px] shadow-[0_16px_36px_-12px_rgba(139,92,246,0.9)] ${compact ? "size-11" : "size-14"}`}>
               {/* eslint-disable-next-line @next/next/no-img-element -- tiny static icon; must render even mid-animation. WebP (12 KB), not the 1 MB PNG. */}
-              <img src="/app-icon-violet-indigo.webp" alt="" width={56} height={56} decoding="async" className="size-full object-cover" />
+              <img src="/app-icon-violet-indigo.webp" alt="" width={56} height={56} loading="lazy" decoding="async" className="size-full object-cover" />
             </div>
           </div>
           <div className="min-w-0">
@@ -446,7 +446,7 @@ function DraftPass({
               className={`grid shrink-0 place-items-center overflow-hidden rounded-[16px] border border-[#e6e8f0] bg-white shadow-[0_6px_14px_-8px_rgba(15,23,42,0.35)] ${compact ? "h-11 w-[72px]" : "h-14 w-[92px]"}`}
             >
               {/* eslint-disable-next-line @next/next/no-img-element -- airline logo from the app's logo set, as the in-app Drafts card shows it */}
-              <img src="/airlines/QF.png" alt="Qantas logo" width={300} height={150} className="h-full w-auto object-contain" />
+              <img src="/airlines/QF.png" alt="Qantas logo" width={300} height={150} loading="lazy" className="h-full w-auto object-contain" />
             </span>
             <div className="min-w-0 flex-1">
               <p className={`truncate font-bold text-tc-ink ${compact ? "text-[15px]" : "text-[19px]"}`}>Qantas</p>

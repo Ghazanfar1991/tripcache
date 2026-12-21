@@ -1,4 +1,4 @@
-/* Shared by globals.css (every route) and secondary.css (non-home routes). */
+/* Imported by globals.css, the one Tailwind build for every route. */
 /* TripCache brand, taken from the mobile app (lib/theme.tsx): cool canvas, violet action,
    category colours, Fraunces / Inter / Allura. */
 @theme inline {

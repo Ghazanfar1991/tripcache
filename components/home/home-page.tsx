@@ -29,6 +29,7 @@ import { InboxToTrip } from "./inbox-to-trip"
 import { Kept } from "./kept"
 import { Plans } from "./plans"
 import { Reasons } from "./reasons"
+import { homeScriptFont } from "./script-font"
 import { Siri } from "./siri"
 import { Statement } from "./statement"
 import { WhatIs } from "./what-is"
@@ -36,7 +37,7 @@ import { WhatIs } from "./what-is"
 export function HomePage() {
   return (
     <>
-      <main className="tc-home overflow-x-clip bg-white font-tc text-tc-ink">
+      <main className={`tc-home overflow-x-clip bg-white font-tc text-tc-ink ${homeScriptFont.variable}`}>
         <Hero />
         <WhatIs />
         <InboxToTrip />

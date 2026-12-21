@@ -1,8 +1,9 @@
 import { execFileSync } from "node:child_process"
-import { existsSync } from "node:fs"
+import { existsSync, readFileSync } from "node:fs"
 import path from "node:path"
 import { readCsv, readJson, readText, repoRoot, seoRoot } from "./lib/common.mjs"
 import { parseChangelog, validateEntry } from "./lib/changelog.mjs"
+import { checkPageDates, manifestPath } from "./lib/page-dates.mjs"
 
 // Fast static checks (no server). Run in CI on every PR and push:
 //   node seo/scripts/check-repo.mjs [--base <git-ref>]
@@ -78,6 +79,15 @@ if (existsSync(path.join(seoRoot, "keywords.csv"))) {
   }
 }
 
+// Sitemap dates: a page whose source files changed must have its date reviewed (RULES.md R15).
+const pageDates = JSON.parse(readFileSync(path.join(repoRoot, manifestPath), "utf8"))
+for (const problem of checkPageDates(pageDates, repoRoot)) {
+  failures.push(`sitemap dates: ${problem}. Run: npm run seo:dates -- update (add --keep-dates if the edit did not change what the page says)`)
+}
+for (const pagePath of Object.keys(pageDates.pages)) {
+  if (registryByPath.get(pagePath)?.status !== "live") failures.push(`sitemap dates: ${pagePath} is in ${manifestPath} but is not a live URL in seo/url-registry.json`)
+}
+
 // Changed SEO-relevant files must come with a changelog entry.
 let changed = null
 if (base && !/^0+$/.test(base)) {
@@ -98,4 +108,4 @@ if (failures.length) {
   console.error(`SEO repo check failed:\n- ${failures.join("\n- ")}`)
   process.exit(1)
 }
-console.log(`SEO repo check passed: ${registry.urls.length} registered URLs, ${entries.length} changelog entries.`)
+console.log(`SEO repo check passed: ${registry.urls.length} registered URLs, ${entries.length} changelog entries, ${Object.keys(pageDates.pages).length} sitemap dates.`)

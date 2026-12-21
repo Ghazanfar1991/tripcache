@@ -1,4 +1,3 @@
-import "../secondary.css"
 import "./tools.css"
 
 import type { Metadata } from "next"
@@ -8,7 +7,8 @@ import { ArrowRight, CalendarClock, ListChecks, MoonStar, Plane, Stamp, Timer, t
 
 import { Footer } from "@/components/footer"
 import { Bloom } from "@/components/home/category"
-import { Container, CtaBand, PageHero, Section, SectionHeading, SitePage } from "@/components/site/kit"
+import { CtaBand } from "@/components/site/cta-band"
+import { Container, PageHero, Section, SectionHeading, SitePage } from "@/components/site/kit"
 import { DepartureBoard } from "@/components/site/tools-departure-board"
 import { createPageMetadata } from "@/lib/seo-metadata"
 

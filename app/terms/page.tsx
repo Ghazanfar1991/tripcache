@@ -1,5 +1,3 @@
-import "../secondary.css"
-
 import { Footer } from "@/components/footer"
 import { LegalLayout, LegalNote, LegalSection, legalAnchor, legalLinkClass } from "@/components/site/company-legal"
 import { PageHero, SitePage } from "@/components/site/kit"

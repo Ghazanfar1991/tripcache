@@ -1,5 +1,0 @@
-/*
- * Route styles now compile into globals.css (one Tailwind build for the whole site), so utilities
- * from different stylesheets can no longer override each other's responsive rules. Pages keep
- * importing this file; it is intentionally empty.
- */

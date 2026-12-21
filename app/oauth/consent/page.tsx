@@ -1,5 +1,3 @@
-import "../../secondary.css"
-
 import type { Metadata } from "next"
 import { Suspense } from "react"
 import { Bloom } from "@/components/home/category"

@@ -1,5 +1,3 @@
-import "../secondary.css"
-
 import type { Metadata } from "next"
 import { Mail, Smartphone, Trash2 } from "lucide-react"
 import { Footer } from "@/components/footer"

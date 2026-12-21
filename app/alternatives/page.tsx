@@ -1,11 +1,10 @@
-import "../secondary.css"
-
 import type { Metadata } from "next"
 import Link from "next/link"
 import { ArrowRight, Check } from "lucide-react"
 
 import { Footer } from "@/components/footer"
-import { Card, Container, CtaBand, PageHero, SitePage } from "@/components/site/kit"
+import { CtaBand } from "@/components/site/cta-band"
+import { Card, Container, PageHero, SitePage } from "@/components/site/kit"
 import { IconTile, PhoneShot, productScreen, productTone } from "@/components/site/product-ui"
 import { alternativePages } from "@/lib/seo-page-data"
 import { createPageMetadata } from "@/lib/seo-metadata"

@@ -1,0 +1,296 @@
+{
+  "about": "Sitemap dates for every page that is not a blog post (blog posts carry updatedAt). lastModified is what /sitemap.xml reports. sources are the files that hold what the page says, and hash is their fingerprint. npm run seo:check fails when a page's sources no longer match its hash: the page changed and nobody decided whether its date should move. Run npm run seo:dates -- update (add --keep-dates when the edit did not change what the page says). Never edit hash by hand. See seo/RULES.md R15.",
+  "pages": {
+    "/": {
+      "lastModified": "2026-12-08",
+      "sources": [
+        "app/page.tsx",
+        "components/home"
+      ],
+      "hash": "a822e58831c6a17e"
+    },
+    "/about": {
+      "lastModified": "2026-10-05",
+      "sources": [
+        "app/about/page.tsx"
+      ],
+      "hash": "5f2620cc05a8147a"
+    },
+    "/pricing": {
+      "lastModified": "2026-12-08",
+      "sources": [
+        "app/pricing/page.tsx",
+        "app/pricing/layout.tsx"
+      ],
+      "hash": "772063ee4bddb3e1"
+    },
+    "/features": {
+      "lastModified": "2026-11-02",
+      "sources": [
+        "app/features/page.tsx",
+        "lib/seo-page-data.ts"
+      ],
+      "hash": "6a49613c8948da49"
+    },
+    "/alternatives": {
+      "lastModified": "2026-11-01",
+      "sources": [
+        "app/alternatives/page.tsx",
+        "lib/seo-page-data.ts"
+      ],
+      "hash": "a228edef29d4f257"
+    },
+    "/tools": {
+      "lastModified": "2026-12-07",
+      "sources": [
+        "app/tools/page.tsx",
+        "components/site/tools-departure-board.tsx"
+      ],
+      "hash": "c0d3d9cf7a205a5b"
+    },
+    "/tools/hotel-cancellation-deadline-calculator": {
+      "lastModified": "2026-10-05",
+      "sources": [
+        "app/tools/hotel-cancellation-deadline-calculator/page.tsx",
+        "components/seo/hotel-cancellation-calculator.tsx"
+      ],
+      "hash": "f4cf0ccb07170261"
+    },
+    "/tools/flight-arrival-time-calculator": {
+      "lastModified": "2026-12-07",
+      "sources": [
+        "app/tools/flight-arrival-time-calculator/page.tsx",
+        "components/seo/flight-arrival-calculator.tsx",
+        "lib/flight-time.ts"
+      ],
+      "hash": "7b6f6e07f659f998"
+    },
+    "/tools/jet-lag-calculator": {
+      "lastModified": "2026-12-07",
+      "sources": [
+        "app/tools/jet-lag-calculator/page.tsx",
+        "components/seo/jet-lag-planner.tsx",
+        "lib/jet-lag.ts",
+        "lib/flight-time.ts"
+      ],
+      "hash": "8f1ebe648db2104f"
+    },
+    "/tools/layover-calculator": {
+      "lastModified": "2026-12-07",
+      "sources": [
+        "app/tools/layover-calculator/page.tsx",
+        "components/seo/layover-checker.tsx",
+        "lib/layover.ts",
+        "lib/flight-time.ts"
+      ],
+      "hash": "de598a6a36d79ec3"
+    },
+    "/tools/travel-checklist": {
+      "lastModified": "2026-10-05",
+      "sources": [
+        "app/tools/travel-checklist/page.tsx",
+        "components/seo/travel-checklist-generator.tsx",
+        "lib/travel-checklist.ts"
+      ],
+      "hash": "9d9766edd2d5c2f5"
+    },
+    "/tools/schengen-calculator": {
+      "lastModified": "2026-12-07",
+      "sources": [
+        "app/tools/schengen-calculator/page.tsx",
+        "components/seo/schengen-calculator.tsx",
+        "lib/schengen.ts"
+      ],
+      "hash": "d6883d3744622e6f"
+    },
+    "/templates/travel-itinerary-google-sheets": {
+      "lastModified": "2026-12-07",
+      "sources": [
+        "app/templates/travel-itinerary-google-sheets/page.tsx",
+        "app/templates/template-page.tsx",
+        "app/templates/copy-button.tsx"
+      ],
+      "hash": "1a3738b042c97c63"
+    },
+    "/templates/travel-itinerary-google-docs": {
+      "lastModified": "2026-12-07",
+      "sources": [
+        "app/templates/travel-itinerary-google-docs/page.tsx",
+        "app/templates/template-page.tsx",
+        "app/templates/copy-button.tsx"
+      ],
+      "hash": "f658333177874d99"
+    },
+    "/privacy": {
+      "lastModified": "2026-11-04",
+      "sources": [
+        "app/privacy/page.tsx"
+      ],
+      "hash": "02d40b3d0dbab526"
+    },
+    "/terms": {
+      "lastModified": "2026-11-04",
+      "sources": [
+        "app/terms/page.tsx"
+      ],
+      "hash": "24390d2e545b98af"
+    },
+    "/account-delete": {
+      "lastModified": "2026-10-05",
+      "sources": [
+        "app/account-delete/page.tsx"
+      ],
+      "hash": "73071d2aa62b72e9"
+    },
+    "/features/email-to-itinerary": {
+      "lastModified": "2026-12-15",
+      "sources": [
+        "app/features/[slug]/page.tsx",
+        "components/seo/intent-landing-page.tsx",
+        "lib/seo-page-data.ts"
+      ],
+      "hash": "9f668373f6dcf3f3"
+    },
+    "/features/cancellation-reminders": {
+      "lastModified": "2026-12-15",
+      "sources": [
+        "app/features/[slug]/page.tsx",
+        "components/seo/intent-landing-page.tsx",
+        "lib/seo-page-data.ts"
+      ],
+      "hash": "9f668373f6dcf3f3"
+    },
+    "/features/business-travel-expenses": {
+      "lastModified": "2026-10-07",
+      "sources": [
+        "app/features/[slug]/page.tsx",
+        "components/seo/intent-landing-page.tsx",
+        "lib/seo-page-data.ts"
+      ],
+      "hash": "9f668373f6dcf3f3"
+    },
+    "/alternatives/tripit": {
+      "lastModified": "2026-10-05",
+      "sources": [
+        "app/alternatives/[slug]/page.tsx",
+        "components/seo/intent-landing-page.tsx",
+        "lib/seo-page-data.ts"
+      ],
+      "hash": "0d0250684a92eed3"
+    },
+    "/alternatives/tripcase": {
+      "lastModified": "2026-10-05",
+      "sources": [
+        "app/alternatives/[slug]/page.tsx",
+        "components/seo/intent-landing-page.tsx",
+        "lib/seo-page-data.ts"
+      ],
+      "hash": "0d0250684a92eed3"
+    },
+    "/alternatives/app-in-the-air": {
+      "lastModified": "2026-11-01",
+      "sources": [
+        "app/alternatives/[slug]/page.tsx",
+        "components/seo/intent-landing-page.tsx",
+        "lib/seo-page-data.ts"
+      ],
+      "hash": "0d0250684a92eed3"
+    },
+    "/ai-agents": {
+      "lastModified": "2026-11-04",
+      "sources": [
+        "app/ai-agents/page.tsx",
+        "components/ai-agents",
+        "lib/ai-agents.ts"
+      ],
+      "hash": "c1126ad4db011a1d"
+    },
+    "/ai-agents/claude": {
+      "lastModified": "2026-12-22",
+      "sources": [
+        "app/ai-agents/[id]/page.tsx",
+        "components/ai-agents",
+        "lib/ai-agents.ts"
+      ],
+      "hash": "9d0e84ae84df8651"
+    },
+    "/ai-agents/chatgpt": {
+      "lastModified": "2026-12-22",
+      "sources": [
+        "app/ai-agents/[id]/page.tsx",
+        "components/ai-agents",
+        "lib/ai-agents.ts"
+      ],
+      "hash": "9d0e84ae84df8651"
+    },
+    "/ai-agents/gemini": {
+      "lastModified": "2026-11-04",
+      "sources": [
+        "app/ai-agents/[id]/page.tsx",
+        "components/ai-agents",
+        "lib/ai-agents.ts"
+      ],
+      "hash": "9d0e84ae84df8651"
+    },
+    "/ai-agents/grok": {
+      "lastModified": "2026-11-04",
+      "sources": [
+        "app/ai-agents/[id]/page.tsx",
+        "components/ai-agents",
+        "lib/ai-agents.ts"
+      ],
+      "hash": "9d0e84ae84df8651"
+    },
+    "/ai-agents/perplexity": {
+      "lastModified": "2026-11-04",
+      "sources": [
+        "app/ai-agents/[id]/page.tsx",
+        "components/ai-agents",
+        "lib/ai-agents.ts"
+      ],
+      "hash": "9d0e84ae84df8651"
+    },
+    "/ai-agents/hermes": {
+      "lastModified": "2026-11-04",
+      "sources": [
+        "app/ai-agents/[id]/page.tsx",
+        "components/ai-agents",
+        "lib/ai-agents.ts"
+      ],
+      "hash": "9d0e84ae84df8651"
+    },
+    "/ai-agents/openclaw": {
+      "lastModified": "2026-11-04",
+      "sources": [
+        "app/ai-agents/[id]/page.tsx",
+        "components/ai-agents",
+        "lib/ai-agents.ts"
+      ],
+      "hash": "9d0e84ae84df8651"
+    },
+    "/ai-agents/muse": {
+      "lastModified": "2026-11-04",
+      "sources": [
+        "app/ai-agents/[id]/page.tsx",
+        "components/ai-agents",
+        "lib/ai-agents.ts"
+      ],
+      "hash": "9d0e84ae84df8651"
+    },
+    "/ai-agents/mcp": {
+      "lastModified": "2026-11-04",
+      "sources": [
+        "app/ai-agents/mcp/page.tsx",
+        "lib/ai-agents.ts"
+      ],
+      "hash": "e58cc9ad19215ebd"
+    },
+    "/support": {
+      "lastModified": "2026-11-04",
+      "sources": [
+        "app/support/page.tsx"
+      ],
+      "hash": "6db838ffd72f8643"
+    }
+  }
+}

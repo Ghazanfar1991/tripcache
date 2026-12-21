@@ -142,6 +142,22 @@ const nextConfig = {
   async headers() {
     return [
       {
+        // Every response: no MIME sniffing, only the origin sent as referrer to other sites, and no framing by
+        // other sites. Kept first: when two rules set the same header the later one wins, so /oauth below
+        // still gets its stricter values.
+        source: '/:path*',
+        headers: [
+          { key: 'X-Content-Type-Options', value: 'nosniff' },
+          { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+          { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+        ],
+      },
+      {
+        // JSON endpoints (airport lookup for the calculators, newsletter sign-up) are not pages: keep them out of search.
+        source: '/api/:path*',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex' }],
+      },
+      {
         // OAuth consent: never framed (clickjacking), never indexed or cached.
         source: '/oauth/:path*',
         headers: [

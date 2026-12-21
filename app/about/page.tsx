@@ -1,12 +1,11 @@
-import "../secondary.css"
-
 import type { Metadata } from "next"
 import Image from "next/image"
 import { ArrowLeft, CalendarClock, Check, FileSpreadsheet, Mail, MailCheck } from "lucide-react"
 
 import { Footer } from "@/components/footer"
 import { GetStartedModal } from "@/components/get-started-modal"
-import { ButtonLink, Card, Container, CtaBand, PageHero, Section, SitePage } from "@/components/site/kit"
+import { CtaBand } from "@/components/site/cta-band"
+import { ButtonLink, Card, Container, PageHero, Section, SitePage } from "@/components/site/kit"
 import { createPageMetadata } from "@/lib/seo-metadata"
 
 export const metadata: Metadata = createPageMetadata({

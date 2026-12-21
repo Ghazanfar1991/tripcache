@@ -8,6 +8,7 @@
     "dev": "next dev",
     "lint": "eslint .",
     "seo:check": "node seo/scripts/check-repo.mjs",
+    "seo:dates": "node seo/scripts/page-dates.mjs",
     "seo:feed": "node seo/scripts/feed/run.mjs",
     "seo:log": "node seo/scripts/changelog.mjs",
     "seo:site": "node seo/scripts/check-site.mjs",

@@ -31,6 +31,7 @@ The scheduled tasks are Claude desktop-app tasks, so they use the owner's Claude
 | [`changelog.jsonl`](changelog.jsonl) → [`CHANGELOG.md`](CHANGELOG.md) | Every change search can see, with its automatically computed 28-day result and the lesson. |
 | [`backlog.md`](backlog.md) | **The roadmap checklist:** what's done `[x]` and what's next `[ ]`, in order. |
 | [`url-registry.json`](url-registry.json) | Every URL we've ever published, and whether it's live or redirected. |
+| [`../lib/page-dates.json`](../lib/page-dates.json) | The sitemap date of every page that isn't a blog post, locked to a fingerprint of the page's source files (R15). |
 | [`backlinks.json`](backlinks.json) | Backlink opportunities and their outreach status. |
 | [`research/`](research/) | Keyword and competitor research. `semrush-2026-10/` is the one-time Semrush trial export; Semrush isn't available after 2026-10-12. |
 | `data/` | Nightly snapshots written by the bot. Start with [`data/summary.md`](data/summary.md). |
@@ -41,7 +42,8 @@ The scheduled tasks are Claude desktop-app tasks, so they use the owner's Claude
 
 ```bash
 npm run seo:log -- add --type title-meta --pages /blog/x --keywords "kw one;kw two" --summary "What changed" --why "Evidence or hypothesis"
-npm run seo:check            # static rules: changelog, keyword map, URL registry
+npm run seo:check            # static rules: changelog, keyword map, URL registry, sitemap dates
+npm run seo:dates -- update  # a page changed: give it today's date in the sitemap (--date, --only "/a;/b", --keep-dates)
 npm run seo:site -- --base-url https://trip-cache.com --no-write   # crawl a running site against the rules
 npm run seo:log -- review    # score finished changes (runs nightly)
 npm run seo:summary          # rebuild data/summary.md from the latest data
@@ -49,6 +51,19 @@ npm run seo:test
 ```
 
 Change types: `title-meta`, `content-update`, `new-page`, `internal-links`, `technical`, `schema`, `redirect`, `site-wide`, `backlink`, `removal`. Use `pages: ["*"]` for site-wide changes. `date` is the day it reached production.
+
+## Sitemap dates
+
+`/sitemap.xml` never has a typed date. Blog posts use their own `updatedAt` (or `date`). Every other page takes its date from `lib/page-dates.json`, which lists the files that hold what the page says and a fingerprint of them. When one of those files changes, `npm run seo:check` fails until you decide what the edit means:
+
+```bash
+npm run seo:dates -- update                      # every changed page gets today's date
+npm run seo:dates -- update --date 2026-12-22    # ...or the day it reaches production
+npm run seo:dates -- update --only "/pricing"    # only these pages get the date; other changed pages keep theirs
+npm run seo:dates -- update --keep-dates         # the edit didn't change what any page says (a refactor, a loading hint)
+```
+
+Move a date only when the page's content, links or structured data changed. Several pages can share a file (the six landing pages share `lib/seo-page-data.ts`), so use `--only` to date just the page you edited. A new page needs an entry in `lib/page-dates.json` with its `sources`; the build fails without one.
 
 ## How results are judged
 

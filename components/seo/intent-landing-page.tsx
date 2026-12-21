@@ -4,7 +4,8 @@ import { ArrowRight, ArrowUpRight, Check, CheckCircle2, Mail, ShieldCheck, Walle
 
 import { Footer } from "@/components/footer"
 import { GetStartedModal } from "@/components/get-started-modal"
-import { Card, Container, CtaBand, Section, SitePage, buttonClass, cx } from "@/components/site/kit"
+import { CtaBand } from "@/components/site/cta-band"
+import { Card, Container, Section, SitePage, buttonClass, cx } from "@/components/site/kit"
 import {
   FaqList,
   IconTile,
