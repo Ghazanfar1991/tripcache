@@ -9,7 +9,7 @@ export const metadata: BlogFrontmatter = {
   description:
     "What an app for travel documents should do: lock with Face ID, sort passports, visas and tickets, and work offline. Plus how TripCache's free vault works.",
   date: "2026-05-18",
-  updatedAt: "2026-10-05",
+  updatedAt: "2026-12-22",
   author: "TripCache Editorial Team",
   readTime: "9 min read",
   category: "Guide",
@@ -119,7 +119,7 @@ Up to 10 files per document, 15 MB per file and 50 MB per document, in PDF, JPEG
 
 The best system is the one you can trust while standing in line. Keep originals with you, keep copies sorted and locked, and keep them in the same place as the trip they belong to. TripCache is free to try on the [App Store](https://apps.apple.com/app/id6758403056) and [Google Play](https://play.google.com/store/apps/details?id=app.tripcache).
 
-If a visa form asks for your past trips, see [how to find your travel history](/blog/how-to-find-your-travel-history), including the US I-94 record. TripCache's free Travel History and Visa / Immigration Summary exports cover trips you've stored in the app.
+If a visa form asks for your past trips, see [how to find your travel history](/blog/how-to-find-your-travel-history), including the US I-94 record. For the US citizenship application, there's a separate guide to [listing your trips outside the US on Form N-400](/blog/n-400-trips-outside-the-us). TripCache's free Travel History and Visa / Immigration Summary exports cover trips you've stored in the app.
 
 For entry requirements, check the relevant government and your airline before you travel. The [IATA Travel Centre](https://www.iatatravelcentre.com/) is a useful starting point, not a substitute for official destination guidance.
 `

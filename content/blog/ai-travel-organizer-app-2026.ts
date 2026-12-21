@@ -9,7 +9,7 @@ export const metadata: BlogFrontmatter = {
   description:
     "See how an AI travel organizer turns booking emails, PDFs, flights, hotels, tickets, documents, reminders, maps, and expenses into one itinerary.",
   date: "2026-06-01",
-  updatedAt: "2026-10-29",
+  updatedAt: "2026-12-22",
   author: "TripCache Editorial Team",
   readTime: "11 min read",
   category: "Guide",
@@ -192,7 +192,7 @@ Families need passports, visas, tickets, hotel confirmations, activities, restau
 
 ### Digital Nomad Travel
 
-Nomads need longer-term travel history, accommodation records, visas, insurance, proof of onward travel, and receipts. When an application asks where you have been, our guide on [how to find your travel history](/blog/how-to-find-your-travel-history) covers official records and how to fill the gaps.
+Nomads need longer-term travel history, accommodation records, visas, insurance, proof of onward travel, and receipts. When an application asks where you have been, our guide on [how to find your travel history](/blog/how-to-find-your-travel-history) covers official records and how to fill the gaps. Applying for US citizenship has its own version of the question: see [how to list trips outside the US on Form N-400](/blog/n-400-trips-outside-the-us).
 
 ### Group and Event Travel
 

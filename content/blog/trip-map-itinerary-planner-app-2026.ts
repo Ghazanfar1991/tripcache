@@ -9,10 +9,12 @@ export const metadata: BlogFrontmatter = {
   description:
     "Use a trip map itinerary planner to visualize hotels, activities, transport, meetings, and travel plans alongside reminders and trip details.",
   date: "2026-05-18",
+  updatedAt: "2026-12-22",
   author: "TripCache Editorial Team",
   readTime: "8 min read",
   category: "Guide",
   image: "/blog-cover-trip-map-itinerary-planner.webp",
+  imageAlt: "City map at night with pins for a flight, hotel, restaurant, sights and a train station joined by a route, and booking cards along the bottom",
   keywords: [
     "trip map itinerary planner",
     "travel itinerary map app",
@@ -100,6 +102,7 @@ Before departure:
 - Review daily distance and buffers.
 - Attach relevant documents.
 - Add cancellation reminders for flexible bookings.
+- Note when online check-in opens for each flight. Most airlines open it a day ahead; see [when online check-in opens by airline](/blog/when-does-online-check-in-open).
 
 ## See the Trip Before You Travel
 

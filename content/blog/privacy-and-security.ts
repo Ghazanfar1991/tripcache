@@ -8,11 +8,12 @@ export const metadata: BlogFrontmatter = {
   description:
     "Use this travel app privacy checklist to review disclosures, deletion controls, and document sensitivity before uploading travel records.",
   date: "2024-12-20",
-  updatedAt: "2026-07-16",
+  updatedAt: "2026-12-22",
   author: "TripCache Editorial Team",
   readTime: "6 min read",
   category: "Privacy",
   image: "/data-security-encryption.webp",
+  imageAlt: "Abstract illustration of keys arranged around a glowing ring on a blue and purple network",
   keywords: [
     "travel app privacy",
     "travel document security",
@@ -66,7 +67,7 @@ An itinerary often needs far less information than the original document contain
 
 - Passport or national identity document
 - Visa containing personal identifiers
-- Boarding pass with a scannable barcode
+- Boarding pass with a scannable barcode (see [what the barcode on a boarding pass contains](/blog/how-to-read-a-boarding-pass))
 - Insurance document with medical information
 - Receipt showing a home address or payment details
 - Confirmation email containing loyalty or account numbers

@@ -25,10 +25,11 @@ export const blogTopics: BlogTopic[] = [
   {
     id: "cancellation-deadlines",
     title: "Keep track of cancellation deadlines",
-    description: "Check refundable-booking cutoffs and plan reminders for hotels, rental cars, and tickets.",
+    description: "Check refundable-booking cutoffs, plan reminders for hotels, rental cars, and tickets, and hold a backup booking without paying for it.",
     slugs: [
       "hotel-cancellation-policies",
       "car-rental-cancellation-policies",
+      "trip-stacking",
       "hotel-cancellation-reminder-app-2026",
       "rental-car-cancellation-reminder-app-2026",
     ],
@@ -37,14 +38,17 @@ export const blogTopics: BlogTopic[] = [
   {
     id: "travel-documents",
     title: "Get your documents ready",
-    description: "Keep the files you need within reach, know when to leave for the airport, and what to do if a flight is cancelled or a bag goes missing.",
+    description: "Keep the files you need within reach, know when to check in and leave for the airport, and what to do if a flight is cancelled or a bag goes missing.",
     slugs: [
       "save-travel-documents-offline",
+      "when-does-online-check-in-open",
       "how-early-to-get-to-the-airport",
+      "how-to-read-a-boarding-pass",
       "what-happens-if-you-miss-your-flight",
       "flight-cancelled-what-are-my-rights",
       "lost-luggage-what-to-do",
       "how-to-find-your-travel-history",
+      "n-400-trips-outside-the-us",
       "best-travel-document-organizer-app-2026",
       "organize-travel-confirmation-emails-2026",
       "privacy-and-security",

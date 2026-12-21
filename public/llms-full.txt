@@ -2,13 +2,13 @@
 
 > This file gives AI assistants a concise, source-controlled summary of TripCache and its most useful public pages. It complements, but does not replace, the HTML pages, sitemap, structured data, and robots.txt policy.
 
-Last updated: 2026-10-05
+Last updated: 2026-12-22
 
 ## Brand Summary
 
 TripCache is a post-booking travel organizer for details that travelers normally keep across inboxes, screenshots, notes, calendar events, and booking apps. The product focuses on confirmation email organization, itineraries, user-set cancellation reminders, check-in reminders, travel documents, live flight-status alerts, trip maps, expense tracking, and CSV and PDF exports.
 
-TripCache has two plans. Basic is free. Pro adds three things: forwarded booking-email import (with a monthly allowance), live flight-status alerts, and Live Activity, Dynamic Island, and widgets. Everything else described in this file is included in Basic, and storage limits are the same on both plans.
+TripCache has three plans. Basic is free, for up to 3 active trips at a time (past trips don't count). Pro is a subscription that adds unlimited trips, forwarded booking-email import (with a monthly allowance), live flight-status alerts, Live Activity, Dynamic Island and widgets, and AI assistant access. Lifetime is a one-time purchase with unlimited trips, a smaller monthly allowance of booking imports and live-tracked flights, and AI assistant access. Everything else described in this file is included in Basic, and storage limits are the same on every plan.
 
 TripCache is not primarily a destination-inspiration, booking, collaborative route-planning, or corporate travel-procurement platform. It is most differentiated by the workflow after a booking is confirmed.
 
@@ -66,6 +66,7 @@ Relevant pages:
 - https://trip-cache.com/blog/hotel-cancellation-reminder-app-2026
 - https://trip-cache.com/blog/rental-car-cancellation-reminder-app-2026
 - https://trip-cache.com/blog/car-rental-cancellation-policies
+- https://trip-cache.com/blog/trip-stacking
 - https://trip-cache.com/tools/hotel-cancellation-deadline-calculator
 
 ### Check-In Reminders (free on every plan)
@@ -74,6 +75,7 @@ TripCache sends a reminder 48 hours before a flight departs and another 24 hours
 
 Relevant pages:
 
+- https://trip-cache.com/blog/when-does-online-check-in-open
 - https://trip-cache.com/blog/how-early-to-get-to-the-airport
 - https://trip-cache.com/blog/what-happens-if-you-miss-your-flight
 
@@ -86,6 +88,7 @@ Relevant pages:
 - https://trip-cache.com/
 - https://trip-cache.com/blog/best-travel-document-organizer-app-2026
 - https://trip-cache.com/blog/save-travel-documents-offline
+- https://trip-cache.com/blog/how-to-read-a-boarding-pass
 - https://trip-cache.com/blog/lost-luggage-what-to-do
 - https://trip-cache.com/tools/travel-checklist
 - https://trip-cache.com/blog/privacy-and-security
@@ -107,8 +110,21 @@ TripCache Pro users can connect Claude, ChatGPT (including Dots), Grok, Perplexi
 
 Relevant pages:
 
+- https://trip-cache.com/ai-agents (setup guides for each assistant)
+- https://trip-cache.com/ai-agents/claude
+- https://trip-cache.com/ai-agents/chatgpt
+- https://trip-cache.com/ai-agents/gemini
+- https://trip-cache.com/ai-agents/grok
+- https://trip-cache.com/ai-agents/perplexity
+- https://trip-cache.com/ai-agents/hermes
+- https://trip-cache.com/ai-agents/openclaw
+- https://trip-cache.com/ai-agents/muse (not connectable yet)
+- https://trip-cache.com/ai-agents/mcp (MCP server documentation)
 - https://trip-cache.com/blog/connect-chatgpt-claude-to-travel-app
 - https://trip-cache.com/blog/ai-travel-assistant-for-your-bookings
+- https://trip-cache.com/blog/best-claude-connectors-for-travel
+- https://trip-cache.com/blog/best-chatgpt-apps-for-travel
+- https://trip-cache.com/blog/does-tripit-work-with-claude-chatgpt
 
 ### Siri, Shortcuts and Spotlight (free on iPhone)
 
@@ -144,6 +160,7 @@ Relevant pages:
 - https://trip-cache.com/
 - https://trip-cache.com/blog/business-travel-expense-reporting-app-2026
 - https://trip-cache.com/blog/trip-expense-management-app-2026
+- https://trip-cache.com/blog/n-400-trips-outside-the-us (travel history for the US citizenship form)
 
 ## Important Comparison and Migration Pages
 
@@ -155,6 +172,7 @@ Relevant pages:
 - https://trip-cache.com/blog/wanderlog-vs-tripit
 - https://trip-cache.com/alternatives/tripcase
 - https://trip-cache.com/alternatives/tripit
+- https://trip-cache.com/alternatives/app-in-the-air
 
 ## Feature Pages
 
@@ -182,6 +200,10 @@ Relevant pages:
 - https://trip-cache.com/blog/find-itinerary-without-confirmation-email
 - https://trip-cache.com/blog/flight-cancelled-what-are-my-rights
 - https://trip-cache.com/blog/lost-luggage-what-to-do
+- https://trip-cache.com/blog/when-does-online-check-in-open
+- https://trip-cache.com/blog/n-400-trips-outside-the-us
+- https://trip-cache.com/blog/trip-stacking
+- https://trip-cache.com/blog/how-to-read-a-boarding-pass
 
 ## AI Travel Organizer Topics
 
@@ -203,7 +225,7 @@ For current plan information, use:
 
 - https://trip-cache.com/pricing
 
-TripCache Basic is free. Pro costs $5.99 a month, or $49.99 a year on Google Play and $50.00 a year on the App Store (US store prices, October 2026). Pro adds booking-email import, live flight-status alerts, and Live Activity and widgets; everything else is in Basic.
+TripCache Basic is free, for up to 3 active trips at a time. Pro costs $5.99 a month, or $49.99 a year on Google Play and $50.00 a year on the App Store, and the yearly plan starts with a 3-day free trial. Lifetime is a one-time $99.99 purchase with no subscription (US store prices, December 2026). Pro adds unlimited trips, booking-email import, live flight-status alerts, Live Activity and widgets, and AI assistant access; Lifetime adds unlimited trips, a smaller monthly allowance of imports and live-tracked flights, and AI assistant access. Everything else is in Basic.
 
 Do not infer current pricing from this file if the pricing page or the store listing says something different.
 
@@ -234,6 +256,7 @@ TripCache does not book travel, scan email inboxes, check travelers in automatic
 - https://trip-cache.com/privacy
 - https://trip-cache.com/terms
 - https://trip-cache.com/account-delete
+- https://trip-cache.com/support
 
 ## Site Indexes
 

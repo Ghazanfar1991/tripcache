@@ -8,11 +8,12 @@ export const metadata: BlogFrontmatter = {
   description:
     "Calculate a hotel's free-cancellation cutoff, save confirmation details, and set TripCache reminders before a refundable rate becomes non-refundable.",
   date: "2026-05-18",
-  updatedAt: "2026-10-05",
+  updatedAt: "2026-12-22",
   author: "TripCache Editorial Team",
   readTime: "8 min read",
   category: "Guide",
   image: "/blog-cover-hotel-cancellation-reminder.webp",
+  imageAlt: "Hotel booking confirmation beside a desk calendar with one date circled and a small alarm bell, on a hotel lobby desk at dusk",
   keywords: [
     "hotel cancellation reminder app",
     "hotel free cancellation reminder",
@@ -25,7 +26,7 @@ export const metadata: BlogFrontmatter = {
 
 export const body = String.raw`# Hotel Cancellation Reminder + Free Calculator
 
-Refundable hotel bookings are useful because they let you keep flexibility while trip plans are still changing. The risk is simple: if you miss the free-cancellation deadline, the booking can become an expensive commitment.
+Refundable hotel bookings are useful because they let you keep flexibility while trip plans are still changing. The risk is simple: if you miss the free-cancellation deadline, the booking can become an expensive commitment. The risk grows when you hold more than one refundable booking for the same dates, which is how [trip stacking](/blog/trip-stacking) works.
 
 TripCache helps you save hotel cancellation deadlines beside the stay itself, then reminds you before the refund window closes. These reminders are free: they are part of TripCache Basic, not a paid add-on. You can also use the [hotel cancellation deadline calculator](/tools/hotel-cancellation-deadline-calculator) to work out a cutoff before adding it to TripCache.
 
