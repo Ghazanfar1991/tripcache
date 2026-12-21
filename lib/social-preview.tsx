@@ -5,9 +5,9 @@ import { ImageResponse } from "next/og"
 // Read once when this module loads, never inside the handler. With Cache Components an awaited file read
 // during the request is uncached data, so /opengraph-image and /twitter-image were rendered again on every
 // hit (1.4 to 2.8 s each, always a cache miss). With nothing left to await, both are prerendered at build time.
-const dataUri = (file: string) => `data:image/png;base64,${readFileSync(join(process.cwd(), file)).toString("base64")}`
-const iconSource = dataUri("public/app-icon.png")
-const screenshotSource = dataUri("public/app-screenshot-import-og.png")
+// Each path is written out in full so the bundler includes just these two files, not the whole project.
+const iconSource = `data:image/png;base64,${readFileSync(join(process.cwd(), "public/app-icon.png")).toString("base64")}`
+const screenshotSource = `data:image/png;base64,${readFileSync(join(process.cwd(), "public/app-screenshot-import-og.png")).toString("base64")}`
 
 export const socialImageAlt =
   "TripCache travel itinerary app for booking emails and cancellation deadlines"
