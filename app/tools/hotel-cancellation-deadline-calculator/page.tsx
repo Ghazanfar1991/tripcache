@@ -6,7 +6,8 @@ import { ArrowRight, BellRing, BookOpen, Check, CheckCircle2, MailCheck, Plus } 
 
 import { Footer } from "@/components/footer"
 import { HotelCancellationCalculator } from "@/components/seo/hotel-cancellation-calculator"
-import { Breadcrumbs, ButtonLink, Container, CtaBand, DarkPanel, PageHero, Section, SectionHeading, SitePage } from "@/components/site/kit"
+import { CtaBand } from "@/components/site/cta-band"
+import { Breadcrumbs, ButtonLink, Container, DarkPanel, PageHero, Section, SectionHeading, SitePage } from "@/components/site/kit"
 import { createPageMetadata } from "@/lib/seo-metadata"
 
 export const instant = false

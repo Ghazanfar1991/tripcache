@@ -8,7 +8,8 @@ import Link from "next/link"
 import { ArrowRight, CheckCircle2, Plus, type LucideIcon } from "lucide-react"
 import type { ReactNode } from "react"
 
-import { Breadcrumbs, ButtonLink, Container, CtaBand, DarkPanel, PageHero, Section, SectionHeading, SitePage, cx } from "@/components/site/kit"
+import { CtaBand } from "@/components/site/cta-band"
+import { Breadcrumbs, ButtonLink, Container, DarkPanel, PageHero, Section, SectionHeading, SitePage, cx } from "@/components/site/kit"
 
 export type ToolFaq = { question: string; answer: string }
 export type ToolLink = { href: string; title: string; text: string }

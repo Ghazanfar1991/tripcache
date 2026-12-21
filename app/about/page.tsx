@@ -4,7 +4,8 @@ import { ArrowLeft, CalendarClock, Check, FileSpreadsheet, Mail, MailCheck } fro
 
 import { Footer } from "@/components/footer"
 import { GetStartedModal } from "@/components/get-started-modal"
-import { ButtonLink, Card, Container, CtaBand, PageHero, Section, SitePage } from "@/components/site/kit"
+import { CtaBand } from "@/components/site/cta-band"
+import { ButtonLink, Card, Container, PageHero, Section, SitePage } from "@/components/site/kit"
 import { createPageMetadata } from "@/lib/seo-metadata"
 
 export const metadata: Metadata = createPageMetadata({

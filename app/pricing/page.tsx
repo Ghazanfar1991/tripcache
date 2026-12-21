@@ -4,7 +4,8 @@ import { ArrowRight, Bot, Check, MailCheck, Plane, ShieldCheck, Smartphone } fro
 import { Footer } from "@/components/footer"
 import { GetStartedModal } from "@/components/get-started-modal"
 import { Bloom } from "@/components/home/category"
-import { Breadcrumbs, Card, Container, CtaBand, PageHero, Section, SitePage, buttonClass, cx } from "@/components/site/kit"
+import { CtaBand } from "@/components/site/cta-band"
+import { Breadcrumbs, Card, Container, PageHero, Section, SitePage, buttonClass, cx } from "@/components/site/kit"
 import { FaqList, IconTile, PlanTable, type PlanRow } from "@/components/site/product-ui"
 
 const basicFeatures = [
