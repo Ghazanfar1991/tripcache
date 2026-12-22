@@ -152,7 +152,7 @@ What works on this site is a page that does one job a traveller has right now, b
 | Area | Change |
 | --- | --- |
 | New guides | `content/blog/when-does-online-check-in-open.ts`, `n-400-trips-outside-the-us.ts`, `trip-stacking.ts`, `how-to-read-a-boarding-pass.ts`. About 2,000 to 2,500 words each, 7 questions and answers each, one real app screenshot each, registered in `lib/blog.tsx` |
-| Covers | Four 1200 by 630 covers in `public/blog-media/`, drawn by hand as SVG in the blog's palette. The image tool that makes the usual covers had reached the ChatGPT account's usage limit, so these are stand-ins that can be replaced without touching the posts |
+| Covers | Four 1200 by 630 covers in `public/blog-media/`, drawn by hand as SVG in the blog's palette. The image tool that makes the usual covers had reached the ChatGPT account's usage limit, so these are stand-ins that can be replaced without touching the posts (Replaced later the same day with generated covers in the usual style.) |
 | Links in | One sentence or checklist line in each of eight older posts, two per new guide. The guides are also in the cancellation-deadlines and travel-documents topic hubs, and the boarding pass and check-in guides link to each other |
 | Keyword map | The check-in cluster's owner moves from `NEW:/guides/when-does-online-check-in-open` to `/blog/when-does-online-check-in-open`. 18 rows added in four clusters. No volumes, because Semrush had no units |
 | URL registry | Four `live` entries |
@@ -192,7 +192,7 @@ Ship date 2026-12-22 if merged that day; correct `date` on the six entries if it
 1. **Review and merge the pull request.** Nothing is merged by this change.
 2. **Search Console after the merge:** request indexing for the four new URLs.
 3. **Sign in to Search Console and read the five reports this audit could not open:** Core Web Vitals, manual actions, security issues, links, and the "not indexed" list under Pages.
-4. **Covers:** keep the hand-drawn ones, or replace them with generated ones once the ChatGPT image limit resets.
+4. **Covers:** done. The owner asked for generated covers; they replaced the hand-drawn ones on 2026-12-22 in a follow-up change, under the same file names.
 5. **Check that the weekly review still runs.** No `tripcache-seo-weekly` or midweek task appears in the desktop app's scheduled tasks. The nightly data feed is running.
 6. **Approve a separate technical change** for the code-level findings above (social image caching, sitemap dates, footer links, `embedUrl`, cover image priority).
 7. **In the app:** crash-free users on Google Play were 89.29% at the last review. That costs installs from every page on this site.
