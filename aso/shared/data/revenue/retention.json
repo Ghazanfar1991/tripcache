@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T15:36:48.000Z",
+  "generatedAt": "2026-12-23T15:32:08.756Z",
   "currency": "AUD",
   "reportingWindow": {
-    "startDate": "2026-09-24",
-    "endDate": "2026-12-23"
+    "startDate": "2026-09-25",
+    "endDate": "2026-12-24"
   },
   "charts": {
     "churn": {
@@ -1788,7 +1788,7 @@
         "display_name": "Churn",
         "display_type": "default",
         "documentation_link": "dashboard-and-metrics/charts/churn-chart",
-        "end_date": 1797984000,
+        "end_date": 1798070400,
         "filtering_allowed": true,
         "last_computed_at": null,
         "measures": [
@@ -1855,63 +1855,21 @@
         "segmenting_allowed": true,
         "segments": null,
         "segments_limit": null,
-        "start_date": 1790208000,
+        "start_date": 1790294400,
         "summary": {
           "average": {
-            "Actives": 5.16,
-            "Churn Rate": 0.85,
+            "Actives": 5.22,
+            "Churn Rate": 0.84,
             "Churned Actives": 0.04,
             "Involuntary Churn Rate": 0,
             "Involuntary Churned Actives": 0,
-            "Voluntary Churn Rate": 0.85,
+            "Voluntary Churn Rate": 0.84,
             "Voluntary Churned Actives": 0.04
           }
         },
         "unsupported_params": null,
         "user_selectors": {},
         "values": [
-          {
-            "cohort": 1790208000,
-            "incomplete": false,
-            "measure": 0,
-            "value": 2
-          },
-          {
-            "cohort": 1790208000,
-            "incomplete": false,
-            "measure": 1,
-            "value": 0
-          },
-          {
-            "cohort": 1790208000,
-            "incomplete": false,
-            "measure": 2,
-            "value": 0
-          },
-          {
-            "cohort": 1790208000,
-            "incomplete": false,
-            "measure": 3,
-            "value": 0
-          },
-          {
-            "cohort": 1790208000,
-            "incomplete": false,
-            "measure": 4,
-            "value": 0
-          },
-          {
-            "cohort": 1790208000,
-            "incomplete": false,
-            "measure": 5,
-            "value": 0
-          },
-          {
-            "cohort": 1790208000,
-            "incomplete": false,
-            "measure": 6,
-            "value": 0
-          },
           {
             "cohort": 1790294400,
             "incomplete": false,
@@ -5610,43 +5568,43 @@
           },
           {
             "cohort": 1797897600,
-            "incomplete": true,
+            "incomplete": false,
             "measure": 0,
             "value": 7
           },
           {
             "cohort": 1797897600,
-            "incomplete": true,
+            "incomplete": false,
             "measure": 1,
             "value": 0
           },
           {
             "cohort": 1797897600,
-            "incomplete": true,
+            "incomplete": false,
             "measure": 2,
             "value": 0
           },
           {
             "cohort": 1797897600,
-            "incomplete": true,
+            "incomplete": false,
             "measure": 3,
             "value": 0
           },
           {
             "cohort": 1797897600,
-            "incomplete": true,
+            "incomplete": false,
             "measure": 4,
             "value": 0
           },
           {
             "cohort": 1797897600,
-            "incomplete": true,
+            "incomplete": false,
             "measure": 5,
             "value": 0
           },
           {
             "cohort": 1797897600,
-            "incomplete": true,
+            "incomplete": false,
             "measure": 6,
             "value": 0
           },
@@ -5688,6 +5646,48 @@
           },
           {
             "cohort": 1797984000,
+            "incomplete": true,
+            "measure": 6,
+            "value": 0
+          },
+          {
+            "cohort": 1798070400,
+            "incomplete": true,
+            "measure": 0,
+            "value": 7
+          },
+          {
+            "cohort": 1798070400,
+            "incomplete": true,
+            "measure": 1,
+            "value": 0
+          },
+          {
+            "cohort": 1798070400,
+            "incomplete": true,
+            "measure": 2,
+            "value": 0
+          },
+          {
+            "cohort": 1798070400,
+            "incomplete": true,
+            "measure": 3,
+            "value": 0
+          },
+          {
+            "cohort": 1798070400,
+            "incomplete": true,
+            "measure": 4,
+            "value": 0
+          },
+          {
+            "cohort": 1798070400,
+            "incomplete": true,
+            "measure": 5,
+            "value": 0
+          },
+          {
+            "cohort": 1798070400,
             "incomplete": true,
             "measure": 6,
             "value": 0
@@ -7376,7 +7376,7 @@
         "display_name": "Initial Conversion",
         "display_type": "default",
         "documentation_link": "dashboard-and-metrics/charts/initial-conversion-chart",
-        "end_date": 1797984000,
+        "end_date": 1798070400,
         "filtering_allowed": true,
         "last_computed_at": null,
         "measures": [
@@ -7413,17 +7413,17 @@
         "segmenting_allowed": true,
         "segments": null,
         "segments_limit": null,
-        "start_date": 1790208000,
+        "start_date": 1790294400,
         "summary": {
           "average": {
-            "Conversion Rate (7 days)": 4.66,
+            "Conversion Rate (7 days)": 4.69,
             "Initial Conversions (7 days)": 0.1,
-            "New Customers": 2.12
+            "New Customers": 2.11
           },
           "total": {
-            "Conversion Rate (7 days)": 4.66,
+            "Conversion Rate (7 days)": 4.69,
             "Initial Conversions (7 days)": 9,
-            "New Customers": 193
+            "New Customers": 192
           }
         },
         "unsupported_params": null,
@@ -7431,24 +7431,6 @@
           "conversion_timeframe": "7_days"
         },
         "values": [
-          {
-            "cohort": 1790208000,
-            "incomplete": false,
-            "measure": 0,
-            "value": 1
-          },
-          {
-            "cohort": 1790208000,
-            "incomplete": false,
-            "measure": 1,
-            "value": 0
-          },
-          {
-            "cohort": 1790208000,
-            "incomplete": false,
-            "measure": 2,
-            "value": 0
-          },
           {
             "cohort": 1790294400,
             "incomplete": false,
@@ -8915,13 +8897,13 @@
           },
           {
             "cohort": 1797292800,
-            "incomplete": true,
+            "incomplete": false,
             "measure": 1,
             "value": 0
           },
           {
             "cohort": 1797292800,
-            "incomplete": true,
+            "incomplete": false,
             "measure": 2,
             "value": 0
           },
@@ -9035,7 +9017,7 @@
           },
           {
             "cohort": 1797897600,
-            "incomplete": true,
+            "incomplete": false,
             "measure": 0,
             "value": 2
           },
@@ -9065,6 +9047,24 @@
           },
           {
             "cohort": 1797984000,
+            "incomplete": true,
+            "measure": 2,
+            "value": 0
+          },
+          {
+            "cohort": 1798070400,
+            "incomplete": true,
+            "measure": 0,
+            "value": 0
+          },
+          {
+            "cohort": 1798070400,
+            "incomplete": true,
+            "measure": 1,
+            "value": 0
+          },
+          {
+            "cohort": 1798070400,
             "incomplete": true,
             "measure": 2,
             "value": 0
@@ -10753,7 +10753,7 @@
         "display_name": "Conversion to Paying",
         "display_type": "default",
         "documentation_link": "dashboard-and-metrics/charts/conversion-to-paying-chart",
-        "end_date": 1797984000,
+        "end_date": 1798070400,
         "filtering_allowed": true,
         "last_computed_at": null,
         "measures": [
@@ -10790,16 +10790,16 @@
         "segmenting_allowed": true,
         "segments": null,
         "segments_limit": null,
-        "start_date": 1790208000,
+        "start_date": 1790294400,
         "summary": {
           "average": {
-            "Conversion Rate (7 days)": 3.63,
-            "New Customers": 2.12,
+            "Conversion Rate (7 days)": 3.65,
+            "New Customers": 2.11,
             "Paying Customers (7 days)": 0.08
           },
           "total": {
-            "Conversion Rate (7 days)": 3.63,
-            "New Customers": 193,
+            "Conversion Rate (7 days)": 3.65,
+            "New Customers": 192,
             "Paying Customers (7 days)": 7
           }
         },
@@ -10808,24 +10808,6 @@
           "conversion_timeframe": "7_days"
         },
         "values": [
-          {
-            "cohort": 1790208000,
-            "incomplete": false,
-            "measure": 0,
-            "value": 1
-          },
-          {
-            "cohort": 1790208000,
-            "incomplete": false,
-            "measure": 1,
-            "value": 0
-          },
-          {
-            "cohort": 1790208000,
-            "incomplete": false,
-            "measure": 2,
-            "value": 0
-          },
           {
             "cohort": 1790294400,
             "incomplete": false,
@@ -12292,13 +12274,13 @@
           },
           {
             "cohort": 1797292800,
-            "incomplete": true,
+            "incomplete": false,
             "measure": 1,
             "value": 0
           },
           {
             "cohort": 1797292800,
-            "incomplete": true,
+            "incomplete": false,
             "measure": 2,
             "value": 0
           },
@@ -12412,7 +12394,7 @@
           },
           {
             "cohort": 1797897600,
-            "incomplete": true,
+            "incomplete": false,
             "measure": 0,
             "value": 2
           },
@@ -12442,6 +12424,24 @@
           },
           {
             "cohort": 1797984000,
+            "incomplete": true,
+            "measure": 2,
+            "value": 0
+          },
+          {
+            "cohort": 1798070400,
+            "incomplete": true,
+            "measure": 0,
+            "value": 0
+          },
+          {
+            "cohort": 1798070400,
+            "incomplete": true,
+            "measure": 1,
+            "value": 0
+          },
+          {
+            "cohort": 1798070400,
             "incomplete": true,
             "measure": 2,
             "value": 0
@@ -14238,49 +14238,6 @@
             "value": "Incomplete"
           },
           {
-            "cohort": 1790208000,
-            "period": 0,
-            "value": 0
-          },
-          {
-            "cohort": 1790208000,
-            "period": 1,
-            "scale": "absolute",
-            "value": 0
-          },
-          {
-            "cohort": 1790208000,
-            "period": 2,
-            "scale": "relative",
-            "value": 0
-          },
-          {
-            "cohort": 1790208000,
-            "period": 3,
-            "scale": "absolute",
-            "value": 0
-          },
-          {
-            "cohort": 1790208000,
-            "period": 4,
-            "scale": "relative",
-            "value": 0
-          },
-          {
-            "cohort": 1790208000,
-            "incomplete": true,
-            "period": 5,
-            "scale": "absolute",
-            "value": 0
-          },
-          {
-            "cohort": 1790208000,
-            "incomplete": true,
-            "period": 6,
-            "scale": "relative",
-            "value": 0
-          },
-          {
             "cohort": 1790294400,
             "period": 0,
             "value": 1
@@ -15460,15 +15417,27 @@
           },
           {
             "cohort": 1792627200,
-            "incomplete": true,
             "period": 3,
             "scale": "absolute",
             "value": 0
           },
           {
             "cohort": 1792627200,
-            "incomplete": true,
             "period": 4,
+            "scale": "relative",
+            "value": 0
+          },
+          {
+            "cohort": 1792627200,
+            "incomplete": true,
+            "period": 5,
+            "scale": "absolute",
+            "value": 0
+          },
+          {
+            "cohort": 1792627200,
+            "incomplete": true,
+            "period": 6,
             "scale": "relative",
             "value": 0
           },
@@ -16409,15 +16378,27 @@
           },
           {
             "cohort": 1795305600,
-            "incomplete": true,
             "period": 1,
             "scale": "absolute",
             "value": 0
           },
           {
             "cohort": 1795305600,
-            "incomplete": true,
             "period": 2,
+            "scale": "relative",
+            "value": 0
+          },
+          {
+            "cohort": 1795305600,
+            "incomplete": true,
+            "period": 3,
+            "scale": "absolute",
+            "value": 0
+          },
+          {
+            "cohort": 1795305600,
+            "incomplete": true,
+            "period": 4,
             "scale": "relative",
             "value": 0
           },
@@ -16974,12 +16955,31 @@
           },
           {
             "cohort": 1797897600,
+            "period": 0,
+            "value": 0
+          },
+          {
+            "cohort": 1797897600,
+            "incomplete": true,
+            "period": 1,
+            "scale": "absolute",
+            "value": 0
+          },
+          {
+            "cohort": 1797897600,
+            "incomplete": true,
+            "period": 2,
+            "scale": "relative",
+            "value": 0
+          },
+          {
+            "cohort": 1797984000,
             "incomplete": true,
             "period": 0,
             "value": 0
           },
           {
-            "cohort": 1797984000,
+            "cohort": 1798070400,
             "incomplete": true,
             "period": 0,
             "value": 0
