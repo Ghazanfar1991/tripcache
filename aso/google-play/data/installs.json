@@ -1,6 +1,6 @@
 {
   "source": "Google Play Console Cloud Storage statistics export",
-  "generatedAt": "2026-12-24T15:26:00.425Z",
+  "generatedAt": "2026-12-25T15:31:18.791Z",
   "packageName": "app.tripcache",
   "reportingLagDays": "3-7",
   "filesProcessed": [
@@ -10,30 +10,14 @@
     "installs_app.tripcache_202609_country.csv"
   ],
   "totals28Days": {
-    "userInstalls": 31,
+    "userInstalls": 28,
     "userUninstalls": 22,
-    "deviceInstalls": 30,
+    "deviceInstalls": 28,
     "deviceUninstalls": 0
   },
-  "latestReportedDate": "2026-12-19",
-  "latestInstalledAudience": 41,
+  "latestReportedDate": "2026-12-21",
+  "latestInstalledAudience": 44,
   "daily": [
-    {
-      "date": "2026-09-19",
-      "dailyUserInstalls": 1,
-      "dailyUserUninstalls": 0,
-      "dailyDeviceInstalls": 1,
-      "dailyDeviceUninstalls": 0,
-      "activeDeviceInstalls": 25
-    },
-    {
-      "date": "2026-09-20",
-      "dailyUserInstalls": 0,
-      "dailyUserUninstalls": 2,
-      "dailyDeviceInstalls": 0,
-      "dailyDeviceUninstalls": 0,
-      "activeDeviceInstalls": 22
-    },
     {
       "date": "2026-09-21",
       "dailyUserInstalls": 1,
@@ -753,12 +737,28 @@
       "dailyDeviceInstalls": 1,
       "dailyDeviceUninstalls": 0,
       "activeDeviceInstalls": 41
+    },
+    {
+      "date": "2026-12-20",
+      "dailyUserInstalls": 2,
+      "dailyUserUninstalls": 1,
+      "dailyDeviceInstalls": 2,
+      "dailyDeviceUninstalls": 0,
+      "activeDeviceInstalls": 45
+    },
+    {
+      "date": "2026-12-21",
+      "dailyUserInstalls": 0,
+      "dailyUserUninstalls": 0,
+      "dailyDeviceInstalls": 0,
+      "dailyDeviceUninstalls": 0,
+      "activeDeviceInstalls": 44
     }
   ],
   "countries": [
     {
       "country": "US",
-      "dailyUserInstalls": 13,
+      "dailyUserInstalls": 14,
       "dailyUserUninstalls": 9
     },
     {
@@ -888,6 +888,11 @@
     },
     {
       "country": "FR",
+      "dailyUserInstalls": 1,
+      "dailyUserUninstalls": 1
+    },
+    {
+      "country": "VN",
       "dailyUserInstalls": 1,
       "dailyUserUninstalls": 1
     },
