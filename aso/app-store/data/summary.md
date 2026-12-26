@@ -1,6 +1,6 @@
-# App Store summary — 2026-12-26
+# App Store summary — 2026-12-27
 
-Generated 2026-12-25T15:31:37.752Z by `npm run aso:feed`.
+Generated 2026-12-26T14:44:50.229Z by `npm run aso:feed`.
 
 ## Downloads, last 28 reported days (App Store Connect)
 
@@ -14,9 +14,9 @@ Generated 2026-12-25T15:31:37.752Z by `npm run aso:feed`.
 
 ## In-app funnel (GA4)
 
-- installProxy: 46 users
+- installProxy: 49 users
 - signUp: not instrumented
-- onboardingComplete: 32 users
+- onboardingComplete: 35 users
 - activation: 11 users
 - paywallView: 29 users
 - trialStart: not instrumented
@@ -24,12 +24,12 @@ Generated 2026-12-25T15:31:37.752Z by `npm run aso:feed`.
 
 ## Where new users come from (GA4 first-user source)
 
-- (direct) / (none): 40 new users
+- (direct) / (none): 43 new users
 - Apple / search: 6 new users
 
 ## Revenue (RevenueCat, AUD, both platforms combined)
 
-- MRR A$59.3215307464 · active subscriptions 7 · active trials 1 · new customers (28d) 61
+- MRR A$59.3215307464 · active subscriptions 7 · active trials 2 · new customers (28d) 60
 
 ## Data sources
 
