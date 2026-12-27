@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/intent-link"
 import { ArrowRight, Bot, Check, MailCheck, Plane, ShieldCheck, Smartphone } from "lucide-react"
 
 import { Footer } from "@/components/footer"

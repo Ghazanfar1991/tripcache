@@ -3,7 +3,7 @@
  * Server-safe (no hooks) so cards render in static HTML for search engines.
  */
 import Image from "next/image"
-import Link from "next/link"
+import Link from "@/components/intent-link"
 import { useId } from "react"
 import { ArrowUpRight, BriefcaseBusiness, CalendarClock, FileText, Map as MapIcon, Plane, Scale } from "lucide-react"
 import type { BlogSummary } from "@/types/blog"

@@ -1,7 +1,7 @@
 import "../tools.css"
 
 import type { Metadata } from "next"
-import Link from "next/link"
+import Link from "@/components/intent-link"
 import { ArrowRight, BellRing, BookOpen, Check, CheckCircle2, MailCheck, Plus } from "lucide-react"
 
 import { Footer } from "@/components/footer"

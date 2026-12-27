@@ -1,5 +1,5 @@
 import Image from "next/image"
-import Link from "next/link"
+import Link from "@/components/intent-link"
 import { Footer } from "@/components/footer"
 import { Newspaper, ArrowLeft, ArrowUpRight } from "lucide-react"
 import type { Metadata } from "next"

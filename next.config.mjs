@@ -131,13 +131,25 @@ const nextConfig = {
     ]
   },
   async rewrites() {
-    return [
-      {
-        // Calendar subscription feeds (webcal/https) served by the calendar-feed edge function.
-        source: '/calendar/:token.ics',
-        destination: 'https://jvwnjqiypayicqfgvdyo.supabase.co/functions/v1/calendar-feed/:token.ics',
-      },
-    ]
+    return {
+      beforeFiles: [
+        {
+          // Facebook's link-preview bot asks for the home page hundreds of times a day, and Next.js renders the page
+          // in a function for it every time instead of using the prerendered copy. It only reads the preview tags,
+          // so it gets a static file with the same ones.
+          source: '/',
+          has: [{ type: 'header', key: 'user-agent', value: '.*facebookexternalhit.*' }],
+          destination: '/link-preview/home.html',
+        },
+      ],
+      afterFiles: [
+        {
+          // Calendar subscription feeds (webcal/https) served by the calendar-feed edge function.
+          source: '/calendar/:token.ics',
+          destination: 'https://jvwnjqiypayicqfgvdyo.supabase.co/functions/v1/calendar-feed/:token.ics',
+        },
+      ],
+    }
   },
   async headers() {
     return [
@@ -167,6 +179,11 @@ const nextConfig = {
           { key: 'Referrer-Policy', value: 'no-referrer' },
           { key: 'Cache-Control', value: 'no-store' },
         ],
+      },
+      {
+        // Preview tags for link bots, not a page of its own.
+        source: '/link-preview/:path*',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex' }],
       },
       {
         source: '/calendar/:path*',

@@ -2,7 +2,7 @@
  * Read mode for legal and account pages: calm Fraunces headings, Inter body at 17–18px on a 70ch measure,
  * hairline section dividers and a sticky in-page contents list on desktop.
  */
-import Link from "next/link"
+import Link from "@/components/intent-link"
 import { ArrowLeft } from "lucide-react"
 import type { ReactNode } from "react"
 

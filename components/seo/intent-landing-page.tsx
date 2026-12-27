@@ -1,5 +1,5 @@
 import Image from "next/image"
-import Link from "next/link"
+import Link from "@/components/intent-link"
 import { ArrowRight, ArrowUpRight, Check, CheckCircle2, Mail, ShieldCheck, WalletCards } from "lucide-react"
 
 import { Footer } from "@/components/footer"

@@ -4,7 +4,7 @@
  * disclosures, related-resource cards and the closing store-badge band. Pages keep their own copy, FAQs
  * and JSON-LD; only the surfaces live here.
  */
-import Link from "next/link"
+import Link from "@/components/intent-link"
 import { ArrowRight, CheckCircle2, Plus, type LucideIcon } from "lucide-react"
 import type { ReactNode } from "react"
 

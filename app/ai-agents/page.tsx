@@ -1,5 +1,5 @@
 import type { Metadata } from "next"
-import Link from "next/link"
+import Link from "@/components/intent-link"
 import { ArrowLeft, ArrowRight } from "lucide-react"
 
 import { AgentGrid, ServerLinkCard } from "@/components/ai-agents/guide-parts"

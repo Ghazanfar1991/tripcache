@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/intent-link"
 import { ArrowRight, Lock } from "lucide-react"
 
 import { AgentLogo } from "@/components/home/agent-logos"
