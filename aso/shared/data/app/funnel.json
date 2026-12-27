@@ -1,6 +1,6 @@
 {
   "source": "GA4 Data API",
-  "generatedAt": "2026-12-26T14:44:49.395Z",
+  "generatedAt": "2026-12-27T15:07:59.775Z",
   "reportingWindow": "28daysAgo through 3daysAgo",
   "steps": [
     {
@@ -9,8 +9,8 @@
         "first_open"
       ],
       "measured": true,
-      "eventCount": 91,
-      "activeUsers": 91,
+      "eventCount": 90,
+      "activeUsers": 90,
       "byPlatform": [
         {
           "dimensions": {
@@ -18,8 +18,8 @@
             "platform": "iOS"
           },
           "metrics": {
-            "eventCount": 49,
-            "activeUsers": 49
+            "eventCount": 47,
+            "activeUsers": 47
           }
         },
         {
@@ -28,8 +28,8 @@
             "platform": "Android"
           },
           "metrics": {
-            "eventCount": 42,
-            "activeUsers": 42
+            "eventCount": 43,
+            "activeUsers": 43
           }
         }
       ]
@@ -60,8 +60,8 @@
             "platform": "iOS"
           },
           "metrics": {
-            "eventCount": 36,
-            "activeUsers": 35
+            "eventCount": 35,
+            "activeUsers": 34
           }
         },
         {
@@ -70,8 +70,8 @@
             "platform": "Android"
           },
           "metrics": {
-            "eventCount": 19,
-            "activeUsers": 19
+            "eventCount": 20,
+            "activeUsers": 20
           }
         }
       ]
@@ -84,8 +84,8 @@
         "draft_approved"
       ],
       "measured": true,
-      "eventCount": 19,
-      "activeUsers": 14,
+      "eventCount": 20,
+      "activeUsers": 15,
       "byPlatform": [
         {
           "dimensions": {
@@ -103,8 +103,8 @@
             "platform": "Android"
           },
           "metrics": {
-            "eventCount": 6,
-            "activeUsers": 3
+            "eventCount": 7,
+            "activeUsers": 4
           }
         }
       ]
@@ -116,7 +116,7 @@
         "paywall_opened"
       ],
       "measured": true,
-      "eventCount": 91,
+      "eventCount": 92,
       "activeUsers": 44,
       "byPlatform": [
         {
@@ -126,7 +126,7 @@
           },
           "metrics": {
             "eventCount": 58,
-            "activeUsers": 29
+            "activeUsers": 28
           }
         },
         {
@@ -135,8 +135,8 @@
             "platform": "Android"
           },
           "metrics": {
-            "eventCount": 33,
-            "activeUsers": 15
+            "eventCount": 34,
+            "activeUsers": 16
           }
         }
       ]
