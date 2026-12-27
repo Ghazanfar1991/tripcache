@@ -2,7 +2,7 @@
 
 import { useReducedMotion } from "framer-motion"
 import { ArrowRight, ArrowUp, Check } from "lucide-react"
-import Link from "next/link"
+import Link from "@/components/intent-link"
 import { useEffect, useLayoutEffect, useRef, useState } from "react"
 import { AgentLogo, type AgentId } from "./agent-logos"
 import type { AgentVideo, AgentVideos } from "./agent-videos"

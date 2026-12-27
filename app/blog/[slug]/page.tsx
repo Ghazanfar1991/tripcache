@@ -1,6 +1,6 @@
 import { Footer } from "@/components/footer"
 import { Calendar, Clock, ArrowLeft } from "lucide-react"
-import Link from "next/link"
+import Link from "@/components/intent-link"
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 

@@ -1,7 +1,7 @@
 import "./tools.css"
 
 import type { Metadata } from "next"
-import Link from "next/link"
+import Link from "@/components/intent-link"
 import type { ReactNode } from "react"
 import { ArrowRight, CalendarClock, ListChecks, MoonStar, Plane, Stamp, Timer, type LucideIcon } from "lucide-react"
 

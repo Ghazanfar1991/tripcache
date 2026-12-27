@@ -1,6 +1,6 @@
 "use client"
 
-import Link from "next/link"
+import Link from "@/components/intent-link"
 import type { BlogSummary } from "@/types/blog"
 import Image from "next/image"
 import { motion, useReducedMotion } from "framer-motion"
