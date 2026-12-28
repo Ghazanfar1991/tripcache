@@ -1,6 +1,6 @@
 {
   "source": "GA4 Data API",
-  "generatedAt": "2026-12-27T15:07:59.775Z",
+  "generatedAt": "2026-12-28T18:31:05.934Z",
   "propertyId": "514130776",
   "reportingWindow": "28daysAgo through 3daysAgo",
   "events": [
@@ -10,7 +10,7 @@
         "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 812,
+        "eventCount": 816,
         "activeUsers": 57
       }
     },
@@ -20,7 +20,7 @@
         "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 477,
+        "eventCount": 487,
         "activeUsers": 53
       }
     },
@@ -30,7 +30,7 @@
         "platform": "Android"
       },
       "metrics": {
-        "eventCount": 424,
+        "eventCount": 425,
         "activeUsers": 36
       }
     },
@@ -40,7 +40,7 @@
         "platform": "Android"
       },
       "metrics": {
-        "eventCount": 284,
+        "eventCount": 271,
         "activeUsers": 37
       }
     },
@@ -50,7 +50,7 @@
         "platform": "Android"
       },
       "metrics": {
-        "eventCount": 123,
+        "eventCount": 119,
         "activeUsers": 45
       }
     },
@@ -60,7 +60,7 @@
         "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 100,
+        "eventCount": 101,
         "activeUsers": 56
       }
     },
@@ -90,8 +90,8 @@
         "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 45,
-        "activeUsers": 23
+        "eventCount": 44,
+        "activeUsers": 22
       }
     },
     {
@@ -140,7 +140,7 @@
         "platform": "Android"
       },
       "metrics": {
-        "eventCount": 22,
+        "eventCount": 21,
         "activeUsers": 15
       }
     },
@@ -166,21 +166,21 @@
     },
     {
       "dimensions": {
-        "eventName": "activation_nudge_scheduled",
+        "eventName": "trip_created",
         "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 13,
+        "eventCount": 14,
         "activeUsers": 12
       }
     },
     {
       "dimensions": {
-        "eventName": "trip_created",
+        "eventName": "activation_nudge_scheduled",
         "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 13,
+        "eventCount": 12,
         "activeUsers": 11
       }
     },
@@ -212,6 +212,16 @@
       "metrics": {
         "eventCount": 8,
         "activeUsers": 4
+      }
+    },
+    {
+      "dimensions": {
+        "eventName": "app_exception",
+        "platform": "iOS"
+      },
+      "metrics": {
+        "eventCount": 7,
+        "activeUsers": 6
       }
     },
     {
@@ -256,16 +266,6 @@
     },
     {
       "dimensions": {
-        "eventName": "app_exception",
-        "platform": "iOS"
-      },
-      "metrics": {
-        "eventCount": 5,
-        "activeUsers": 5
-      }
-    },
-    {
-      "dimensions": {
         "eventName": "pro_prompt_dismiss",
         "platform": "iOS"
       },
@@ -286,22 +286,22 @@
     },
     {
       "dimensions": {
-        "eventName": "os_update",
-        "platform": "Android"
-      },
-      "metrics": {
-        "eventCount": 4,
-        "activeUsers": 2
-      }
-    },
-    {
-      "dimensions": {
         "eventName": "notification_open",
         "platform": "Android"
       },
       "metrics": {
         "eventCount": 3,
         "activeUsers": 1
+      }
+    },
+    {
+      "dimensions": {
+        "eventName": "os_update",
+        "platform": "Android"
+      },
+      "metrics": {
+        "eventCount": 3,
+        "activeUsers": 2
       }
     },
     {
@@ -326,6 +326,16 @@
     },
     {
       "dimensions": {
+        "eventName": "paywall_purchase",
+        "platform": "iOS"
+      },
+      "metrics": {
+        "eventCount": 3,
+        "activeUsers": 3
+      }
+    },
+    {
+      "dimensions": {
         "eventName": "demo_skip",
         "platform": "Android"
       },
@@ -338,16 +348,6 @@
       "dimensions": {
         "eventName": "demo_start",
         "platform": "Android"
-      },
-      "metrics": {
-        "eventCount": 2,
-        "activeUsers": 2
-      }
-    },
-    {
-      "dimensions": {
-        "eventName": "paywall_purchase",
-        "platform": "iOS"
       },
       "metrics": {
         "eventCount": 2,
@@ -443,7 +443,7 @@
         "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 172,
+        "eventCount": 178,
         "activeUsers": 35
       }
     },
@@ -454,8 +454,19 @@
         "platform": "Android"
       },
       "metrics": {
-        "eventCount": 136,
+        "eventCount": 137,
         "activeUsers": 22
+      }
+    },
+    {
+      "dimensions": {
+        "unifiedScreenName": "TripDetail",
+        "unifiedScreenClass": "TripDetail",
+        "platform": "iOS"
+      },
+      "metrics": {
+        "eventCount": 59,
+        "activeUsers": 13
       }
     },
     {
@@ -467,17 +478,6 @@
       "metrics": {
         "eventCount": 57,
         "activeUsers": 5
-      }
-    },
-    {
-      "dimensions": {
-        "unifiedScreenName": "TripDetail",
-        "unifiedScreenClass": "TripDetail",
-        "platform": "iOS"
-      },
-      "metrics": {
-        "eventCount": 57,
-        "activeUsers": 12
       }
     },
     {
@@ -597,8 +597,8 @@
         "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 22,
-        "activeUsers": 15
+        "eventCount": 23,
+        "activeUsers": 16
       }
     },
     {
@@ -641,8 +641,8 @@
         "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 14,
-        "activeUsers": 13
+        "eventCount": 15,
+        "activeUsers": 14
       }
     },
     {
