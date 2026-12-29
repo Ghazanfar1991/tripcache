@@ -1,6 +1,6 @@
-# App Store summary — 2026-12-29
+# App Store summary — 2026-12-30
 
-Generated 2026-12-28T18:31:06.677Z by `npm run aso:feed`.
+Generated 2026-12-29T16:17:09.422Z by `npm run aso:feed`.
 
 ## Downloads, last 28 reported days (App Store Connect)
 
@@ -29,7 +29,7 @@ Generated 2026-12-28T18:31:06.677Z by `npm run aso:feed`.
 
 ## Revenue (RevenueCat, AUD, both platforms combined)
 
-- MRR A$65.7143541899 · active subscriptions 8 · active trials 1 · new customers (28d) 59
+- MRR A$63.1077776734 · active subscriptions 8 · active trials 0 · new customers (28d) 57
 
 ## Data sources
 

@@ -1,6 +1,6 @@
-# Google Play summary — 2026-12-29
+# Google Play summary — 2026-12-30
 
-Generated 2026-12-28T18:31:06.677Z by `npm run aso:feed`.
+Generated 2026-12-29T16:17:09.422Z by `npm run aso:feed`.
 
 ## Installs, last 28 reported days (Play Console)
 
@@ -15,9 +15,9 @@ Generated 2026-12-28T18:31:06.677Z by `npm run aso:feed`.
 
 ## In-app funnel (GA4)
 
-- installProxy: 43 users
+- installProxy: 39 users
 - signUp: not instrumented
-- onboardingComplete: 20 users
+- onboardingComplete: 21 users
 - activation: 4 users
 - paywallView: 16 users
 - trialStart: not instrumented
@@ -25,12 +25,12 @@ Generated 2026-12-28T18:31:06.677Z by `npm run aso:feed`.
 
 ## Where new users come from (GA4 first-user source)
 
-- (direct) / (none): 26 new users
-- google-play / organic: 17 new users
+- (direct) / (none): 24 new users
+- google-play / organic: 15 new users
 
 ## Revenue (RevenueCat, AUD, both platforms combined)
 
-- MRR A$65.7143541899 · active subscriptions 8 · active trials 1 · new customers (28d) 59
+- MRR A$63.1077776734 · active subscriptions 8 · active trials 0 · new customers (28d) 57
 
 ## Data sources
 

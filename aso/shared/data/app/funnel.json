@@ -1,6 +1,6 @@
 {
   "source": "GA4 Data API",
-  "generatedAt": "2026-12-28T18:31:05.934Z",
+  "generatedAt": "2026-12-29T16:17:08.986Z",
   "reportingWindow": "28daysAgo through 3daysAgo",
   "steps": [
     {
@@ -9,8 +9,8 @@
         "first_open"
       ],
       "measured": true,
-      "eventCount": 90,
-      "activeUsers": 90,
+      "eventCount": 86,
+      "activeUsers": 86,
       "byPlatform": [
         {
           "dimensions": {
@@ -28,8 +28,8 @@
             "platform": "Android"
           },
           "metrics": {
-            "eventCount": 43,
-            "activeUsers": 43
+            "eventCount": 39,
+            "activeUsers": 39
           }
         }
       ]
@@ -51,8 +51,8 @@
         "onboarding_completed"
       ],
       "measured": true,
-      "eventCount": 55,
-      "activeUsers": 54,
+      "eventCount": 56,
+      "activeUsers": 55,
       "byPlatform": [
         {
           "dimensions": {
@@ -70,8 +70,8 @@
             "platform": "Android"
           },
           "metrics": {
-            "eventCount": 20,
-            "activeUsers": 20
+            "eventCount": 21,
+            "activeUsers": 21
           }
         }
       ]
@@ -116,7 +116,7 @@
         "paywall_opened"
       ],
       "measured": true,
-      "eventCount": 92,
+      "eventCount": 91,
       "activeUsers": 44,
       "byPlatform": [
         {
@@ -125,7 +125,7 @@
             "platform": "iOS"
           },
           "metrics": {
-            "eventCount": 58,
+            "eventCount": 57,
             "activeUsers": 28
           }
         },
