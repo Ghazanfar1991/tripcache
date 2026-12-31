@@ -1,40 +1,33 @@
 {
   "source": "Google Search Console API",
-  "generatedAt": "2026-12-30T15:41:26.219Z",
+  "generatedAt": "2026-12-31T15:53:57.435Z",
   "reportingLagDays": 3,
   "period": {
-    "startDate": "2026-12-01",
-    "endDate": "2026-12-28"
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-29"
   },
   "totals": {
-    "clicks": 2200,
-    "impressions": 338399,
-    "ctr": 0.0065012012446845294,
-    "position": 6.4894518009805
+    "clicks": 2231,
+    "impressions": 349200,
+    "ctr": 0.006388888888888889,
+    "position": 6.467697594501718
   },
   "previousPeriod": {
-    "startDate": "2026-11-03",
-    "endDate": "2026-11-30",
+    "startDate": "2026-11-04",
+    "endDate": "2026-12-01",
     "totals": {
-      "clicks": 715,
-      "impressions": 104221,
-      "ctr": 0.006860421604091306,
-      "position": 7.20381688911064
+      "clicks": 774,
+      "impressions": 109785,
+      "ctr": 0.007050143462221615,
+      "position": 7.150840278726602
     }
   },
   "change": {
-    "clicks": 2.076923076923077,
-    "impressions": 2.2469367977662853,
-    "ctr": -0.05236126584298412
+    "clicks": 1.8824289405684755,
+    "impressions": 2.1807623992348684,
+    "ctr": -0.09379306632213606
   },
   "daily": [
-    {
-      "date": "2026-09-30",
-      "clicks": 1,
-      "impressions": 177,
-      "ctr": 0.005649717514124294,
-      "position": 9.576271186440678
-    },
     {
       "date": "2026-10-01",
       "clicks": 0,
@@ -657,16 +650,23 @@
       "impressions": 18653,
       "ctr": 0.00654050286817134,
       "position": 6.188066262799549
+    },
+    {
+      "date": "2026-12-29",
+      "clicks": 107,
+      "impressions": 18772,
+      "ctr": 0.005699978691668443,
+      "position": 6.096793096100575
     }
   ],
   "fresh": {
     "dataState": "all",
     "directionalOnly": true,
     "period": {
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-31"
+      "startDate": "2026-12-25",
+      "endDate": "2027-01-01"
     },
-    "firstIncompleteDate": "2026-12-29",
+    "firstIncompleteDate": "2026-12-30",
     "pageDaily": [
       {
         "date": "2026-12-28",
@@ -677,6 +677,14 @@
         "position": 5.35557003257329
       },
       {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/tools/layover-calculator",
+        "clicks": 49,
+        "impressions": 4192,
+        "ctr": 0.011688931297709924,
+        "position": 5.259541984732825
+      },
+      {
         "date": "2026-12-28",
         "page": "https://trip-cache.com/tools/layover-calculator",
         "clicks": 39,
@@ -685,12 +693,20 @@
         "position": 5.148652053413958
       },
       {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/tools/flight-arrival-time-calculator",
+        "clicks": 39,
+        "impressions": 8064,
+        "ctr": 0.004836309523809524,
+        "position": 5.425347222222222
+      },
+      {
         "date": "2026-12-29",
         "page": "https://trip-cache.com/tools/layover-calculator",
         "clicks": 37,
-        "impressions": 4167,
-        "ctr": 0.008879289656827454,
-        "position": 5.112550995920326
+        "impressions": 4168,
+        "ctr": 0.008877159309021113,
+        "position": 5.108925143953935
       },
       {
         "date": "2026-12-27",
@@ -699,14 +715,6 @@
         "impressions": 7370,
         "ctr": 0.0047489823609226595,
         "position": 5.465400271370421
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/tools/flight-arrival-time-calculator",
-        "clicks": 34,
-        "impressions": 5701,
-        "ctr": 0.0059638659884230835,
-        "position": 5.490440273636204
       },
       {
         "date": "2026-12-29",
@@ -739,14 +747,6 @@
         "impressions": 3519,
         "ctr": 0.0068201193520886615,
         "position": 5.389883489627735
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/tools/layover-calculator",
-        "clicks": 23,
-        "impressions": 2475,
-        "ctr": 0.009292929292929294,
-        "position": 5.435555555555555
       },
       {
         "date": "2026-12-26",
@@ -805,12 +805,12 @@
         "position": 4.206896551724138
       },
       {
-        "date": "2026-12-24",
+        "date": "2026-12-30",
         "page": "https://trip-cache.com/blog/best-claude-connectors-for-travel",
-        "clicks": 5,
-        "impressions": 139,
-        "ctr": 0.03597122302158273,
-        "position": 4.870503597122302
+        "clicks": 6,
+        "impressions": 142,
+        "ctr": 0.04225352112676056,
+        "position": 5.415492957746479
       },
       {
         "date": "2026-12-25",
@@ -874,23 +874,23 @@
         "clicks": 4,
         "impressions": 1563,
         "ctr": 0.0025591810620601407,
-        "position": 7.335252719129879
+        "position": 7.331413947536788
       },
       {
-        "date": "2026-12-24",
+        "date": "2026-12-30",
         "page": "https://trip-cache.com/blog/hotel-cancellation-policies",
-        "clicks": 3,
-        "impressions": 1201,
-        "ctr": 0.002497918401332223,
-        "position": 8.099084096586179
+        "clicks": 4,
+        "impressions": 1734,
+        "ctr": 0.002306805074971165,
+        "position": 7.309688581314879
       },
       {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/how-to-read-a-boarding-pass",
-        "clicks": 3,
-        "impressions": 483,
-        "ctr": 0.006211180124223602,
-        "position": 6.287784679089027
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/tools/jet-lag-calculator",
+        "clicks": 4,
+        "impressions": 817,
+        "ctr": 0.004895960832313341,
+        "position": 6.6768665850673194
       },
       {
         "date": "2026-12-25",
@@ -973,52 +973,12 @@
         "position": 3.47008547008547
       },
       {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "page": "https://trip-cache.com/tools/flight-arrival-time-calculator",
         "clicks": 3,
-        "impressions": 674,
-        "ctr": 0.004451038575667656,
-        "position": 5.458456973293768
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/how-to-find-your-travel-history",
-        "clicks": 2,
-        "impressions": 231,
-        "ctr": 0.008658008658008658,
-        "position": 11.268398268398268
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/trip-stacking",
-        "clicks": 2,
-        "impressions": 102,
-        "ctr": 0.0196078431372549,
-        "position": 5.911764705882353
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now",
-        "clicks": 2,
-        "impressions": 164,
-        "ctr": 0.012195121951219513,
-        "position": 8.878048780487806
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/tools/hotel-cancellation-deadline-calculator",
-        "clicks": 2,
-        "impressions": 99,
-        "ctr": 0.020202020202020204,
-        "position": 4.767676767676768
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/tools/jet-lag-calculator",
-        "clicks": 2,
-        "impressions": 580,
-        "ctr": 0.0034482758620689655,
-        "position": 6.975862068965517
+        "impressions": 599,
+        "ctr": 0.005008347245409015,
+        "position": 5.368948247078464
       },
       {
         "date": "2026-12-26",
@@ -1126,51 +1086,35 @@
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/tools/layover-calculator",
+        "page": "https://trip-cache.com/blog/car-rental-cancellation-policies",
         "clicks": 2,
-        "impressions": 253,
-        "ctr": 0.007905138339920948,
-        "position": 5.790513833992095
+        "impressions": 359,
+        "ctr": 0.005571030640668524,
+        "position": 7.899721448467966
       },
       {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/",
-        "clicks": 1,
-        "impressions": 78,
-        "ctr": 0.01282051282051282,
-        "position": 13.615384615384615
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/find-itinerary-without-confirmation-email",
+        "clicks": 2,
+        "impressions": 164,
+        "ctr": 0.012195121951219513,
+        "position": 6.591463414634147
       },
       {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/best-chatgpt-apps-for-travel",
-        "clicks": 1,
-        "impressions": 8,
-        "ctr": 0.125,
-        "position": 6.125
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/how-to-find-your-travel-history",
+        "clicks": 2,
+        "impressions": 432,
+        "ctr": 0.004629629629629629,
+        "position": 8.421296296296298
       },
       {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/does-tripit-work-with-claude-chatgpt",
-        "clicks": 1,
-        "impressions": 23,
-        "ctr": 0.043478260869565216,
-        "position": 3.739130434782609
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/flight-cancelled-what-are-my-rights",
-        "clicks": 1,
-        "impressions": 37,
-        "ctr": 0.02702702702702703,
-        "position": 10.756756756756756
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/templates/travel-itinerary-google-sheets",
-        "clicks": 1,
-        "impressions": 69,
-        "ctr": 0.014492753623188406,
-        "position": 17.07246376811594
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/n-400-trips-outside-the-us",
+        "clicks": 2,
+        "impressions": 103,
+        "ctr": 0.019417475728155338,
+        "position": 3.883495145631068
       },
       {
         "date": "2026-12-25",
@@ -1450,7 +1394,7 @@
         "clicks": 1,
         "impressions": 127,
         "ctr": 0.007874015748031496,
-        "position": 6.566929133858268
+        "position": 6.535433070866142
       },
       {
         "date": "2026-12-29",
@@ -1474,7 +1418,7 @@
         "clicks": 1,
         "impressions": 134,
         "ctr": 0.007462686567164179,
-        "position": 7.164179104477612
+        "position": 7.141791044776119
       },
       {
         "date": "2026-12-29",
@@ -1490,15 +1434,15 @@
         "clicks": 1,
         "impressions": 153,
         "ctr": 0.006535947712418301,
-        "position": 8.470588235294118
+        "position": 8.431372549019608
       },
       {
         "date": "2026-12-29",
         "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now",
         "clicks": 1,
-        "impressions": 150,
-        "ctr": 0.006666666666666667,
-        "position": 6.013333333333334
+        "impressions": 149,
+        "ctr": 0.006711409395973154,
+        "position": 6.02013422818792
       },
       {
         "date": "2026-12-29",
@@ -1518,603 +1462,155 @@
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/best-claude-connectors-for-travel",
+        "page": "https://trip-cache.com/",
         "clicks": 1,
-        "impressions": 19,
-        "ctr": 0.05263157894736842,
-        "position": 5.368421052631579
+        "impressions": 71,
+        "ctr": 0.014084507042253521,
+        "position": 8.901408450704224
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/ai-agents/gemini",
+        "clicks": 1,
+        "impressions": 6,
+        "ctr": 0.16666666666666666,
+        "position": 6.166666666666667
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/best-chatgpt-apps-for-travel",
+        "clicks": 1,
+        "impressions": 69,
+        "ctr": 0.014492753623188406,
+        "position": 4.144927536231885
       },
       {
         "date": "2026-12-30",
         "page": "https://trip-cache.com/blog/best-travel-apps-2025",
         "clicks": 1,
-        "impressions": 12,
-        "ctr": 0.08333333333333333,
-        "position": 22.333333333333332
+        "impressions": 134,
+        "ctr": 0.007462686567164179,
+        "position": 24.35820895522388
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/n-400-trips-outside-the-us",
+        "page": "https://trip-cache.com/blog/best-travel-document-organizer-app-2026",
         "clicks": 1,
-        "impressions": 3,
-        "ctr": 0.3333333333333333,
-        "position": 8.666666666666668
+        "impressions": 32,
+        "ctr": 0.03125,
+        "position": 7.75
       },
       {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/about",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 6
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/does-tripit-work-with-claude-chatgpt",
+        "clicks": 1,
+        "impressions": 22,
+        "ctr": 0.045454545454545456,
+        "position": 3.772727272727273
       },
       {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/account-delete",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr": 0,
-        "position": 13.333333333333334
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/how-to-read-a-boarding-pass",
+        "clicks": 1,
+        "impressions": 501,
+        "ctr": 0.001996007984031936,
+        "position": 6.343313373253493
       },
       {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/ai-agents",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 8.6
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/travel-itinerary-template-2026",
+        "clicks": 1,
+        "impressions": 46,
+        "ctr": 0.021739130434782608,
+        "position": 6.260869565217392
       },
       {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/ai-agents/chatgpt",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 6.5
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/wanderlog-vs-tripit",
+        "clicks": 1,
+        "impressions": 20,
+        "ctr": 0.05,
+        "position": 9.3
       },
       {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/ai-agents/claude",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 9.5
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/what-happens-if-you-miss-your-flight",
+        "clicks": 1,
+        "impressions": 599,
+        "ctr": 0.001669449081803005,
+        "position": 7.475792988313857
       },
       {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/ai-agents/gemini",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 6.8
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/when-does-online-check-in-open",
+        "clicks": 1,
+        "impressions": 199,
+        "ctr": 0.005025125628140704,
+        "position": 7.221105527638191
       },
       {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/ai-agents/grok",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 6
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/ai-agents/hermes",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/features/email-to-itinerary",
+        "clicks": 1,
+        "impressions": 10,
+        "ctr": 0.1,
         "position": 6.2
       },
       {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/ai-agents/mcp",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr": 0,
-        "position": 6.666666666666667
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/ai-agents/muse",
-        "clicks": 0,
-        "impressions": 25,
-        "ctr": 0,
-        "position": 11.92
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/ai-agents/openclaw",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 9
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/ai-agents/perplexity",
-        "clicks": 0,
-        "impressions": 6,
-        "ctr": 0,
-        "position": 17.333333333333332
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/alternatives",
-        "clicks": 0,
-        "impressions": 7,
-        "ctr": 0,
-        "position": 31.285714285714285
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/alternatives/tripcase",
-        "clicks": 0,
-        "impressions": 10,
-        "ctr": 0,
-        "position": 32
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/alternatives/tripit",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 42.4
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 72
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/ai-travel-assistant-for-your-bookings",
-        "clicks": 0,
-        "impressions": 11,
-        "ctr": 0,
-        "position": 7.090909090909091
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/ai-travel-organizer-app-2026",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 8
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/ai-trip-planner-2026",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 7
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/ask-siri-about-your-flight",
-        "clicks": 0,
-        "impressions": 8,
-        "ctr": 0,
-        "position": 5.625
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/best-claude-connectors-for-travel#best-claude-connector-for-trips-youve-already-booked",
-        "clicks": 0,
-        "impressions": 12,
-        "ctr": 0,
-        "position": 4.583333333333334
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/best-claude-connectors-for-travel#best-claude-connectors-for-flights",
-        "clicks": 0,
-        "impressions": 8,
-        "ctr": 0,
-        "position": 4.25
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/best-claude-connectors-for-travel#best-claude-connectors-for-hotels-and-stays",
-        "clicks": 0,
-        "impressions": 12,
-        "ctr": 0,
-        "position": 3.8333333333333335
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/best-claude-connectors-for-travel#how-to-add-a-connector-in-claude",
-        "clicks": 0,
-        "impressions": 6,
-        "ctr": 0,
-        "position": 5.166666666666667
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/best-claude-connectors-for-travel#how-we-picked",
-        "clicks": 0,
-        "impressions": 12,
-        "ctr": 0,
-        "position": 4.583333333333334
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/best-travel-apps-2025",
-        "clicks": 0,
-        "impressions": 242,
-        "ctr": 0,
-        "position": 19.479338842975206
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/best-travel-document-organizer-app-2026",
-        "clicks": 0,
-        "impressions": 50,
-        "ctr": 0,
-        "position": 8.3
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/best-tripit-alternatives-2026",
-        "clicks": 0,
-        "impressions": 29,
-        "ctr": 0,
-        "position": 15.551724137931034
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/business-travel-expense-reporting-app-2026",
-        "clicks": 0,
-        "impressions": 4,
-        "ctr": 0,
-        "position": 5.25
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/business-travel-management-guide-2026",
-        "clicks": 0,
-        "impressions": 28,
-        "ctr": 0,
-        "position": 8
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/car-rental-cancellation-policies",
-        "clicks": 0,
-        "impressions": 488,
-        "ctr": 0,
-        "position": 10.807377049180328
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/connect-chatgpt-claude-to-travel-app",
-        "clicks": 0,
-        "impressions": 14,
-        "ctr": 0,
-        "position": 8.428571428571429
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/does-tripit-work-with-claude-chatgpt#how-to-connect-tripcache-to-claude-or-chatgpt",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 2
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/does-tripit-work-with-claude-chatgpt#the-workarounds-and-their-limits",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 2
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/does-tripit-work-with-claude-chatgpt#what-a-trip-connector-can-do",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 2
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/does-tripit-work-with-claude-chatgpt#what-changes-if-you-move-from-tripit",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 2
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/does-tripit-work-with-claude-chatgpt#what-tripit-offers-today",
-        "clicks": 0,
-        "impressions": 4,
-        "ctr": 0,
-        "position": 2.25
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/does-tripit-work-with-claude-chatgpt#why-people-search-for-a-tripit-connector",
-        "clicks": 0,
-        "impressions": 4,
-        "ctr": 0,
-        "position": 2.25
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/find-itinerary-without-confirmation-email",
-        "clicks": 0,
-        "impressions": 162,
-        "ctr": 0,
-        "position": 8.598765432098766
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/flight-time-zones-arrival-date",
-        "clicks": 0,
-        "impressions": 55,
-        "ctr": 0,
-        "position": 5.6
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/hotel-cancellation-reminder-app-2026",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 6.6
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/how-early-to-get-to-the-airport",
-        "clicks": 0,
-        "impressions": 134,
-        "ctr": 0,
-        "position": 8.365671641791046
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/iphone-duo-travel-apps",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr": 0,
-        "position": 24.333333333333332
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/lost-luggage-what-to-do",
-        "clicks": 0,
-        "impressions": 164,
-        "ctr": 0,
-        "position": 9.432926829268293
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/n-400-trips-outside-the-us",
-        "clicks": 0,
-        "impressions": 51,
-        "ctr": 0,
-        "position": 5.2745098039215685
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/organize-travel-confirmation-emails-2026",
-        "clicks": 0,
-        "impressions": 25,
-        "ctr": 0,
-        "position": 7.4
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/sync-travel-itinerary-to-calendar",
-        "clicks": 0,
-        "impressions": 6,
-        "ctr": 0,
-        "position": 9.166666666666666
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/travel-booking-organizer-app-2026",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 4
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/travel-itinerary-template-2026",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 7
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now#1-tripit-the-closest-free-replacement",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 4
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now#2-tripsy-best-for-iphone-and-mac-users",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 5.2
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now#3-tripcache-best-for-deadlines-documents-and-expenses",
-        "clicks": 0,
-        "impressions": 12,
-        "ctr": 0,
-        "position": 5.416666666666667
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now#4-flighty-best-for-flight-tracking-only",
-        "clicks": 0,
-        "impressions": 4,
-        "ctr": 0,
-        "position": 5.5
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now#can-i-still-recover-my-tripcase-trips",
-        "clicks": 0,
-        "impressions": 6,
-        "ctr": 0,
-        "position": 5.833333333333333
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now#the-5-best-tripcase-replacements-at-a-glance",
-        "clicks": 0,
-        "impressions": 12,
-        "ctr": 0,
-        "position": 5.416666666666667
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now#what-happened-to-tripcase",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 5.2
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now#which-replacement-fits-the-way-you-used-tripcase",
-        "clicks": 0,
-        "impressions": 11,
-        "ctr": 0,
-        "position": 5.090909090909091
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/tripit-vs-tripcache-comparison-2025",
-        "clicks": 0,
-        "impressions": 20,
-        "ctr": 0,
-        "position": 9.2
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/wanderlog-vs-tripit",
-        "clicks": 0,
-        "impressions": 26,
-        "ctr": 0,
-        "position": 8
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/what-happens-if-you-miss-your-flight",
-        "clicks": 0,
-        "impressions": 415,
-        "ctr": 0,
-        "position": 7.980722891566265
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/what-is-a-travel-itinerary",
-        "clicks": 0,
-        "impressions": 7,
-        "ctr": 0,
-        "position": 9.714285714285714
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/blog/when-does-online-check-in-open",
-        "clicks": 0,
-        "impressions": 568,
-        "ctr": 0,
-        "position": 7.279929577464789
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/features",
-        "clicks": 0,
-        "impressions": 4,
-        "ctr": 0,
-        "position": 3.5
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/features/business-travel-expenses",
-        "clicks": 0,
-        "impressions": 23,
-        "ctr": 0,
-        "position": 22.043478260869566
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/features/cancellation-reminders",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 8
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/features/email-to-itinerary",
-        "clicks": 0,
-        "impressions": 8,
-        "ctr": 0,
-        "position": 26.5
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/pricing",
-        "clicks": 0,
-        "impressions": 7,
-        "ctr": 0,
-        "position": 6.285714285714286
-      },
-      {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/support",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr": 0,
-        "position": 6
-      },
-      {
-        "date": "2026-12-24",
+        "date": "2026-12-30",
         "page": "https://trip-cache.com/templates/travel-itinerary-google-docs",
-        "clicks": 0,
-        "impressions": 27,
-        "ctr": 0,
-        "position": 6.592592592592593
+        "clicks": 1,
+        "impressions": 34,
+        "ctr": 0.029411764705882353,
+        "position": 6.705882352941177
       },
       {
-        "date": "2026-12-24",
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/templates/travel-itinerary-google-sheets",
+        "clicks": 1,
+        "impressions": 74,
+        "ctr": 0.013513513513513514,
+        "position": 12.756756756756756
+      },
+      {
+        "date": "2026-12-30",
         "page": "https://trip-cache.com/tools",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 3.4
+        "clicks": 1,
+        "impressions": 6,
+        "ctr": 0.16666666666666666,
+        "position": 5
       },
       {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/tools/schengen-calculator",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 4.2
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/tools/hotel-cancellation-deadline-calculator",
+        "clicks": 1,
+        "impressions": 137,
+        "ctr": 0.0072992700729927005,
+        "position": 5.255474452554744
       },
       {
-        "date": "2026-12-24",
-        "page": "https://trip-cache.com/tools/travel-checklist",
-        "clicks": 0,
-        "impressions": 7,
-        "ctr": 0,
-        "position": 7.428571428571429
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/",
+        "clicks": 1,
+        "impressions": 12,
+        "ctr": 0.08333333333333333,
+        "position": 8.083333333333332
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/car-rental-cancellation-policies",
+        "clicks": 1,
+        "impressions": 23,
+        "ctr": 0.043478260869565216,
+        "position": 6.869565217391305
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/tools/layover-calculator",
+        "clicks": 1,
+        "impressions": 178,
+        "ctr": 0.0056179775280898875,
+        "position": 5.213483146067416
       },
       {
         "date": "2026-12-25",
@@ -4464,9 +3960,9 @@
         "date": "2026-12-29",
         "page": "https://trip-cache.com/ai-agents/grok",
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 7,
         "ctr": 0,
-        "position": 14.5
+        "position": 14
       },
       {
         "date": "2026-12-29",
@@ -4600,9 +4096,9 @@
         "date": "2026-12-29",
         "page": "https://trip-cache.com/blog/best-travel-apps-2025",
         "clicks": 0,
-        "impressions": 148,
+        "impressions": 149,
         "ctr": 0,
-        "position": 26.29054054054054
+        "position": 26.187919463087248
       },
       {
         "date": "2026-12-29",
@@ -4880,9 +4376,9 @@
         "date": "2026-12-29",
         "page": "https://trip-cache.com/blog/wanderlog-vs-tripit",
         "clicks": 0,
-        "impressions": 19,
+        "impressions": 20,
         "ctr": 0,
-        "position": 12.68421052631579
+        "position": 12.65
       },
       {
         "date": "2026-12-29",
@@ -4952,9 +4448,9 @@
         "date": "2026-12-29",
         "page": "https://trip-cache.com/templates/travel-itinerary-google-docs",
         "clicks": 0,
-        "impressions": 48,
+        "impressions": 49,
         "ctr": 0,
-        "position": 7
+        "position": 7.040816326530612
       },
       {
         "date": "2026-12-29",
@@ -4990,39 +4486,31 @@
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/",
+        "page": "https://trip-cache.com/about",
         "clicks": 0,
-        "impressions": 7,
+        "impressions": 1,
         "ctr": 0,
-        "position": 3.7142857142857144
+        "position": 4
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/ai-agents/hermes",
+        "page": "https://trip-cache.com/account-delete",
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
         "position": 5
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/ai-agents/openclaw",
+        "page": "https://trip-cache.com/ai-agents",
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 9,
         "ctr": 0,
-        "position": 18
+        "position": 15.666666666666666
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/alternatives",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 9
-      },
-      {
-        "date": "2026-12-30",
-        "page": "https://trip-cache.com/alternatives/app-in-the-air",
+        "page": "https://trip-cache.com/ai-agents/chatgpt",
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
@@ -5030,103 +4518,119 @@
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/ai-travel-assistant-for-your-bookings",
+        "page": "https://trip-cache.com/ai-agents/claude",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 11.5
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/ai-agents/grok",
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 27
+        "position": 6
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/ask-siri-about-your-flight",
+        "page": "https://trip-cache.com/ai-agents/hermes",
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 7.4
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/ai-agents/mcp",
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 9
+        "position": 1
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/best-chatgpt-apps-for-travel",
+        "page": "https://trip-cache.com/ai-agents/muse",
         "clicks": 0,
         "impressions": 4,
         "ctr": 0,
-        "position": 3.25
+        "position": 11.5
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/best-claude-connectors-for-travel#best-claude-connector-for-trips-youve-already-booked",
-        "clicks": 0,
-        "impressions": 4,
-        "ctr": 0,
-        "position": 2.5
-      },
-      {
-        "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/best-claude-connectors-for-travel#best-claude-connectors-for-flights",
-        "clicks": 0,
-        "impressions": 4,
-        "ctr": 0,
-        "position": 2.5
-      },
-      {
-        "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/best-claude-connectors-for-travel#best-claude-connectors-for-hotels-and-stays",
+        "page": "https://trip-cache.com/ai-agents/openclaw",
         "clicks": 0,
         "impressions": 2,
         "ctr": 0,
-        "position": 2
+        "position": 14.5
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/best-claude-connectors-for-travel#how-to-add-a-connector-in-claude",
+        "page": "https://trip-cache.com/ai-agents/perplexity",
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 5,
         "ctr": 0,
-        "position": 2
+        "position": 9.6
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/best-claude-connectors-for-travel#how-we-picked",
-        "clicks": 0,
-        "impressions": 4,
-        "ctr": 0,
-        "position": 2.5
-      },
-      {
-        "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/best-travel-document-organizer-app-2026",
+        "page": "https://trip-cache.com/alternatives",
         "clicks": 0,
         "impressions": 4,
         "ctr": 0,
-        "position": 6.25
+        "position": 34.75
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/best-tripit-alternatives-2026",
+        "page": "https://trip-cache.com/alternatives/app-in-the-air",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 5.375
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/alternatives/tripcase",
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 32.2
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/alternatives/tripit",
         "clicks": 0,
         "impressions": 3,
         "ctr": 0,
-        "position": 8.666666666666668
+        "position": 70.33333333333333
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/business-travel-management-guide-2026",
+        "page": "https://trip-cache.com/blog",
         "clicks": 0,
         "impressions": 2,
         "ctr": 0,
-        "position": 8
+        "position": 3
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/car-rental-cancellation-policies",
+        "page": "https://trip-cache.com/blog/ai-travel-assistant-for-your-bookings",
         "clicks": 0,
-        "impressions": 18,
+        "impressions": 7,
         "ctr": 0,
-        "position": 9.5
+        "position": 11.571428571428571
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/does-tripit-work-with-claude-chatgpt",
+        "page": "https://trip-cache.com/blog/ai-travel-organizer-app-2026",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 5.25
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/ai-trip-planner-2026",
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
@@ -5134,207 +4638,87 @@
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/find-itinerary-without-confirmation-email",
-        "clicks": 0,
-        "impressions": 13,
-        "ctr": 0,
-        "position": 5.846153846153846
-      },
-      {
-        "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/flight-cancelled-what-are-my-rights",
-        "clicks": 0,
-        "impressions": 11,
-        "ctr": 0,
-        "position": 7.909090909090909
-      },
-      {
-        "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/flight-time-zones-arrival-date",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 8.4
-      },
-      {
-        "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/flighty-vs-tripcache-2026",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 10
-      },
-      {
-        "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/hotel-cancellation-policies",
-        "clicks": 0,
-        "impressions": 130,
-        "ctr": 0,
-        "position": 7.576923076923077
-      },
-      {
-        "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/how-early-to-get-to-the-airport",
+        "page": "https://trip-cache.com/blog/ask-siri-about-your-flight",
         "clicks": 0,
         "impressions": 6,
         "ctr": 0,
-        "position": 10.166666666666666
+        "position": 9.333333333333334
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/how-to-find-your-travel-history",
+        "page": "https://trip-cache.com/blog/best-claude-connectors-for-travel#best-claude-connector-for-trips-youve-already-booked",
         "clicks": 0,
-        "impressions": 36,
+        "impressions": 23,
         "ctr": 0,
-        "position": 10.583333333333334
+        "position": 3.217391304347826
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/how-to-read-a-boarding-pass",
+        "page": "https://trip-cache.com/blog/best-claude-connectors-for-travel#best-claude-connectors-for-flights",
         "clicks": 0,
-        "impressions": 78,
+        "impressions": 19,
         "ctr": 0,
-        "position": 6.051282051282051
+        "position": 2.947368421052632
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/iphone-duo-travel-apps",
+        "page": "https://trip-cache.com/blog/best-claude-connectors-for-travel#best-claude-connectors-for-hotels-and-stays",
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 14,
         "ctr": 0,
-        "position": 6.666666666666667
+        "position": 3.5
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/lost-luggage-what-to-do",
+        "page": "https://trip-cache.com/blog/best-claude-connectors-for-travel#how-to-add-a-connector-in-claude",
         "clicks": 0,
-        "impressions": 13,
+        "impressions": 8,
         "ctr": 0,
-        "position": 5.6923076923076925
+        "position": 3.375
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/organize-travel-confirmation-emails-2026",
+        "page": "https://trip-cache.com/blog/best-claude-connectors-for-travel#how-we-picked",
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 23,
         "ctr": 0,
-        "position": 9
+        "position": 3.217391304347826
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/travel-itinerary-template-2026",
+        "page": "https://trip-cache.com/blog/best-tripit-alternatives-2026",
         "clicks": 0,
-        "impressions": 7,
+        "impressions": 31,
         "ctr": 0,
-        "position": 8.142857142857142
+        "position": 12.096774193548388
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/trip-stacking",
+        "page": "https://trip-cache.com/blog/business-travel-expense-reporting-app-2026",
         "clicks": 0,
-        "impressions": 15,
+        "impressions": 4,
         "ctr": 0,
-        "position": 4.933333333333334
+        "position": 4.75
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now",
+        "page": "https://trip-cache.com/blog/business-travel-management-guide-2026",
         "clicks": 0,
-        "impressions": 17,
+        "impressions": 21,
         "ctr": 0,
-        "position": 5.294117647058823
+        "position": 12.047619047619047
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now#2-tripsy-best-for-iphone-and-mac-users",
+        "page": "https://trip-cache.com/blog/connect-chatgpt-claude-to-travel-app",
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 8,
         "ctr": 0,
-        "position": 6
+        "position": 9.125
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now#3-tripcache-best-for-deadlines-documents-and-expenses",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 6
-      },
-      {
-        "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now#4-flighty-best-for-flight-tracking-only",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 6
-      },
-      {
-        "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now#can-i-still-recover-my-tripcase-trips",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 6
-      },
-      {
-        "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now#the-5-best-tripcase-replacements-at-a-glance",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 6
-      },
-      {
-        "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now#what-happened-to-tripcase",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 6
-      },
-      {
-        "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now#which-replacement-fits-the-way-you-used-tripcase",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 6
-      },
-      {
-        "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/tripit-vs-tripcache-comparison-2025",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 9
-      },
-      {
-        "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/wanderlog-vs-tripit",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 7
-      },
-      {
-        "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/what-happens-if-you-miss-your-flight",
-        "clicks": 0,
-        "impressions": 53,
-        "ctr": 0,
-        "position": 5.490566037735849
-      },
-      {
-        "date": "2026-12-30",
-        "page": "https://trip-cache.com/blog/when-does-online-check-in-open",
-        "clicks": 0,
-        "impressions": 36,
-        "ctr": 0,
-        "position": 6.277777777777778
-      },
-      {
-        "date": "2026-12-30",
-        "page": "https://trip-cache.com/features/business-travel-expenses",
+        "page": "https://trip-cache.com/blog/does-tripit-work-with-claude-chatgpt#how-to-connect-tripcache-to-claude-or-chatgpt",
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
@@ -5342,51 +4726,755 @@
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/features/email-to-itinerary",
+        "page": "https://trip-cache.com/blog/does-tripit-work-with-claude-chatgpt#the-workarounds-and-their-limits",
         "clicks": 0,
         "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/does-tripit-work-with-claude-chatgpt#what-a-trip-connector-can-do",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/does-tripit-work-with-claude-chatgpt#what-changes-if-you-move-from-tripit",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/does-tripit-work-with-claude-chatgpt#what-tripit-offers-today",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 1.75
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/does-tripit-work-with-claude-chatgpt#why-people-search-for-a-tripit-connector",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 1.75
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/flight-cancelled-what-are-my-rights",
+        "clicks": 0,
+        "impressions": 40,
+        "ctr": 0,
+        "position": 11.75
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/flight-time-zones-arrival-date",
+        "clicks": 0,
+        "impressions": 81,
+        "ctr": 0,
+        "position": 6.827160493827161
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/flighty-vs-tripcache-2026",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 8.5
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/hotel-cancellation-reminder-app-2026",
+        "clicks": 0,
+        "impressions": 2,
         "ctr": 0,
         "position": 10
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/templates/travel-itinerary-google-docs",
+        "page": "https://trip-cache.com/blog/how-early-to-get-to-the-airport",
+        "clicks": 0,
+        "impressions": 125,
+        "ctr": 0,
+        "position": 8.84
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/iphone-duo-travel-apps",
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 5.666666666666667
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/iphone-duo-travel-apps#how-to-tell-if-an-app-is-built-for-iphone-duo",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 9.5
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/iphone-duo-travel-apps#the-best-travel-apps-for-iphone-duo",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 9.5
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/iphone-duo-travel-apps#tips-for-using-a-foldable-on-a-trip",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 9.5
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/iphone-duo-travel-apps#what-tripcache-does-on-iphone-duo",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 9.5
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/lost-luggage-what-to-do",
+        "clicks": 0,
+        "impressions": 143,
+        "ctr": 0,
+        "position": 8.692307692307693
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/organize-travel-confirmation-emails-2026",
+        "clicks": 0,
+        "impressions": 15,
+        "ctr": 0,
+        "position": 9.6
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/sync-travel-itinerary-to-calendar",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 7.909090909090909
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/travel-booking-organizer-app-2026",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 3.5
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/trip-stacking",
+        "clicks": 0,
+        "impressions": 92,
+        "ctr": 0,
+        "position": 5.0978260869565215
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now",
+        "clicks": 0,
+        "impressions": 139,
+        "ctr": 0,
+        "position": 5.719424460431655
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now#1-tripit-the-closest-free-replacement",
         "clicks": 0,
         "impressions": 3,
         "ctr": 0,
-        "position": 7.333333333333333
+        "position": 4
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/templates/travel-itinerary-google-sheets",
+        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now#2-tripsy-best-for-iphone-and-mac-users",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 5.125
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now#3-tripcache-best-for-deadlines-documents-and-expenses",
         "clicks": 0,
         "impressions": 10,
         "ctr": 0,
-        "position": 18.9
+        "position": 5.2
       },
       {
         "date": "2026-12-30",
-        "page": "https://trip-cache.com/tools",
+        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now#4-flighty-best-for-flight-tracking-only",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 5.666666666666667
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now#5-wanderlog-best-for-planning-places-and-routes",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now#can-i-still-recover-my-tripcase-trips",
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 5.111111111111111
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now#the-5-best-tripcase-replacements-at-a-glance",
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 5.2
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now#what-happened-to-tripcase",
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 5.111111111111111
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now#which-replacement-fits-the-way-you-used-tripcase",
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 5.2
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/tripit-vs-tripcache-comparison-2025",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 9.545454545454545
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/blog/what-is-a-travel-itinerary",
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 5.5
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/features",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5.5
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/features/business-travel-expenses",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 16.5
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/features/cancellation-reminders",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 1.3333333333333333
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/pricing",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 4.666666666666666
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/support",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 7.5
+      },
+      {
+        "date": "2026-12-30",
+        "page": "https://trip-cache.com/tools/travel-checklist",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 6.2727272727272725
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/about",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/ai-agents",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 21.5
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/ai-agents/chatgpt",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/ai-agents/claude",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/ai-agents/grok",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/ai-agents/hermes",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/ai-agents/mcp",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/ai-agents/muse",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/alternatives",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 40
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/alternatives/app-in-the-air",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 81
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/alternatives/tripcase",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 22
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/ai-travel-assistant-for-your-bookings",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 82
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/best-chatgpt-apps-for-travel",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 6.571428571428571
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/best-claude-connectors-for-travel",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 4.666666666666666
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/best-travel-apps-2025",
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 8.615384615384615
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/best-travel-document-organizer-app-2026",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/best-tripit-alternatives-2026",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/business-travel-expense-reporting-app-2026",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/business-travel-management-guide-2026",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/connect-chatgpt-claude-to-travel-app",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/does-tripit-work-with-claude-chatgpt",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 5.25
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/find-itinerary-without-confirmation-email",
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/flight-cancelled-what-are-my-rights",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 7.25
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/flight-time-zones-arrival-date",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 6.5
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/hotel-cancellation-policies",
+        "clicks": 0,
+        "impressions": 156,
+        "ctr": 0,
+        "position": 8.865384615384615
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/hotel-cancellation-reminder-app-2026",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/how-early-to-get-to-the-airport",
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 7.777777777777778
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/how-to-find-your-travel-history",
+        "clicks": 0,
+        "impressions": 28,
+        "ctr": 0,
+        "position": 14.25
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/how-to-read-a-boarding-pass",
+        "clicks": 0,
+        "impressions": 51,
+        "ctr": 0,
+        "position": 4.921568627450981
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/iphone-duo-travel-apps",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 23
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/lost-luggage-what-to-do",
+        "clicks": 0,
+        "impressions": 17,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/n-400-trips-outside-the-us",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 6.666666666666667
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/organize-travel-confirmation-emails-2026",
         "clicks": 0,
         "impressions": 2,
         "ctr": 0,
         "position": 6.5
       },
       {
-        "date": "2026-12-30",
-        "page": "https://trip-cache.com/tools/hotel-cancellation-deadline-calculator",
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/sync-travel-itinerary-to-calendar",
         "clicks": 0,
-        "impressions": 14,
+        "impressions": 1,
         "ctr": 0,
-        "position": 4.928571428571429
+        "position": 6
       },
       {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/travel-itinerary-template-2026",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 5.333333333333333
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/trip-stacking",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 5.454545454545454
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now",
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now#3-tripcache-best-for-deadlines-documents-and-expenses",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now#the-5-best-tripcase-replacements-at-a-glance",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/tripcase-shutdown-what-now#which-replacement-fits-the-way-you-used-tripcase",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/tripit-vs-tripcache-comparison-2025",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/wanderlog-vs-tripit",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 14.333333333333334
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/what-happens-if-you-miss-your-flight",
+        "clicks": 0,
+        "impressions": 56,
+        "ctr": 0,
+        "position": 6.821428571428571
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/what-is-a-travel-itinerary",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 8.5
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/blog/when-does-online-check-in-open",
+        "clicks": 0,
+        "impressions": 23,
+        "ctr": 0,
+        "position": 6.3478260869565215
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/features",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/features/business-travel-expenses",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 15.8
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/features/email-to-itinerary",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/pricing",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/support",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/templates/travel-itinerary-google-docs",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/templates/travel-itinerary-google-sheets",
+        "clicks": 0,
+        "impressions": 29,
+        "ctr": 0,
+        "position": 19.482758620689655
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/tools",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/tools/hotel-cancellation-deadline-calculator",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 5.909090909090909
+      },
+      {
+        "date": "2026-12-31",
         "page": "https://trip-cache.com/tools/jet-lag-calculator",
         "clicks": 0,
-        "impressions": 95,
+        "impressions": 77,
         "ctr": 0,
-        "position": 6.8
+        "position": 7.064935064935065
+      },
+      {
+        "date": "2026-12-31",
+        "page": "https://trip-cache.com/tools/travel-checklist",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 20
       }
     ],
     "note": "Fresh rows may still change. Use them to spot indexing or tracking breakage after a release, never to judge a change."
