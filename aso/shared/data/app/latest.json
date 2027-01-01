@@ -1,6 +1,6 @@
 {
   "source": "GA4 Data API",
-  "generatedAt": "2026-12-31T16:04:02.188Z",
+  "generatedAt": "2027-01-01T16:23:50.517Z",
   "propertyId": "514130776",
   "reportingWindow": "28daysAgo through 3daysAgo",
   "events": [
@@ -10,7 +10,7 @@
         "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 772,
+        "eventCount": 769,
         "activeUsers": 54
       }
     },
@@ -30,7 +30,7 @@
         "platform": "Android"
       },
       "metrics": {
-        "eventCount": 472,
+        "eventCount": 470,
         "activeUsers": 38
       }
     },
@@ -40,7 +40,7 @@
         "platform": "Android"
       },
       "metrics": {
-        "eventCount": 234,
+        "eventCount": 215,
         "activeUsers": 39
       }
     },
@@ -50,8 +50,8 @@
         "platform": "iOS"
       },
       "metrics": {
-        "eventCount": 98,
-        "activeUsers": 53
+        "eventCount": 97,
+        "activeUsers": 52
       }
     },
     {
@@ -60,8 +60,8 @@
         "platform": "Android"
       },
       "metrics": {
-        "eventCount": 97,
-        "activeUsers": 46
+        "eventCount": 96,
+        "activeUsers": 48
       }
     },
     {
@@ -86,22 +86,22 @@
     },
     {
       "dimensions": {
+        "eventName": "first_open",
+        "platform": "Android"
+      },
+      "metrics": {
+        "eventCount": 42,
+        "activeUsers": 42
+      }
+    },
+    {
+      "dimensions": {
         "eventName": "paywall_close",
         "platform": "iOS"
       },
       "metrics": {
         "eventCount": 42,
         "activeUsers": 23
-      }
-    },
-    {
-      "dimensions": {
-        "eventName": "first_open",
-        "platform": "Android"
-      },
-      "metrics": {
-        "eventCount": 40,
-        "activeUsers": 40
       }
     },
     {
@@ -150,18 +150,8 @@
         "platform": "Android"
       },
       "metrics": {
-        "eventCount": 21,
-        "activeUsers": 16
-      }
-    },
-    {
-      "dimensions": {
-        "eventName": "notification_receive",
-        "platform": "Android"
-      },
-      "metrics": {
-        "eventCount": 16,
-        "activeUsers": 4
+        "eventCount": 19,
+        "activeUsers": 15
       }
     },
     {
@@ -176,6 +166,16 @@
     },
     {
       "dimensions": {
+        "eventName": "notification_receive",
+        "platform": "Android"
+      },
+      "metrics": {
+        "eventCount": 13,
+        "activeUsers": 4
+      }
+    },
+    {
+      "dimensions": {
         "eventName": "activation_nudge_scheduled",
         "platform": "iOS"
       },
@@ -186,22 +186,22 @@
     },
     {
       "dimensions": {
-        "eventName": "app_update",
-        "platform": "iOS"
-      },
-      "metrics": {
-        "eventCount": 9,
-        "activeUsers": 9
-      }
-    },
-    {
-      "dimensions": {
         "eventName": "trip_created",
         "platform": "Android"
       },
       "metrics": {
         "eventCount": 9,
         "activeUsers": 6
+      }
+    },
+    {
+      "dimensions": {
+        "eventName": "app_update",
+        "platform": "iOS"
+      },
+      "metrics": {
+        "eventCount": 8,
+        "activeUsers": 8
       }
     },
     {
@@ -421,7 +421,7 @@
       },
       "metrics": {
         "eventCount": 0,
-        "activeUsers": 33
+        "activeUsers": 35
       }
     },
     {
@@ -454,8 +454,8 @@
         "platform": "Android"
       },
       "metrics": {
-        "eventCount": 147,
-        "activeUsers": 23
+        "eventCount": 145,
+        "activeUsers": 22
       }
     },
     {
@@ -509,7 +509,7 @@
         "platform": "Android"
       },
       "metrics": {
-        "eventCount": 46,
+        "eventCount": 47,
         "activeUsers": 33
       }
     },
@@ -608,8 +608,8 @@
         "platform": "Android"
       },
       "metrics": {
-        "eventCount": 23,
-        "activeUsers": 14
+        "eventCount": 22,
+        "activeUsers": 13
       }
     },
     {
@@ -773,8 +773,8 @@
         "platform": "Android"
       },
       "metrics": {
-        "newUsers": 25,
-        "activeUsers": 29
+        "newUsers": 27,
+        "activeUsers": 31
       }
     },
     {

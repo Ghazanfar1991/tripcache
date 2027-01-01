@@ -1,55 +1,22 @@
 {
   "source": "Google Play Console Cloud Storage statistics export",
-  "generatedAt": "2026-12-31T16:03:44.852Z",
+  "generatedAt": "2027-01-01T16:23:33.118Z",
   "packageName": "app.tripcache",
   "reportingLagDays": "3-7",
   "filesProcessed": [
     "installs_app.tripcache_202612_country.csv",
     "installs_app.tripcache_202611_country.csv",
-    "installs_app.tripcache_202610_country.csv",
-    "installs_app.tripcache_202609_country.csv"
+    "installs_app.tripcache_202610_country.csv"
   ],
   "totals28Days": {
-    "userInstalls": 27,
-    "userUninstalls": 24,
-    "deviceInstalls": 28,
+    "userInstalls": 29,
+    "userUninstalls": 26,
+    "deviceInstalls": 30,
     "deviceUninstalls": 0
   },
-  "latestReportedDate": "2026-12-27",
+  "latestReportedDate": "2026-12-28",
   "latestInstalledAudience": 44,
   "daily": [
-    {
-      "date": "2026-09-27",
-      "dailyUserInstalls": 0,
-      "dailyUserUninstalls": 0,
-      "dailyDeviceInstalls": 0,
-      "dailyDeviceUninstalls": 0,
-      "activeDeviceInstalls": 20
-    },
-    {
-      "date": "2026-09-28",
-      "dailyUserInstalls": 1,
-      "dailyUserUninstalls": 0,
-      "dailyDeviceInstalls": 1,
-      "dailyDeviceUninstalls": 0,
-      "activeDeviceInstalls": 26
-    },
-    {
-      "date": "2026-09-29",
-      "dailyUserInstalls": 0,
-      "dailyUserUninstalls": 2,
-      "dailyDeviceInstalls": 0,
-      "dailyDeviceUninstalls": 0,
-      "activeDeviceInstalls": 20
-    },
-    {
-      "date": "2026-09-30",
-      "dailyUserInstalls": 1,
-      "dailyUserUninstalls": 0,
-      "dailyDeviceInstalls": 1,
-      "dailyDeviceUninstalls": 0,
-      "activeDeviceInstalls": 21
-    },
     {
       "date": "2026-10-01",
       "dailyUserInstalls": 0,
@@ -753,18 +720,21 @@
       "dailyDeviceInstalls": 0,
       "dailyDeviceUninstalls": 0,
       "activeDeviceInstalls": 44
+    },
+    {
+      "date": "2026-12-28",
+      "dailyUserInstalls": 3,
+      "dailyUserUninstalls": 4,
+      "dailyDeviceInstalls": 3,
+      "dailyDeviceUninstalls": 0,
+      "activeDeviceInstalls": 44
     }
   ],
   "countries": [
     {
       "country": "US",
-      "dailyUserInstalls": 17,
-      "dailyUserUninstalls": 11
-    },
-    {
-      "country": "GB",
-      "dailyUserInstalls": 7,
-      "dailyUserUninstalls": 7
+      "dailyUserInstalls": 16,
+      "dailyUserUninstalls": 9
     },
     {
       "country": "AU",
@@ -772,29 +742,29 @@
       "dailyUserUninstalls": 7
     },
     {
+      "country": "GB",
+      "dailyUserInstalls": 4,
+      "dailyUserUninstalls": 5
+    },
+    {
       "country": "IN",
-      "dailyUserInstalls": 5,
+      "dailyUserInstalls": 4,
       "dailyUserUninstalls": 4
     },
     {
       "country": "PH",
-      "dailyUserInstalls": 4,
-      "dailyUserUninstalls": 3
-    },
-    {
-      "country": "DE",
       "dailyUserInstalls": 3,
-      "dailyUserUninstalls": 1
-    },
-    {
-      "country": "ID",
-      "dailyUserInstalls": 3,
-      "dailyUserUninstalls": 4
+      "dailyUserUninstalls": 2
     },
     {
       "country": "SE",
       "dailyUserInstalls": 3,
       "dailyUserUninstalls": 1
+    },
+    {
+      "country": "ES",
+      "dailyUserInstalls": 3,
+      "dailyUserUninstalls": 5
     },
     {
       "country": "AE",
@@ -807,9 +777,19 @@
       "dailyUserUninstalls": 0
     },
     {
-      "country": "IL",
+      "country": "DE",
       "dailyUserInstalls": 2,
       "dailyUserUninstalls": 1
+    },
+    {
+      "country": "ID",
+      "dailyUserInstalls": 2,
+      "dailyUserUninstalls": 4
+    },
+    {
+      "country": "IL",
+      "dailyUserInstalls": 2,
+      "dailyUserUninstalls": 3
     },
     {
       "country": "IT",
@@ -833,16 +813,6 @@
     },
     {
       "country": "IE",
-      "dailyUserInstalls": 2,
-      "dailyUserUninstalls": 1
-    },
-    {
-      "country": "ES",
-      "dailyUserInstalls": 2,
-      "dailyUserUninstalls": 3
-    },
-    {
-      "country": "CA",
       "dailyUserInstalls": 2,
       "dailyUserUninstalls": 1
     },
@@ -920,6 +890,11 @@
       "country": "MU",
       "dailyUserInstalls": 1,
       "dailyUserUninstalls": 1
+    },
+    {
+      "country": "CA",
+      "dailyUserInstalls": 1,
+      "dailyUserUninstalls": 0
     },
     {
       "country": "CO",
