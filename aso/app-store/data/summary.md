@@ -1,6 +1,6 @@
-# App Store summary — 2027-01-02
+# App Store summary — 2027-01-03
 
-Generated 2027-01-01T16:23:51.319Z by `npm run aso:feed`.
+Generated 2027-01-02T15:08:00.346Z by `npm run aso:feed`.
 
 ## Downloads, last 28 reported days (App Store Connect)
 
@@ -10,13 +10,13 @@ Generated 2027-01-01T16:23:51.319Z by `npm run aso:feed`.
 ## Quality (store ranking factor)
 
 - Crash-free users: 100.00% (dashboard baseline 2026-07-19–2026-08-17)
-- Automated 30 days: 7 fatal/ANR events on 6 installs across 3 issues
+- Automated 30 days: 9 fatal/ANR events on 8 installs across 3 issues
 
 ## In-app funnel (GA4)
 
-- installProxy: 46 users
+- installProxy: 48 users
 - signUp: not instrumented
-- onboardingComplete: 34 users
+- onboardingComplete: 35 users
 - activation: 13 users
 - paywallView: 28 users
 - trialStart: not instrumented
@@ -24,17 +24,17 @@ Generated 2027-01-01T16:23:51.319Z by `npm run aso:feed`.
 
 ## Where new users come from (GA4 first-user source)
 
-- (direct) / (none): 42 new users
+- (direct) / (none): 44 new users
 - Apple / search: 4 new users
 
 ## Revenue (RevenueCat, AUD, both platforms combined)
 
-- MRR A$45.5986570934 · active subscriptions 6 · active trials 0 · new customers (28d) 60
+- MRR A$45.5986570934 · active subscriptions 6 · active trials 0 · new customers (28d) 62
 
 ## Data sources
 
 - app-store-connect: **SUCCESS** (fresh) — 57 official App Store first-time downloads in the latest 28 reported days; latest report 2026-12-31.
-- google-play: **SUCCESS** (fresh) — 29 official Play user installs in the latest 28 reported days.
+- google-play: **SUCCESS** (fresh) — 31 official Play user installs in the latest 28 reported days.
 - revenuecat: **SUCCESS** (fresh) — Automated through RevenueCat API v2 with charts/metrics read-only access.
 - firebase-crashlytics: **SUCCESS** (fresh) — Automated raw fatal/ANR event collection from the Firebase Crashlytics BigQuery export; official dashboard baseline retained for crash-free percentages.
 - ga4-app: **SUCCESS** (fresh) — GA4 in-app events, screens, acquisition and funnel.
